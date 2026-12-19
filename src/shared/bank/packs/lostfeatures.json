@@ -2310,6 +2310,12 @@
           "name": "Zenzizenzic",
           "tier": 6,
           "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "King of the Hat",
+          "aliases": ["koth"],
+          "tier": 4,
+          "fact": "Not in the Nitro library but one of the five 'First on Discord' launch titles in October 2018, and free for a week. It later got a HypeSquad Balance badge tie-in."
         }
       ]
     },

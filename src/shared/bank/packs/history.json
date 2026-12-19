@@ -2098,6 +2098,12 @@
           "name": "Omega Strikers",
           "tier": 5,
           "fact": "Also had its in-game chat powered by Discord from winter 2024."
+        },
+        {
+          "name": "King of the Hat",
+          "aliases": ["koth"],
+          "tier": 5,
+          "fact": "A 'First on Discord' launch title in the Discord Store in October 2018. Discord ran a HypeSquad tournament and Balance badge with it."
         }
       ]
     },
@@ -3362,6 +3368,17 @@
           "aliases": ["killedbydiscord", "killedbydiscord.com"],
           "tier": 5,
           "fact": "A fan-made graveyard of Discord features and programs that were removed, discontinued or abandoned, modelled on Killed by Google."
+        },
+        {
+          "name": "Displace",
+          "tier": 5,
+          "fact": "Billed itself as the biggest Discord meta community, for Discord news, help and resources. It soft-shut down on April 3, 2024."
+        },
+        {
+          "name": "Discord Hotline",
+          "aliases": ["hotline"],
+          "tier": 6,
+          "fact": "A server where moderators talk about moderation and Discord meta. You can only join by referral."
         },
         {
           "name": "Displace",
