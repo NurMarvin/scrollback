@@ -3,8 +3,8 @@
   "prompts": [
     {
       "id": "api-library",
-      "prompt": "Name a library for making Discord bots",
-      "hint": "Any language; frameworks and interaction helpers count too",
+      "prompt": "Name a library for making Discord bots or selfbots",
+      "hint": "Libraries for bot accounts or for user accounts, in any language; frameworks and interaction helpers count too",
       "answers": [
         {
           "name": "discord.js",
@@ -402,6 +402,146 @@
           "name": "flask-discord-interactions",
           "tier": 5,
           "fact": "Python library that handles Discord interactions in Flask; listed on Discord's Community Resources page."
+        },
+        {
+          "name": "discord.py-self",
+          "aliases": ["discord-self.py", "dpy-self", "discord.py self"],
+          "tier": 3,
+          "fact": "A fork of discord.py for user accounts instead of bots. Its repo dates from May 2021 and is still updated."
+        },
+        {
+          "name": "discord.js-selfbot-v13",
+          "aliases": ["discord.js-selfbot", "djs selfbot"],
+          "tier": 3,
+          "fact": "An unofficial discord.js v13 fork for selfbots. It was archived in October 2025."
+        },
+        {
+          "name": "Discum",
+          "aliases": ["Discord-S.C.U.M", "Discord SCUM"],
+          "tier": 4,
+          "fact": "A Python wrapper for userbots and selfbots, published on PyPI as discum."
+        },
+        {
+          "name": "Disco",
+          "tier": 5,
+          "fact": "A Python library from 2016 'for people that like to dance'. Its repo was archived in 2020."
+        },
+        {
+          "name": "hata",
+          "tier": 5,
+          "fact": "An async Python wrapper for the Discord API, maintained by one developer since December 2019."
+        },
+        {
+          "name": "Nextcore",
+          "tier": 6,
+          "fact": "A 'super fast low level' Python library from the nextcord team, meant to give full control."
+        },
+        {
+          "name": "Pincer",
+          "tier": 5,
+          "fact": "A snappy async Python wrapper built on aiohttp. It ran from 2021 until it was archived in late 2022."
+        },
+        {
+          "name": "NAFF",
+          "aliases": ["dis-snek", "Not Another Freaking Fork"],
+          "tier": 5,
+          "fact": "Its PyPI summary reads 'Not another freaking fork'. It grew out of dis-snek and later fed into interactions.py."
+        },
+        {
+          "name": "hikari-crescent",
+          "aliases": ["crescent"],
+          "tier": 5,
+          "fact": "A command handler for hikari that keeps your project neat and tidy."
+        },
+        {
+          "name": "hikari-arc",
+          "aliases": ["arc"],
+          "tier": 5,
+          "fact": "A command handler for hikari with a focus on type safety and correctness, started in December 2023."
+        },
+        {
+          "name": "discord-ext-menus",
+          "aliases": ["ext.menus"],
+          "tier": 4,
+          "fact": "Rapptz's own reaction menu extension for discord.py."
+        },
+        {
+          "name": "discord.js-light",
+          "tier": 5,
+          "fact": "Promises all the power of discord.js with zero caching, by changing discord.js internals."
+        },
+        {
+          "name": "Sapphire",
+          "aliases": ["Sapphire Framework", "@sapphire/framework"],
+          "tier": 3,
+          "fact": "A bot framework built on top of discord.js, maintained by the Sapphire community since 2020."
+        },
+        {
+          "name": "Akairo",
+          "aliases": ["discord-akairo"],
+          "tier": 4,
+          "fact": "A bot framework for discord.js, started in January 2017."
+        },
+        {
+          "name": "Klasa",
+          "tier": 5,
+          "fact": "A class-based remix of the Komada bot framework for discord.js. It was archived in 2020."
+        },
+        {
+          "name": "Necord",
+          "tier": 4,
+          "fact": "A module for building Discord bots with NestJS, on top of discord.js."
+        },
+        {
+          "name": "Carbon",
+          "tier": 5,
+          "fact": "A fully featured HTTP-only library for Discord bots, from 2024."
+        },
+        {
+          "name": "Lilybird",
+          "tier": 6,
+          "fact": "A community-driven Discord API wrapper written in TypeScript."
+        },
+        {
+          "name": "Disploy",
+          "tier": 6,
+          "fact": "A router for building Discord bots that run on HTTP interactions only."
+        },
+        {
+          "name": "JDA-Utilities",
+          "tier": 4,
+          "fact": "A set of tools for building JDA bots, including its command client. It was archived in 2025."
+        },
+        {
+          "name": "jda-commands",
+          "tier": 6,
+          "fact": "A declarative, annotation-driven interaction framework for JDA."
+        },
+        {
+          "name": "Kord Extensions",
+          "aliases": ["KordEx"],
+          "tier": 4,
+          "fact": "The command and extension framework built on Kord, for Kotlin bots."
+        },
+        {
+          "name": "Disqord",
+          "tier": 5,
+          "fact": "An asynchronous Discord API wrapper and bot framework for .NET."
+        },
+        {
+          "name": "discorb",
+          "tier": 5,
+          "fact": "A Discord API wrapper written in Ruby, from 2021."
+        },
+        {
+          "name": "Laracord",
+          "tier": 5,
+          "fact": "A Discord bot micro-framework powered by Laravel, from 2024."
+        },
+        {
+          "name": "Nosedrum",
+          "tier": 6,
+          "fact": "A command framework for the Elixir library Nostrum."
         }
       ]
     },

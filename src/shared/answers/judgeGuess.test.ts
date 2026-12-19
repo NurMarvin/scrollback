@@ -48,6 +48,26 @@ describe("judgeGuess", () => {
     expect(judgeGuess(plugins, "  !! ")).toEqual({ kind: "empty" });
   });
 
+  test("suggests the answer a guess starts or sits inside", () => {
+    expect(judgeGuess(plugins, "ShowHidden")).toEqual({ kind: "suggested", index: 1 });
+    expect(judgeGuess(plugins, "logger")).toEqual({ kind: "suggested", index: 0 });
+  });
+
+  test("suggests an answer that is spelled close but not close enough to accept", () => {
+    expect(judgeGuess(plugins, "FakeNitor Pro")).toEqual({ kind: "suggested", index: 3 });
+  });
+
+  test("does not accept a name cut short by dropping optional words", () => {
+    const sites = [{ name: "discord.me" }, { name: "Red-DiscordBot" }];
+    expect(judgeGuess(sites, "me")).toEqual({ kind: "rejected" });
+    expect(judgeGuess(sites, "discord.me")).toEqual({ kind: "accepted", index: 0 });
+    expect(judgeGuess(sites, "red")).toEqual({ kind: "suggested", index: 1 });
+  });
+
+  test("never suggests from fewer than three letters", () => {
+    expect(judgeGuess(plugins, "Sh")).toEqual({ kind: "rejected" });
+  });
+
   test("calls a typo that sits between two answers ambiguous", () => {
     const close = [{ name: "Shelter" }, { name: "Shelteo" }];
     expect(judgeGuess(close, "Sheltex")).toEqual({ kind: "ambiguous" });

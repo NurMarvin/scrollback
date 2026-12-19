@@ -2,6 +2,7 @@ import { showToast } from "discord-mana";
 import { useNavigate } from "@tanstack/react-router";
 
 import type { Pack } from "@/shared/bank/bankTypes";
+import { pendingSuggestion } from "@/shared/run/runState";
 import { shareText } from "@/shared/run/shareText";
 import { threadTitleOf } from "@/shared/run/threadTitle";
 import { useStartRun } from "@/shared/run/useStartRun";
@@ -31,6 +32,8 @@ export function useGameActions({ game, target, pack, onShowHistory }: ActionCont
     start: game.start,
     pass: game.pass,
     next: game.next,
+    "suggestion-yes": () => game.answerSuggestion(true),
+    "suggestion-no": () => game.answerSuggestion(false),
     history: onShowHistory,
     again: playAgain,
     rules: () => navigate({ to: "/how-to-play" }),
@@ -49,6 +52,7 @@ export function useGameActions({ game, target, pack, onShowHistory }: ActionCont
   const onIdleEnter = () => {
     if (game.run === null) return game.start();
     if (game.run.phase === "revealed") return game.next();
+    if (pendingSuggestion(game.run) !== null) return game.answerSuggestion(true);
     if (game.run.phase === "finished" && target.mode !== "daily") return playAgain();
   };
   return { onAction: (action: string) => handlers[action]?.(), onIdleEnter };

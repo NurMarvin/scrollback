@@ -6,7 +6,8 @@ export const SECONDS_PER_PROMPT = 25;
 
 export type RunMode = "daily" | "unlimited";
 
-export type Miss = { guess: string; isAmbiguous: boolean };
+// A suggestion is the index of the answer Flake asks about; it is cleared when the player says no.
+export type Miss = { guess: string; isAmbiguous: boolean; suggestion?: number };
 
 export type PromptResult = {
   guess: string;
@@ -57,7 +58,25 @@ export function submitGuess(run: Run, prompt: Prompt, guess: string): Run {
     const tier = prompt.answers[verdict.index]?.tier ?? 0;
     return settle(run, { guess, answerIndex: verdict.index, tier });
   }
-  return { ...run, misses: [...run.misses, { guess, isAmbiguous: verdict.kind === "ambiguous" }] };
+  const miss: Miss = { guess, isAmbiguous: verdict.kind === "ambiguous" };
+  if (verdict.kind === "suggested") miss.suggestion = verdict.index;
+  return { ...run, misses: [...run.misses, miss] };
+}
+
+export function pendingSuggestion(run: Run | null): number | null {
+  if (run?.phase !== "asking") return null;
+  return run.misses.at(-1)?.suggestion ?? null;
+}
+
+export function answerSuggestion(run: Run, prompt: Prompt, isAccepted: boolean): Run {
+  const suggestion = pendingSuggestion(run);
+  const last = run.misses.at(-1);
+  if (suggestion === null || last === undefined) return run;
+  if (!isAccepted)
+    return { ...run, misses: [...run.misses.slice(0, -1), { ...last, suggestion: undefined }] };
+  const tier = prompt.answers[suggestion]?.tier ?? 0;
+  const misses = run.misses.slice(0, -1);
+  return settle({ ...run, misses }, { guess: last.guess, answerIndex: suggestion, tier });
 }
 
 export function passPrompt(run: Run): Run {

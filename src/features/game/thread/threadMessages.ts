@@ -2,7 +2,7 @@ import type { APIContainerComponent, APIMessage } from "discord-mana";
 
 import type { Bank, HistoryEvent, Prompt } from "@/shared/bank/bankTypes";
 import { eventAtOrBefore } from "@/shared/bank/eventAtOrBefore";
-import { COMPONENTS_V2 } from "@/shared/chat/components";
+import { buttonRow, COMPONENTS_V2 } from "@/shared/chat/components";
 import { apiUser, PEOPLE } from "@/shared/chat/people";
 import { tierRoleId } from "@/shared/chat/tierRoles";
 import {
@@ -74,14 +74,38 @@ function bestTierBefore(run: Run, position: number): Tier {
     .reduce<Tier>((best, result) => (result.tier > best ? result.tier : best), 0);
 }
 
-function missMessages(misses: readonly Miss[], position: number, tier: Tier): APIMessage[] {
-  return misses.flatMap((miss, index) => {
-    const said = userMessage(idOf(position, 1 + index * 2), miss.guess, tier);
-    if (!miss.isAmbiguous) {
-      return [{ ...said, reactions: [{ count: 1, me: false, emoji: { id: null, name: "❌" } }] }];
-    }
+type MissList = {
+  misses: readonly Miss[];
+  position: number;
+  tier: Tier;
+  prompt: Prompt;
+  isAsking: boolean;
+};
+
+const CROSS = { count: 1, me: false, emoji: { id: null, name: "❌" } };
+
+function suggestionReply(list: MissList, said: APIMessage, miss: Miss, index: number) {
+  const name = list.prompt.answers[miss.suggestion ?? -1]?.name ?? "";
+  const isOpen = list.isAsking && index === list.misses.length - 1;
+  const buttons = buttonRow(
+    { id: "suggestion-yes", label: "Yes", style: 3 },
+    { id: "suggestion-no", label: "No", style: 2 },
+  );
+  return botMessage(idOf(list.position, 2 + index * 2), {
+    ...replyFields(said),
+    content: isOpen ? `Did you mean **${name}**?` : `Did you mean **${name}**? Not answered.`,
+    flags: EPHEMERAL,
+    components: isOpen ? [buttons] : [],
+  });
+}
+
+function missMessages(list: MissList): APIMessage[] {
+  return list.misses.flatMap((miss, index) => {
+    const said = userMessage(idOf(list.position, 1 + index * 2), miss.guess, list.tier);
+    if (miss.suggestion !== undefined) return [said, suggestionReply(list, said, miss, index)];
+    if (!miss.isAmbiguous) return [{ ...said, reactions: [CROSS] }];
     const content = `**${miss.guess}** is close to more than one answer. Type more of the name.`;
-    const hint = botMessage(idOf(position, 2 + index * 2), { ...replyFields(said), content });
+    const hint = botMessage(idOf(list.position, 2 + index * 2), { ...replyFields(said), content });
     return [said, { ...hint, flags: EPHEMERAL }];
   });
 }
@@ -125,11 +149,13 @@ function promptMessages(context: ThreadContext, run: Run, position: number): API
   const isAsking = position === run.position && run.phase === "asking";
   const label = `${position + 1} of ${run.promptIds.length} · ${prompt.packName}`;
   const ask = cardMessage(idOf(position, 0), askCard(prompt, label, isAsking));
-  const misses = missMessages(
-    result?.misses ?? run.misses,
+  const misses = missMessages({
+    misses: result?.misses ?? run.misses,
     position,
-    bestTierBefore(run, position - 1),
-  );
+    tier: bestTierBefore(run, position - 1),
+    prompt,
+    isAsking,
+  });
   if (result === undefined) return [ask, ...misses];
   return [ask, ...misses, ...settledMessages(context, { run, position, prompt, result, ask })];
 }

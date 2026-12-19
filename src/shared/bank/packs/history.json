@@ -2298,7 +2298,7 @@
         },
         {
           "name": "Top.gg",
-          "aliases": ["topgg", "top gg"],
+          "aliases": ["topgg", "top gg", "discordbots.org"],
           "tier": 2,
           "fact": "The largest Discord bot listing site, with a community of over 170,000 members."
         },
@@ -2337,6 +2337,1025 @@
           "name": "Vendroid",
           "tier": 5,
           "fact": "An Android app that loads Discord's mobile site and injects Vencord."
+        },
+        {
+          "name": "Discord Previews",
+          "aliases": ["DiscordPreviews", "@DiscordPreviews"],
+          "tier": 2,
+          "fact": "An account that posts unreleased Discord features; tech sites cite it for tests like 2026's Server Home tab."
+        },
+        {
+          "name": "Verified Server Program",
+          "aliases": ["verified servers", "verified server"],
+          "tier": 3,
+          "fact": "Program that verifies official game servers. Unlike the closed Partner Program, it is open for eligible games."
+        },
+        {
+          "name": "Discord Student Hubs",
+          "aliases": ["student hub", "student hubs", "discord student hub"],
+          "tier": 3,
+          "fact": "A place for students to meet classmates, open only to people with an email address from that school."
+        },
+        {
+          "name": "Discord Bug Bounty",
+          "aliases": ["bug bounty", "bug bounty program", "discord hackerone", "discord bugcrowd"],
+          "tier": 4,
+          "fact": "Discord's security bug bounty moved from HackerOne to Bugcrowd on 20 May 2025, as a private program."
+        },
+        {
+          "name": "Discord Safety Center",
+          "aliases": ["safety center", "safety centre", "discord safety centre"],
+          "tier": 4,
+          "fact": "Discord's hub of safety resources for teens, parents, educators and long-time users."
+        },
+        {
+          "name": "Discord Canary",
+          "aliases": ["canary", "canary build", "canary.discord.com"],
+          "tier": 3,
+          "fact": "The alpha build on desktop, the most unstable version of Discord with the newest updates."
+        },
+        {
+          "name": "Public Test Build",
+          "aliases": ["ptb", "discord ptb", "discord testflight", "ptb.discord.com"],
+          "tier": 3,
+          "fact": "Discord's desktop beta build. On iOS the beta is TestFlight, on Android it is just Beta."
+        },
+        {
+          "name": "Discord Hack Week",
+          "aliases": ["hack week", "hackweek"],
+          "tier": 5,
+          "fact": "A 2019 hackathon where teams of up to five built new Discord bots from scratch."
+        },
+        {
+          "name": "Discord College Ambassadors",
+          "aliases": [
+            "discord ambassadors",
+            "college ambassadors",
+            "campus ambassadors",
+            "discord ambassador program"
+          ],
+          "tier": 5,
+          "fact": "Discord recruited dozens of student ambassadors to help college clubs set up servers."
+        },
+        {
+          "name": "discord.me",
+          "tier": 3,
+          "fact": "A directory of public Discord servers and bots where owners list their own servers."
+        },
+        {
+          "name": "Discord Bot List",
+          "aliases": ["discordbotlist.com"],
+          "tier": 3,
+          "fact": "A listing site for Discord bots, apps and servers at discordbotlist.com."
+        },
+        {
+          "name": "Discords.com",
+          "tier": 4,
+          "fact": "A server list at discords.com for finding public servers to join or listing your own."
+        },
+        {
+          "name": "bots.gg",
+          "aliases": ["discord.bots.gg", "discordbotsgg", "Discord Bots"],
+          "tier": 4,
+          "fact": "Calls itself the original Discord bot list."
+        },
+        {
+          "name": "DiscordServers.com",
+          "aliases": ["discordservers"],
+          "tier": 4,
+          "fact": "A site for finding public Discord servers or listing your own."
+        },
+        {
+          "name": "discordlist.gg",
+          "aliases": ["discordlist"],
+          "tier": 5,
+          "fact": "A list of Discord bots and servers at discordlist.gg."
+        },
+        {
+          "name": "Discord Extreme List",
+          "aliases": ["discordextremelist.xyz"],
+          "tier": 5,
+          "fact": "Calls itself Discord's unbiased list, for bots and servers of all sizes."
+        },
+        {
+          "name": "Infinity Bot List",
+          "aliases": ["infinitybots", "infinitybots.gg", "infinity bots"],
+          "tier": 5,
+          "fact": "A Discord bot list at infinitybots.gg."
+        },
+        {
+          "name": "Void Bots",
+          "aliases": ["voidbots.net"],
+          "tier": 5,
+          "fact": "A list of Discord bots made to promote developers and their bots."
+        },
+        {
+          "name": "Discord Labs",
+          "aliases": ["discordlabs.org"],
+          "tier": 5,
+          "fact": "Free Discord tools and bots for timestamps, colours, fonts and embeds."
+        },
+        {
+          "name": "dsc.gg",
+          "tier": 4,
+          "fact": "A service for custom short Discord invite links."
+        },
+        {
+          "name": "Discord.io",
+          "tier": 4,
+          "fact": "A custom invite service that went offline in August 2023 after a breach of 760,000 members' data."
+        },
+        {
+          "name": "Discord Templates",
+          "aliases": ["discordtemplates.me", "server templates site"],
+          "tier": 4,
+          "fact": "A site with a large range of server templates for all purposes."
+        },
+        {
+          "name": "emoji.gg",
+          "tier": 3,
+          "fact": "A large list of custom emojis for Discord servers and Slack groups."
+        },
+        {
+          "name": "Discohook",
+          "aliases": ["discohook.app", "discohook.org"],
+          "tier": 3,
+          "fact": "A free web tool for creating and sending webhook messages to your server."
+        },
+        {
+          "name": "HammerTime",
+          "aliases": ["hammertime.cyou"],
+          "tier": 4,
+          "fact": "Generates timestamp tags for Discord chat messages."
+        },
+        {
+          "name": "discord.id",
+          "aliases": ["discord id lookup"],
+          "tier": 4,
+          "fact": "An unofficial ID lookup that shows when an account was made, its avatar, banner and badges."
+        },
+        {
+          "name": "snowsta.mp",
+          "aliases": ["snowflake to timestamp"],
+          "tier": 5,
+          "fact": "Converts a Discord snowflake ID into its exact time and date."
+        },
+        {
+          "name": "Lanyard",
+          "aliases": ["lanyard api", "api.lanyard.rest"],
+          "tier": 4,
+          "fact": "Exposes your Discord presence and activities to a REST API and WebSocket."
+        },
+        {
+          "name": "WidgetBot",
+          "aliases": ["widgetbot.io"],
+          "tier": 4,
+          "fact": "Embeds Discord chat widgets on websites."
+        },
+        {
+          "name": "Embed Visualizer",
+          "aliases": ["embed builder", "embed generator"],
+          "tier": 4,
+          "fact": "leovoel's tool for previewing Discord embeds."
+        },
+        {
+          "name": "Discord Userdoccers",
+          "aliases": [
+            "userdoccers",
+            "docs.discord.food",
+            "discord.food",
+            "unofficial user api docs"
+          ],
+          "tier": 5,
+          "fact": "Unofficial documentation for Discord's user API."
+        },
+        {
+          "name": "Discord Resources",
+          "aliases": ["discordresources.com"],
+          "tier": 5,
+          "fact": "A wiki listing Discord resources and utilities, from beginners to power users."
+        },
+        {
+          "name": "Awesome Discord",
+          "tier": 5,
+          "fact": "jacc's curated GitHub list of awesome things on Discord, started in 2017."
+        },
+        {
+          "name": "DiscordChatExporter",
+          "aliases": ["dce", "chat exporter"],
+          "tier": 3,
+          "fact": "Tyrrrz's app that saves Discord chat logs to a file, started in 2017."
+        },
+        {
+          "name": "Discord History Tracker",
+          "aliases": ["dht", "history tracker"],
+          "tier": 5,
+          "fact": "chylex's app and browser script that saves chat history to a file, with an offline viewer."
+        },
+        {
+          "name": "Undiscord",
+          "tier": 4,
+          "fact": "A script to bulk delete all your messages in a server, channel or DM."
+        },
+        {
+          "name": "Spacebar",
+          "aliases": ["fosscord", "spacebar chat", "spacebar.chat"],
+          "tier": 4,
+          "fact": "An open-source reimplementation of the Discord backend in TypeScript."
+        },
+        {
+          "name": "Discord Client Encyclopedia",
+          "aliases": ["discord3rdparties", "client encyclopedia"],
+          "tier": 5,
+          "fact": "A non-exhaustive GitHub collection of third-party Discord clients and mods."
+        },
+        {
+          "name": "Spy.pet",
+          "tier": 4,
+          "fact": "A site that claimed to have scraped billions of public Discord messages and offered them for sale."
+        },
+        {
+          "name": "BotGhost",
+          "aliases": ["botghost.com"],
+          "tier": 3,
+          "fact": "A no-code Discord bot maker that hosts your bot for you."
+        },
+        {
+          "name": "Discord Bot Maker",
+          "aliases": ["dbm"],
+          "tier": 4,
+          "fact": "A bot development tool sold on Steam."
+        },
+        {
+          "name": "A Guide to Discord",
+          "aliases": ["discord wikibook", "wikibooks guide"],
+          "tier": 6,
+          "fact": "A Wikibooks guide to Discord, with a page of the app's easter eggs."
+        },
+        {
+          "name": "Discord Timestamp Generator",
+          "aliases": ["3v.fi", "r.3v.fi", "timestamp generator"],
+          "tier": 5,
+          "fact": "A Discord timestamp generator hosted on 3v.fi."
+        },
+        {
+          "name": "r/Discord_Bots",
+          "aliases": ["discord bots subreddit"],
+          "tier": 4,
+          "fact": "Subreddit for Discord bots, bot development and bot recommendations."
+        },
+        {
+          "name": "r/discordservers",
+          "aliases": ["discordservers subreddit"],
+          "tier": 4,
+          "fact": "Subreddit for sharing and discovering Discord servers."
+        },
+        {
+          "name": "MEE6",
+          "tier": 2,
+          "fact": "Built by Brendan Rius and Anis Belkacem and bootstrapped in France; it says it runs in 22M+ servers."
+        },
+        {
+          "name": "Dyno",
+          "aliases": ["Dyno Bot"],
+          "tier": 2,
+          "fact": "Modular moderation and automod bot run from a web dashboard at dyno.gg; on top.gg since 2016."
+        },
+        {
+          "name": "Carl-bot",
+          "aliases": ["Carl"],
+          "tier": 2,
+          "fact": "Best known for reaction roles (up to 250); about #3 on advaith1's bot ranking with ~12M servers."
+        },
+        {
+          "name": "Dank Memer",
+          "tier": 2,
+          "fact": "Melmsie made it in 2017 while learning JavaScript; famous for its \"pls\" currency commands."
+        },
+        {
+          "name": "Mudae",
+          "tier": 3,
+          "fact": "Waifu/husbando gacha bot: roll with $waifu or $husbando, then claim a character by reacting in time."
+        },
+        {
+          "name": "Pokécord",
+          "tier": 3,
+          "fact": "Pokémon-catching bot by \"Miles\" in about 1.3M servers; its creator shut it down in 2020, citing stress."
+        },
+        {
+          "name": "Pokétwo",
+          "tier": 3,
+          "fact": "Open-source Pokémon-catching bot created in 2020 to replace the defunct Pokécord."
+        },
+        {
+          "name": "Hydra",
+          "aliases": ["Hydra Bot"],
+          "tier": 3,
+          "fact": "Music bot that dropped YouTube support in September 2021, right after the Groovy and Rythm takedowns."
+        },
+        {
+          "name": "Ticket Tool",
+          "tier": 3,
+          "fact": "Support-ticket bot started in 2019; claims 4.6M+ servers and 435M+ tickets."
+        },
+        {
+          "name": "Wick",
+          "aliases": ["Wick Bot"],
+          "tier": 3,
+          "fact": "Anti-nuke security bot that strips power from rogue admins who mass-delete channels or mass-ban."
+        },
+        {
+          "name": "OwO Bot",
+          "aliases": ["OwO"],
+          "tier": 3,
+          "fact": "\"owo hunt\" catches animals for your zoo; its currency is called \"cowoncy\"."
+        },
+        {
+          "name": "UnbelievaBoat",
+          "tier": 3,
+          "fact": "Customizable per-server economy bot, in ~2.6M servers according to top.gg."
+        },
+        {
+          "name": "Karuta",
+          "tier": 3,
+          "fact": "Anime card-collecting bot: k!drop drops 3 cards, with 160,000+ characters to collect."
+        },
+        {
+          "name": "Bloxlink",
+          "tier": 3,
+          "fact": "Links Roblox accounts to Discord accounts and binds Roblox groups to roles."
+        },
+        {
+          "name": "ProBot",
+          "tier": 3,
+          "fact": "Welcome images, logs and moderation; about #6 on advaith1's ranking with ~10M servers."
+        },
+        {
+          "name": "GiveawayBot",
+          "tier": 3,
+          "fact": "Open-source Java giveaway bot by jagrosh (Apache 2.0)."
+        },
+        {
+          "name": "Jockie Music",
+          "aliases": ["Jockie"],
+          "tier": 3,
+          "fact": "Comes as several instances (Jockie Music 1–4) so one server can play music in several voice channels."
+        },
+        {
+          "name": "FredBoat",
+          "tier": 3,
+          "fact": "Open-source Java (JDA) music bot created by Frederikam."
+        },
+        {
+          "name": "Tatsu",
+          "aliases": ["Tatsumaki"],
+          "tier": 3,
+          "fact": "Social and leveling bot; its listing still links tatsumaki.xyz from its old name, Tatsumaki."
+        },
+        {
+          "name": "Arcane",
+          "tier": 3,
+          "fact": "All-in-one leveling bot with XP levels, role rewards and member counters."
+        },
+        {
+          "name": "YAGPDB",
+          "aliases": ["Yet Another General Purpose Discord Bot"],
+          "tier": 4,
+          "fact": "Stands for \"Yet Another General Purpose Discord Bot\"; open-source Go by jonas747."
+        },
+        {
+          "name": "Tupperbox",
+          "aliases": ["Tupper"],
+          "tier": 3,
+          "fact": "Uses webhooks to post as characters called \"tuppers\"; popular for roleplay."
+        },
+        {
+          "name": "PluralKit",
+          "tier": 3,
+          "fact": "Open-source webhook proxy bot for plural systems, originally by xSke."
+        },
+        {
+          "name": "NadekoBot",
+          "aliases": ["Nadeko"],
+          "tier": 4,
+          "fact": "Open-source C#/.NET multipurpose bot by Kwoth, MIT licensed."
+        },
+        {
+          "name": "Craig",
+          "aliases": ["Craig Bot"],
+          "tier": 4,
+          "fact": "Multi-track voice recorder: one audio track per speaker, recordings up to 6 hours."
+        },
+        {
+          "name": "Xenon",
+          "tier": 4,
+          "fact": "Server backup and clone bot that also offers community-made server templates."
+        },
+        {
+          "name": "Rythm",
+          "aliases": ["Rhythm", "Rythm Bot"],
+          "tier": 2,
+          "fact": "Music bot by Yoav Zimet (2016); shut down September 15, 2021 after a YouTube cease-and-desist."
+        },
+        {
+          "name": "Groovy",
+          "aliases": ["Groovy Bot"],
+          "tier": 2,
+          "fact": "Music bot by Nik Ammerlaan; shut down August 30, 2021 after a YouTube cease-and-desist."
+        },
+        {
+          "name": "Red-DiscordBot",
+          "tier": 4,
+          "fact": "Red-DiscordBot: a self-hosted Python bot extended with \"cogs\", repo created January 2016."
+        },
+        {
+          "name": "Modmail",
+          "tier": 4,
+          "fact": "Works as a shared inbox between staff and members, like Reddit's modmail (2017)."
+        },
+        {
+          "name": "Statbot",
+          "tier": 4,
+          "fact": "Analytics bot: message and voice stats by channel, member and hour."
+        },
+        {
+          "name": "Sesh",
+          "tier": 5,
+          "fact": "Calendar and event bot with RSVPs, reminders, time zones and Google Calendar sync."
+        },
+        {
+          "name": "Apollo",
+          "tier": 4,
+          "fact": "Event scheduling and signup bot driven by /event."
+        },
+        {
+          "name": "Loritta",
+          "aliases": ["Lori"],
+          "tier": 4,
+          "fact": "Kotlin (JDA) multipurpose bot by MrPowerGamerBR, AGPL-3.0, in ~3.6M servers."
+        },
+        {
+          "name": "Make it a Quote",
+          "aliases": ["MIAQ"],
+          "tier": 4,
+          "fact": "Mention it in a reply and it turns that message into a quote image."
+        },
+        {
+          "name": "Double Counter",
+          "tier": 4,
+          "fact": "Verification bot that blocks alt accounts by shared IP/device and blocks VPN users."
+        },
+        {
+          "name": "Truth or Dare Bot",
+          "aliases": ["Truth or Dare"],
+          "tier": 4,
+          "fact": "Party bot whose top.gg page claims 1,000,000 servers; also does Would You Rather."
+        },
+        {
+          "name": "EPIC RPG",
+          "aliases": ["Epic RPG Bot"],
+          "tier": 4,
+          "fact": "Text RPG driven by \"rpg hunt\" and \"rpg adventure\"; about 608K servers."
+        },
+        {
+          "name": "Vexera",
+          "tier": 4,
+          "fact": "Ended its music feature after a YouTube notice on July 4, 2023; it had been in 3M+ servers."
+        },
+        {
+          "name": "R. Danny",
+          "aliases": ["RoboDanny", "Robo Danny"],
+          "tier": 6,
+          "fact": "The discord.py author's own bot \"for servers that I like\", open source since 2015."
+        },
+        {
+          "name": "Airhorn Solutions",
+          "aliases": ["Airhorn Bot", "airhornbot", "Airhorn"],
+          "tier": 5,
+          "fact": "Discord's own open-source example bot that blasts airhorns into voice; repo created March 2016."
+        },
+        {
+          "name": "JDA",
+          "aliases": ["Java Discord API"],
+          "tier": 2,
+          "fact": "Java Discord API, repo created December 2015 by DV8FromTheWorld; now lives at discord-jda/JDA."
+        },
+        {
+          "name": "Discord.Net",
+          "aliases": ["dnet"],
+          "tier": 3,
+          "fact": "Unofficial .NET wrapper; its GitHub repo was created August 4, 2015, days before discord.js."
+        },
+        {
+          "name": "DiscordGo",
+          "tier": 3,
+          "fact": "Go bindings for Discord by bwmarrin, repo created November 1, 2015; listed on Discord's Community Resources page."
+        },
+        {
+          "name": "Serenity",
+          "aliases": ["serenity-rs"],
+          "tier": 3,
+          "fact": "Rust library for the Discord API, repo created November 2016; the official list's only Rust entry."
+        },
+        {
+          "name": "Pycord",
+          "tier": 3,
+          "fact": "One of three discord.py forks whose GitHub repos were all created on the same day: August 28, 2021."
+        },
+        {
+          "name": "nextcord",
+          "tier": 3,
+          "fact": "Python wrapper \"forked from discord.py\", repo created August 28, 2021, the same day as Pycord and disnake."
+        },
+        {
+          "name": "disnake",
+          "tier": 4,
+          "fact": "Python fork of discord.py created August 28, 2021; listed on Discord's official Community Resources page."
+        },
+        {
+          "name": "hikari",
+          "tier": 4,
+          "fact": "Python/asyncio wrapper \"built on good intentions\"; repo created August 2020."
+        },
+        {
+          "name": "interactions.py",
+          "aliases": ["discord-py-interactions"],
+          "tier": 4,
+          "fact": "Python bot framework (repo since December 2020); listed on Discord's Community Resources page."
+        },
+        {
+          "name": "DSharpPlus",
+          "tier": 3,
+          "fact": "C# library for Discord bots, repo created September 2016; on Discord's official library list."
+        },
+        {
+          "name": "D++",
+          "aliases": ["DPP"],
+          "tier": 3,
+          "fact": "D++: lightweight C++ library by brainboxdotcc, repo created March 2021; official list's C++ entry."
+        },
+        {
+          "name": "Discord4J",
+          "aliases": ["D4J"],
+          "tier": 3,
+          "fact": "Reactive Java library, repo created November 7, 2015."
+        },
+        {
+          "name": "Javacord",
+          "tier": 4,
+          "fact": "Multithreaded Java library, repo created December 31, 2015."
+        },
+        {
+          "name": "Eris",
+          "tier": 3,
+          "fact": "Node.js library by abalabahaha (2016), who also made a popular permissions calculator at discordapi.com."
+        },
+        {
+          "name": "discordrb",
+          "tier": 4,
+          "fact": "Ruby library; the official list points to the shardlab/discordrb fork (2020)."
+        },
+        {
+          "name": "DiscordPHP",
+          "tier": 4,
+          "fact": "PHP library, repo created August 12, 2015; the official list's only PHP entry."
+        },
+        {
+          "name": "Discordia",
+          "tier": 4,
+          "fact": "Lua library by SinisterRectus that runs on the Luvit runtime (2016)."
+        },
+        {
+          "name": "Kord",
+          "tier": 4,
+          "fact": "Idiomatic Kotlin wrapper for the Discord API, repo created August 2019."
+        },
+        {
+          "name": "Twilight",
+          "aliases": ["twilight-rs"],
+          "tier": 4,
+          "fact": "Rust \"ecosystem of libraries\" for the Discord API, repo created September 1, 2019."
+        },
+        {
+          "name": "Discordeno",
+          "tier": 4,
+          "fact": "TypeScript library for Node and Deno, repo created February 2020."
+        },
+        {
+          "name": "Sapphire",
+          "aliases": ["Sapphire Framework", "@sapphire/framework"],
+          "tier": 4,
+          "fact": "A bot framework built on top of discord.js, maintained by the Sapphire community since 2020."
+        },
+        {
+          "name": "Commando",
+          "aliases": ["discord.js-commando"],
+          "tier": 4,
+          "fact": "The \"official command framework for discord.js\" (2016), now archived."
+        },
+        {
+          "name": "discord.js-selfbot-v13",
+          "aliases": ["discord.js-selfbot", "djs selfbot"],
+          "tier": 4,
+          "fact": "An unofficial discord.js v13 fork for selfbots. It was archived in October 2025."
+        },
+        {
+          "name": "discord-api-types",
+          "tier": 4,
+          "fact": "Up-to-date typings for the Discord API, versioned by API version; listed under \"API Types\" in Discord's docs."
+        },
+        {
+          "name": "Songbird",
+          "tier": 4,
+          "fact": "Async Rust library for the Discord voice API, from the serenity-rs organization."
+        },
+        {
+          "name": "Poise",
+          "tier": 4,
+          "fact": "Command framework for Serenity with features like edit tracking, repo created March 2021."
+        },
+        {
+          "name": "Discum",
+          "aliases": ["Discord-S.C.U.M", "Discord SCUM"],
+          "tier": 5,
+          "fact": "A Python wrapper for userbots and selfbots, published on PyPI as discum."
+        },
+        {
+          "name": "Revenge",
+          "tier": 3,
+          "fact": "A mobile mod that forked Bunny in 2024, with the slogan 'Discord, your way.'"
+        },
+        {
+          "name": "Bunny",
+          "aliases": ["Bunnycord"],
+          "tier": 3,
+          "fact": "A Vendetta fork for Android and iOS, made by the Pyoncord team in 2024. The repo is now archived."
+        },
+        {
+          "name": "EnhancedDiscord",
+          "tier": 4,
+          "fact": "A lightweight desktop mod from 2018. Its README announced the shutdown and said the site would go offline on April 12."
+        },
+        {
+          "name": "moonlight",
+          "tier": 5,
+          "fact": "A desktop mod from 2023 that calls itself 'Yet another Discord mod', with an official extension repository."
+        },
+        {
+          "name": "Unbound",
+          "tier": 4,
+          "fact": "A cross-platform mobile mod for plugins, themes, fonts and icon packs. There was also an earlier desktop project of the same name."
+        },
+        {
+          "name": "BandagedBD",
+          "aliases": ["Bandaged BetterDiscord"],
+          "tier": 4,
+          "fact": "rauenzi's (Zerebos's) fork of Jiiks' BetterDiscord. Its old repo now redirects to the BetterDiscord org's."
+        },
+        {
+          "name": "Pyoncord",
+          "aliases": ["POC"],
+          "tier": 5,
+          "fact": "A 2023 proof-of-concept mobile mod that lazy-loads Metro modules. The name stuck to the team that went on to make Bunny."
+        },
+        {
+          "name": "AliucordRN",
+          "aliases": ["Aliucord React Native"],
+          "tier": 5,
+          "fact": "An attempt to rewrite Aliucord for Discord's new React Native Android app. The repo is archived."
+        },
+        {
+          "name": "Rosiecord",
+          "tier": 5,
+          "fact": "acquitelol's iOS build that wraps Enmity with more modifications."
+        },
+        {
+          "name": "BeautifulDiscord",
+          "tier": 4,
+          "fact": "leovoel's 2016 Python script that only adds hot-reloaded custom CSS to Discord."
+        },
+        {
+          "name": "Vizality",
+          "tier": 6,
+          "fact": "A desktop mod for plugins and themes that ran from 2020 to 2023. The repo is archived."
+        },
+        {
+          "name": "Valenced",
+          "aliases": ["Revenge Next"],
+          "tier": 5,
+          "fact": "A mobile mod from 2026. The Discord Client Encyclopedia lists Revenge Next as rebranded into it."
+        },
+        {
+          "name": "DrDiscord",
+          "aliases": ["Discord Re-envisioned"],
+          "tier": 6,
+          "fact": "Short for 'Discord Re-envisioned': a small 2021 mod that worked alongside others such as BetterDiscord."
+        },
+        {
+          "name": "Hykord",
+          "tier": 6,
+          "fact": "xHyroM's 2022 mod in TypeScript, Zig and JavaScript. It supported BetterDiscord themes."
+        },
+        {
+          "name": "HolyMod",
+          "tier": 6,
+          "fact": "A short-lived mod from December 2021 whose tagline borrowed Powercord's: 'focused on simplicity and performance'."
+        },
+        {
+          "name": "Rikka",
+          "tier": 6,
+          "fact": "A 2022 mod with the tagline 'Free as in freedom client mod'. The repo is archived."
+        },
+        {
+          "name": "DiscoCSS",
+          "tier": 5,
+          "fact": "A tiny CSS injector for Discord on Linux and macOS, written as a shell script."
+        },
+        {
+          "name": "Smartcord",
+          "tier": 6,
+          "fact": "A 2021 'friendly fork of EnhancedDiscord'."
+        },
+        {
+          "name": "GeekCord",
+          "tier": 6,
+          "fact": "A 2021 fork that continued both SmartCord and GooseMod Untethered."
+        },
+        {
+          "name": "Dorpier",
+          "tier": 6,
+          "fact": "A 'script-based client mod for Discord' started in 2021."
+        },
+        {
+          "name": "Suncord",
+          "tier": 6,
+          "fact": "A 2024 Vencord fork by verticalsync, archived the same year."
+        },
+        {
+          "name": "Acord",
+          "aliases": ["Acord Premium"],
+          "tier": 6,
+          "fact": "A Discord mod org that appeared on GitHub in 2023. Its 2026 client is a fork of Equicord."
+        },
+        {
+          "name": "Wintry",
+          "tier": 6,
+          "fact": "An experimental mobile mod from late 2024 with the tagline 'Make your Discord cooler, literally'."
+        },
+        {
+          "name": "Voxi",
+          "tier": 6,
+          "fact": "A mobile mod from 2025 that forked Revenge Classic and calls itself 'the cattiest Discord client'."
+        },
+        {
+          "name": "ShiggyCord",
+          "tier": 5,
+          "fact": "A 2025 mobile mod based on Kettu."
+        },
+        {
+          "name": "Linecord",
+          "tier": 6,
+          "fact": "rniii's work-in-progress mod for the React Native app, started in 2025."
+        },
+        {
+          "name": "CutTheCord",
+          "tier": 5,
+          "fact": "An old modular mod for the Android app, built from Python patches. It is discontinued."
+        },
+        {
+          "name": "Plexcord",
+          "tier": 6,
+          "fact": "A 2025 desktop mod with the tagline 'Taking Discord to the Next Level!'"
+        },
+        {
+          "name": "Sunbird",
+          "tier": 4,
+          "fact": "Started in November 2026: plugins for Discord's new native client on Android, iOS, Windows, macOS and Linux, written in Rust."
+        },
+        {
+          "name": "PhoeCord",
+          "tier": 6,
+          "fact": "A 2026 Rust mod loader for Phoenix, Discord's new native Rust/GPUI client."
+        },
+        {
+          "name": "GoofCord",
+          "tier": 4,
+          "fact": "A configurable, privacy-minded client based on Legcord (ArmCord), with features like message encryption."
+        },
+        {
+          "name": "Crycord",
+          "tier": 6,
+          "fact": "A plugin mod written in Crystal that used BeautifulDiscord's CSS injector. It ran from 2020 to 2022."
+        },
+        {
+          "name": "Demoncord",
+          "tier": 6,
+          "fact": "A discontinued JavaScript mod whose tagline was 'by satanists, for satanists'."
+        },
+        {
+          "name": "BetterDiscord v2",
+          "aliases": ["BDv2", "BD2", "BetterDiscord 2"],
+          "tier": 5,
+          "fact": "Jiiks' BetterDiscord 2.0 rewrite, which reached 2.0.0-beta.6 in the separate JsSucks/BetterDiscordApp repo."
+        },
+        {
+          "name": "VendroidEnhanced",
+          "tier": 6,
+          "fact": "A fork of Vendroid that improves on the original, hosted on nin0's Git server."
+        },
+        {
+          "name": "Equidroid",
+          "tier": 6,
+          "fact": "Equicord on Android as a proof of concept. The repo is archived."
+        },
+        {
+          "name": "ReCord",
+          "tier": 6,
+          "fact": "A work-in-progress mobile mod inspired by Bunny and Revenge. It was archived in 2026."
+        },
+        {
+          "name": "BTLoader",
+          "tier": 5,
+          "fact": "Provided Kettu builds for iOS and planned to move to Rain. The repo is archived."
+        },
+        {
+          "name": "Reseam",
+          "tier": 6,
+          "fact": "A native Android app patcher with patches for the official React Native Discord client."
+        },
+        {
+          "name": "Bluecord",
+          "tier": 5,
+          "fact": "A modded Android build that the Discord Client Encyclopedia flags as malware, with a long history of scams and spying."
+        },
+        {
+          "name": "Cordless",
+          "tier": 3,
+          "fact": "A Go terminal client. Shut down after its developer's own account was banned for a ToS violation."
+        },
+        {
+          "name": "Abaddon",
+          "tier": 3,
+          "fact": "A C++ client with GTK 3 and voice support. Its successor, Acheron, rewrites it in Qt 6."
+        },
+        {
+          "name": "6cord",
+          "tier": 4,
+          "fact": "diamondburned's terminal client in Go, deprecated in favour of gtkcord3."
+        },
+        {
+          "name": "Swiftcord",
+          "aliases": ["Swiftcord v2", "Swiftcord v1"],
+          "tier": 3,
+          "fact": "'A fully native Discord client for macOS built 100% in Swift!'"
+        },
+        {
+          "name": "Discord Messenger",
+          "aliases": ["Discord Messenger-DM"],
+          "tier": 3,
+          "fact": "A Discord-compatible C++ client from 2024 that targets both new and very old versions of Windows."
+        },
+        {
+          "name": "Unicord",
+          "tier": 4,
+          "fact": "A C# client for Windows 10 and Windows 10 Mobile, started in 2018."
+        },
+        {
+          "name": "Aerochat",
+          "tier": 4,
+          "fact": "A Discord client styled to look like Windows Live Messenger 2009."
+        },
+        {
+          "name": "gtkcord3",
+          "aliases": ["GTK3cord"],
+          "tier": 4,
+          "fact": "A GTK3 Discord client in Go that replaced 6cord. Archived in 2022."
+        },
+        {
+          "name": "Discord Lite",
+          "tier": 4,
+          "fact": "An ultra-lightweight native client in Objective-C for vintage and modern Mac OS."
+        },
+        {
+          "name": "OpenCord",
+          "tier": 4,
+          "fact": "An open-source Material You reimplementation of the Discord Android app, in Kotlin."
+        },
+        {
+          "name": "Accord",
+          "tier": 4,
+          "fact": "A Swift Discord client 'for modern Macs', made from 2021 to 2023."
+        },
+        {
+          "name": "Discline",
+          "tier": 4,
+          "fact": "'A terminal Discord client that you can actually use', written in Python and archived."
+        },
+        {
+          "name": "Donacord",
+          "aliases": ["Endcord"],
+          "tier": 4,
+          "fact": "A feature-rich Python terminal client, formerly called Endcord."
+        },
+        {
+          "name": "Serein",
+          "tier": 4,
+          "fact": "'Tiny, Performant & 100% Native' Discord client in Rust, from 2026."
+        },
+        {
+          "name": "purple-discord",
+          "aliases": ["Pidgin Discord"],
+          "tier": 4,
+          "fact": "A libpurple plugin that lets Pidgin and other libpurple messengers connect to Discord."
+        },
+        {
+          "name": "discord-j2me",
+          "tier": 4,
+          "fact": "A Discord client for old Java ME (MIDP 1.0 and 2.0) phones."
+        },
+        {
+          "name": "WebCord",
+          "tier": 3,
+          "fact": "An Electron client by SpacingBat3 that wraps the web app without using the Discord API itself, and also supports Spacebar."
+        },
+        {
+          "name": "discord-screenaudio",
+          "tier": 4,
+          "fact": "A custom client built to stream with audio on Linux. Archived in 2024."
+        },
+        {
+          "name": "DiscordBotClient",
+          "tier": 4,
+          "fact": "Discord Bot Client allows you to use your bot, just like any other user account. </br> (except Friends and Groups)"
+        },
+        {
+          "name": "Acheron",
+          "tier": 5,
+          "fact": "The 2026 rewrite of Abaddon in C++ with Qt 6 Widgets."
+        },
+        {
+          "name": "Quarrel",
+          "tier": 5,
+          "fact": "A client for Windows and Xbox that aimed to bring Discord voice chat to Xbox. The repo is archived."
+        },
+        {
+          "name": "Nightcord",
+          "tier": 6,
+          "fact": "A client built from code taken from other clients and mods, plus malware. Vencord's author published a warning about it."
+        },
+        {
+          "name": "PreMiD",
+          "tier": 2,
+          "fact": "A desktop app and browser extension that shows what you do on websites as Discord Rich Presence. Started in 2018."
+        },
+        {
+          "name": "arRPC",
+          "tier": 3,
+          "fact": "An open Discord RPC server for unusual setups, from the OpenAsar project."
+        },
+        {
+          "name": "CustomRP",
+          "aliases": ["Discord-CustomRP"],
+          "tier": 2,
+          "fact": "A simple Rich Presence manager for Windows 7 and later."
+        },
+        {
+          "name": "vscord",
+          "tier": 3,
+          "fact": "A fully customisable VS Code extension for Discord Rich Presence."
+        },
+        {
+          "name": "Kizzy",
+          "tier": 3,
+          "fact": "A Discord Rich Presence manager for Android, written entirely in Kotlin."
+        },
+        {
+          "name": "Discord Music Presence",
+          "aliases": ["Music Presence"],
+          "tier": 2,
+          "fact": "A desktop app that shows the music you play in any media player as your Discord status."
+        },
+        {
+          "name": "Vencord Installer",
+          "aliases": ["Vencord Installer CLI"],
+          "tier": 2,
+          "fact": "A cross-platform GUI and CLI app from the Vencord org that installs Vencord into the desktop client."
+        },
+        {
+          "name": "BetterDiscord Installer",
+          "aliases": ["BD Installer", "BDInstaller"],
+          "tier": 2,
+          "fact": "A Go program from 2020 that installs, repairs and uninstalls BetterDiscord."
+        },
+        {
+          "name": "Aliucord Manager",
+          "tier": 2,
+          "fact": "Patches and installs Aliucord on Android without root. Aliucord's README says not to uninstall it, because it handles updates."
+        },
+        {
+          "name": "Revenge Manager",
+          "tier": 3,
+          "fact": "The Android app for installing Revenge."
         }
       ]
     }

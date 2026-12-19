@@ -6,6 +6,7 @@ import { newRun } from "@/shared/run/newRun";
 import { readRun, saveRun } from "@/shared/run/runArchive";
 import {
   advance,
+  answerSuggestion,
   expireIfLate,
   passPrompt,
   type Run,
@@ -68,6 +69,8 @@ export function useRun(target: RunTarget, bank: Bank) {
     guess: (text: string) =>
       canPlay && run && prompt && save(submitGuess(run, prompt, text), Date.now()),
     pass: () => canPlay && run && save(passPrompt(run), Date.now()),
+    answerSuggestion: (isAccepted: boolean) =>
+      canPlay && run && prompt && save(answerSuggestion(run, prompt, isAccepted), Date.now()),
     next: () => {
       const at = Date.now();
       if (canPlay && run) save(advance(run, at), at);

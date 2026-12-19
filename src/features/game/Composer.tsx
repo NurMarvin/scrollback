@@ -7,7 +7,12 @@ import {
 import { type ReactNode, type Ref, useImperativeHandle, useRef, useState } from "react";
 
 import type { Prompt } from "@/shared/bank/bankTypes";
-import { type Run, type RunMode, SECONDS_PER_PROMPT } from "@/shared/run/runState";
+import {
+  type Run,
+  type RunMode,
+  SECONDS_PER_PROMPT,
+  pendingSuggestion,
+} from "@/shared/run/runState";
 
 import styles from "./RunThread.module.css";
 
@@ -36,6 +41,14 @@ function contextOf(run: Run | null, prompt: Prompt | undefined): ReactNode {
         <b>Ready?</b> Press Enter for your first prompt
       </>
     );
+  const suggestion = pendingSuggestion(run);
+  if (suggestion !== null) {
+    return (
+      <>
+        Did you mean <b>{prompt?.answers[suggestion]?.name}</b>? Press Enter for yes
+      </>
+    );
+  }
   if (run.phase === "asking")
     return (
       <>
@@ -109,7 +122,8 @@ function AnswerInput({ isAsking, placeholder, onGuess, onIdleEnter, ref }: Answe
   useImperativeHandle(ref, () => ({ focus: () => inputRef.current?.focus() }), []);
   const send = () => {
     if (!isAsking) return onIdleEnter();
-    if (draft.trim() !== "") onGuess(draft);
+    if (draft.trim() === "") return onIdleEnter();
+    onGuess(draft);
     setDraft("");
     inputRef.current?.focus();
   };
