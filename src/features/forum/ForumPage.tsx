@@ -5,7 +5,7 @@ import { useState } from "react";
 import { useBank } from "@/shared/bank/useBank";
 import { ChannelHeader } from "@/shared/layout/ChannelHeader";
 import { ChannelPage } from "@/shared/layout/ChannelPage";
-import { dayKey } from "@/shared/localDate";
+import { dailyNumber, dayKey } from "@/shared/localDate";
 import { dailyRunId } from "@/shared/run/newRun";
 import { type RunPost, usePosts } from "@/shared/run/runArchive";
 import type { RunMode } from "@/shared/run/runState";
@@ -40,14 +40,22 @@ function todayPost(posts: readonly RunPost[], today: string, now: number): RunPo
 function cardsOf({ mode, packId }: ForumPageProps, posts: readonly RunPost[], now: number) {
   if (mode === "daily") {
     const today = dayKey(new Date(now));
-    const pinned = forumCardOf(todayPost(posts, today, now), 0, true);
     const past = posts
       .filter((post) => post.mode === "daily" && post.day !== today)
-      .toSorted((left, right) => right.day.localeCompare(left.day));
-    return [pinned, ...past.map((post, index) => forumCardOf(post, index + 1, false))];
+      .toSorted((left, right) => right.day.localeCompare(left.day))
+      .map((post, index) => forumCardOf(post, index + 1, false));
+    // Days count from local midnight, so behind UTC the first daily may not exist yet.
+    if (dailyNumber(today) < 1) return past;
+    return [forumCardOf(todayPost(posts, today, now), 0, true), ...past];
   }
   const own = posts.filter((post) => post.mode === mode && post.packId === packId);
   return own.map((post, index) => forumCardOf(post, index, false));
+}
+
+function emptyText(mode: RunMode, query: string): string {
+  if (query) return "No posts match your search.";
+  if (mode === "daily") return "Flake posts Daily #1 at midnight, your time.";
+  return "No runs yet. Press New Post to start one.";
 }
 
 export function ForumPage(props: ForumPageProps) {
@@ -91,11 +99,7 @@ export function ForumPage(props: ForumPageProps) {
             </li>
           ))}
         </ol>
-        {cards.length === 0 && (
-          <p className={styles.empty}>
-            {query ? "No posts match your search." : "No runs yet. Press New Post to start one."}
-          </p>
-        )}
+        {cards.length === 0 && <p className={styles.empty}>{emptyText(props.mode, query)}</p>}
       </div>
     </ChannelPage>
   );

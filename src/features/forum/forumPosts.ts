@@ -7,6 +7,7 @@ import {
 
 import { apiUser, PEOPLE } from "@/shared/chat/people";
 import type { RunPost } from "@/shared/run/runArchive";
+import { threadTitleOf } from "@/shared/run/threadTitle";
 import { tierInfo } from "@/shared/tiers";
 
 export type ForumCard = { post: RunPost; thread: APIThreadChannel; firstMessage: APIMessage };
@@ -50,7 +51,7 @@ export function forumCardOf(post: RunPost, position: number, isPinned: boolean):
     id,
     type: 11,
     parent_id: "15",
-    name: post.title,
+    name: post.mode === "daily" ? threadTitleOf("daily", undefined, post.day) : post.title,
     owner_id: author.id,
     message_count: post.lines.length,
     flags: isPinned ? THREAD_PINNED_FLAG : 0,

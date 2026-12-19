@@ -124,9 +124,9 @@ function useOpenPost(pathname: string): OpenPost | null {
   const posts = usePosts();
   const open = postAt(pathname);
   if (open === null) return null;
+  if (open.day) return { forum: open.forum, title: threadTitleOf("daily", undefined, open.day) };
   const saved = posts.find((post) => post.id === open.id)?.title;
-  const fallback = open.day ? threadTitleOf("daily", undefined, open.day) : "Unlimited run";
-  return { forum: open.forum, title: saved ?? fallback };
+  return { forum: open.forum, title: saved ?? "Unlimited run" };
 }
 
 type ThreadAt = (forum: string) => string | undefined;

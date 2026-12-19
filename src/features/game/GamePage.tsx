@@ -44,7 +44,7 @@ export function GamePage({ target }: GamePageProps) {
   const pack = bank.packs.find((candidate) => candidate.id === target.packId);
   const game = useRun(target, bank);
   const actions = useGameActions({ game, target, pack, onShowHistory: () => setView("history") });
-  const title = game.run?.title ?? target.title;
+  const title = target.mode === "daily" ? target.title : (game.run?.title ?? target.title);
   const intro = introText(target.mode, pack, target.day);
   const { reveal, reachedDate, historyState, context } = useThreadContext(game, intro, now);
   return (

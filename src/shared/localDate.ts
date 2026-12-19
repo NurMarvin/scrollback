@@ -1,4 +1,4 @@
-const FIRST_DAILY = new Date(2026, 11, 19);
+const FIRST_DAILY = new Date(2026, 11, 18);
 
 export function dayKey(date: Date): string {
   const month = String(date.getMonth() + 1).padStart(2, "0");
