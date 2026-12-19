@@ -3362,6 +3362,17 @@
           "aliases": ["killedbydiscord", "killedbydiscord.com"],
           "tier": 5,
           "fact": "A fan-made graveyard of Discord features and programs that were removed, discontinued or abandoned, modelled on Killed by Google."
+        },
+        {
+          "name": "Displace",
+          "tier": 5,
+          "fact": "Billed itself as the biggest Discord meta community, for Discord news, help and resources. It soft-shut down on April 3, 2024."
+        },
+        {
+          "name": "Discord Hotline",
+          "aliases": ["hotline"],
+          "tier": 6,
+          "fact": "A server where moderators talk about moderation and Discord meta. You can only join by referral."
         }
       ]
     }
