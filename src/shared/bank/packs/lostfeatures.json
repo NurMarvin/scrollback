@@ -1006,6 +1006,90 @@
           "aliases": ["churro experiment", "ps5 voice", "ps5 voice experiment"],
           "tier": 6,
           "fact": "Experiment 2022-08_churro_experiment is labelled \"PS5 Voice Experiment\"."
+        },
+        {
+          "name": "Tiny Bronco",
+          "aliases": ["2026-08-tiny-bronco", "tinybronco"],
+          "tier": 5,
+          "fact": "Codename for the 2026 teen safety notices: experiment 2026-08-tiny-bronco shows 'We've Launched Additional Protections for Teens' and your age group."
+        },
+        {
+          "name": "Project Tetris",
+          "aliases": ["tetris", "2023-06_project_tetris"],
+          "tier": 6,
+          "fact": "Developer Portal codename for advanced server analytics, like Advanced Audience Insights and Message Reach: members' languages, other servers and leave reasons."
+        },
+        {
+          "name": "Cap",
+          "aliases": ["cap capture", "copy for cap"],
+          "tier": 6,
+          "fact": "Discord's internal coding AI agent. Staff can Shift + click any element in the app to 'Copy for Cap'."
+        },
+        {
+          "name": "Vibegrations → Conjure",
+          "aliases": ["vibegrations", "2026-07-vibegrations"],
+          "tier": 6,
+          "fact": "Conjure's first experiments were named 2026-07-vibegrations-guild and -user. Later ones use the conjure name."
+        },
+        {
+          "name": "Build-a-Bear → Checkpoint 2026",
+          "aliases": ["build-a-bear", "build a bear", "2026-09-build-a-bear"],
+          "tier": 5,
+          "fact": "Experiment 2026-09-build-a-bear gates Checkpoint 2026, the year recap where you build a character."
+        },
+        {
+          "name": "Pinot → Web Presence",
+          "aliases": ["pinot", "web presence", "discoverable content on the web"],
+          "tier": 5,
+          "fact": "The 2026-10 Pinot experiments let admins pick channels whose summaries or messages can appear on the web."
+        },
+        {
+          "name": "Waterwheels",
+          "aliases": ["2026-11-waterwheels-discover", "waterwheel"],
+          "tier": 6,
+          "fact": "Experiment 2026-11-waterwheels-discover asks you to pick up to 10 games you play, then suggests communities."
+        },
+        {
+          "name": "Hexagon → Vice City Theme",
+          "aliases": ["hexagon", "hexagon campaign", "vice city theme", "vice city"],
+          "tier": 5,
+          "fact": "The 2026 Hexagon campaign gave Discord a Vice City colour theme, app icon and Grand Theft Auto display name font, promoted by Rockstar Games."
+        },
+        {
+          "name": "Eclair",
+          "aliases": ["2026-11-eclair", "éclair"],
+          "tier": 6,
+          "fact": "Experiment 2026-11-eclair raises the upload limit for Nitro Basic members to 100 MB."
+        },
+        {
+          "name": "Katsudon",
+          "aliases": ["2025-12-katsudon"],
+          "tier": 6,
+          "fact": "Experiment 2025-12-katsudon, called the premium group experiment in the code. People in it don't get one-day fractional Nitro."
+        },
+        {
+          "name": "Mega Lettuce",
+          "aliases": ["super lettuce", "lettuce", "2026-12-mega-lettuce"],
+          "tier": 6,
+          "fact": "The December 2026 Super Lettuce and Mega Lettuce experiments send ads and Quests requests to a new backend, rs2, in place of the Python API."
+        },
+        {
+          "name": "Guild Spaces → Server Hub",
+          "aliases": ["guild spaces", "guild space", "2026-09-guild-spaces"],
+          "tier": 5,
+          "fact": "Server Hub is called a guild space in the code. Experiment 2026-09-guild-spaces gates its widgets."
+        },
+        {
+          "name": "Frontier Tuning",
+          "aliases": ["frontier", "2026-05-frontier-tuning"],
+          "tier": 6,
+          "fact": "Experiment 2026-05-frontier-tuning caps Go Live in some servers at 1080p and 30 fps, with a lower bitrate."
+        },
+        {
+          "name": "Slayer → Social SDK",
+          "aliases": ["slayer", "social layer", "slayer storefront"],
+          "tier": 5,
+          "fact": "Slayer is short for Social Layer, the code name behind the Discord Social SDK. In the client it covers in-game DMs and game shops like the Marvel Rivals Shop."
         }
       ]
     },

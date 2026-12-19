@@ -3618,6 +3618,236 @@
           "aliases": ["discord phoenix", "phoenix client", "rust client"],
           "tier": 5,
           "fact": "The option to try Discord Phoenix, the app rebuilt in Rust, which Nitro members get through Nitro Early Access."
+        },
+        {
+          "name": "Chat",
+          "aliases": ["chat tab", "chat settings", "text & images", "text and images"],
+          "tier": 2,
+          "fact": "The Chat tab, once called Text & Images, controls inline media, embeds, link previews and emoji."
+        },
+        {
+          "name": "Authorized Apps",
+          "aliases": ["authorized applications", "authorised apps", "oauth apps"],
+          "tier": 3,
+          "fact": "Lists the apps and bots you have given access to your account, and lets you revoke them."
+        },
+        {
+          "name": "Devices",
+          "aliases": [
+            "logged in devices",
+            "sessions",
+            "log out of all known devices",
+            "log out all devices"
+          ],
+          "tier": 3,
+          "fact": "Shows where your account is logged in and lets you log out of the other devices."
+        },
+        {
+          "name": "Gift Inventory",
+          "aliases": ["gifts", "gift code", "redeem code", "redeem gift"],
+          "tier": 3,
+          "fact": "Where you redeem gift codes and see the gifts you have bought."
+        },
+        {
+          "name": "Registered Games",
+          "aliases": ["game activity", "add it", "detected games"],
+          "tier": 4,
+          "fact": "Lists the games Discord has detected on your computer and lets you add one it missed."
+        },
+        {
+          "name": "Windows Settings",
+          "aliases": [
+            "open on startup",
+            "open discord on startup",
+            "minimize to tray",
+            "start minimized",
+            "system tray"
+          ],
+          "tier": 3,
+          "fact": "On desktop it holds startup options, like opening Discord when you log in and closing it to the tray."
+        },
+        {
+          "name": "Advanced",
+          "aliases": ["advanced tab", "advanced settings"],
+          "tier": 3,
+          "fact": "The Advanced tab holds Developer Mode and Hardware Acceleration."
+        },
+        {
+          "name": "Log Out",
+          "aliases": ["logout", "log off", "sign out"],
+          "tier": 1,
+          "fact": "Log Out sits at the very bottom of the User Settings sidebar."
+        },
+        {
+          "name": "What's New",
+          "aliases": ["whats new", "changelog", "change log", "patch notes"],
+          "tier": 4,
+          "fact": "Opens Discord's changelog of recent updates."
+        },
+        {
+          "name": "HypeSquad",
+          "aliases": ["hype squad", "hypesquad online", "hypesquad house"],
+          "tier": 3,
+          "fact": "HypeSquad had its own settings page with a quiz for a house badge. The quiz is no longer available."
+        },
+        {
+          "name": "Friend Requests",
+          "aliases": ["who can add you as a friend", "friend request settings"],
+          "tier": 3,
+          "fact": "Lets you choose who can send you friend requests: everyone, friends of friends or server members."
+        },
+        {
+          "name": "Allow DMs from server members",
+          "aliases": ["server dms", "allow direct messages", "direct messages from server members"],
+          "tier": 3,
+          "fact": "Controls whether people who share a server with you can message you directly. You can also set it per server."
+        },
+        {
+          "name": "Username",
+          "aliases": ["change username", "edit username", "unique username"],
+          "tier": 2,
+          "fact": "My Account is where you change your unique username, which replaced the old name#1234 tags in 2023."
+        },
+        {
+          "name": "Display Name",
+          "aliases": ["display names", "global name"],
+          "tier": 2,
+          "fact": "Since the 2023 username change, your display name is shown in chat in place of your username."
+        },
+        {
+          "name": "Pronouns",
+          "aliases": ["pronoun"],
+          "tier": 2,
+          "fact": "Profiles has a short pronouns field that shows on your profile."
+        },
+        {
+          "name": "About Me",
+          "aliases": ["bio", "about me section"],
+          "tier": 2,
+          "fact": "A short bio on your profile, set in Profiles."
+        },
+        {
+          "name": "Profile Banner",
+          "aliases": ["banner"],
+          "tier": 2,
+          "fact": "Nitro members can put an image or GIF banner at the top of their profile."
+        },
+        {
+          "name": "Avatar Decoration",
+          "aliases": ["avatar decorations", "decoration", "decorations"],
+          "tier": 3,
+          "fact": "An animated frame around your avatar, picked in Profiles."
+        },
+        {
+          "name": "Profile Effect",
+          "aliases": ["profile effects"],
+          "tier": 4,
+          "fact": "An animation that plays over your profile when someone opens it."
+        },
+        {
+          "name": "Server Profiles",
+          "aliases": ["server profile", "per server profile", "server avatar"],
+          "tier": 3,
+          "fact": "Sets a nickname for one server, and for Nitro members a separate avatar and banner too."
+        },
+        {
+          "name": "Input Device",
+          "aliases": ["microphone", "mic", "input"],
+          "tier": 2,
+          "fact": "Voice & Video lets you pick which microphone Discord uses."
+        },
+        {
+          "name": "Output Device",
+          "aliases": ["speakers", "headphones", "output"],
+          "tier": 2,
+          "fact": "Voice & Video lets you pick where Discord plays sound."
+        },
+        {
+          "name": "Input Sensitivity",
+          "aliases": [
+            "automatically determine input sensitivity",
+            "voice activity sensitivity",
+            "sensitivity"
+          ],
+          "tier": 3,
+          "fact": "Sets how loud you must be before voice activity sends your mic. Discord can set it for you."
+        },
+        {
+          "name": "Echo Cancellation",
+          "aliases": ["echo cancelation"],
+          "tier": 3,
+          "fact": "Stops your speakers from being picked up by your mic and echoing back to others."
+        },
+        {
+          "name": "Automatic Gain Control",
+          "aliases": ["agc", "auto gain"],
+          "tier": 4,
+          "fact": "Evens out how loud your mic sounds to others."
+        },
+        {
+          "name": "Quality of Service",
+          "aliases": ["qos", "high packet priority", "quality of service high packet priority"],
+          "tier": 5,
+          "fact": "Asks your router to give Discord's voice traffic priority. Some networks handle it badly."
+        },
+        {
+          "name": "Attenuation",
+          "aliases": ["volume ducking", "ducking"],
+          "tier": 5,
+          "fact": "Lowers other apps' volume while someone is speaking in voice."
+        },
+        {
+          "name": "Font Scaling",
+          "aliases": ["chat font scaling", "font size", "text size"],
+          "tier": 3,
+          "fact": "Changes the size of chat text without zooming the rest of the app."
+        },
+        {
+          "name": "Zoom Level",
+          "aliases": ["zoom", "app zoom"],
+          "tier": 3,
+          "fact": "Scales the whole Discord window. Ctrl and plus or minus change it too."
+        },
+        {
+          "name": "Role Colors",
+          "aliases": ["role colours", "show role colors", "role color", "role colour"],
+          "tier": 4,
+          "fact": "Chooses whether role colours show in names, next to names, or not at all."
+        },
+        {
+          "name": "Sticker Animation",
+          "aliases": ["animate stickers", "sticker animations"],
+          "tier": 4,
+          "fact": "Stickers can animate always, only when you interact with them, or never."
+        },
+        {
+          "name": "Automatically play GIFs",
+          "aliases": ["autoplay gifs", "play gifs"],
+          "tier": 4,
+          "fact": "Plays GIFs whenever Discord is focused, instead of waiting for you to hover them."
+        },
+        {
+          "name": "Link Previews",
+          "aliases": [
+            "embeds",
+            "show embeds",
+            "show embeds and preview website links",
+            "link preview"
+          ],
+          "tier": 4,
+          "fact": "Shows a preview card for links posted in chat."
+        },
+        {
+          "name": "Show spoiler content",
+          "aliases": ["spoilers", "spoiler content"],
+          "tier": 5,
+          "fact": "Reveals spoilers on click, in servers you moderate, or always."
+        },
+        {
+          "name": "Convert emoticons",
+          "aliases": ["automatically convert emoticons", "emoticons"],
+          "tier": 4,
+          "fact": "Turns typed emoticons like :) into emoji as you send them."
         }
       ]
     },
