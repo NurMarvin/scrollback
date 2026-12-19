@@ -31,6 +31,12 @@ pnpm run build    # production build into dist/
 pnpm run check    # format, then lint, types, tests and unused code
 ```
 
+## Contributing
+
+Pull requests are more than welcome for new answers, prompts and packs, and for fixing wrong facts,
+tiers or aliases. Edit the JSON in `src/shared/bank/packs/` and run `pnpm run check` before opening
+one; the tests catch duplicate answers and prompts that give their answer away.
+
 ## License
 
 The code and pack text are licensed under the [Open Software License 3.0](LICENSE). The logos in
