@@ -251,7 +251,8 @@
         {
           "name": "Acord",
           "tier": 5,
-          "fact": "A Discord mod org that appeared on GitHub in 2023. Its 2026 client is a fork of Equicord."
+          "fact": "A Discord mod org that appeared on GitHub in 2023. Its 2026 client is a fork of Equicord.",
+          "aliases": ["Acord Premium"]
         },
         {
           "name": "Wintry",
@@ -380,6 +381,26 @@
           "name": "Sunroof",
           "tier": 5,
           "fact": "verticalsync's 2024 fork of Vesktop, the Vencord desktop app. Archived the same year."
+        },
+        {
+          "name": "Evi",
+          "tier": 5,
+          "fact": "A desktop mod for Windows, macOS and Linux with one built-in store for plugins, themes and wallpapers."
+        },
+        {
+          "name": "reUpdater",
+          "tier": 6,
+          "fact": "An open-source stand-in for Discord's updater.node, with multithreaded downloads and its own update API for client patches."
+        },
+        {
+          "name": "hh3",
+          "tier": 6,
+          "fact": "A private client mod that the Discord Client Encyclopedia lists with almost nothing known about it."
+        },
+        {
+          "name": "Bluecord",
+          "tier": 4,
+          "fact": "A modded Android build that the Discord Client Encyclopedia flags as malware, with a long history of scams and spying."
         }
       ]
     },
@@ -725,6 +746,59 @@
           "name": "RyU",
           "tier": 5,
           "fact": "Powerful Discord Client written in JavaScript. Lightweight, Efficient, Feature-rich. The Discord Client Encyclopedia lists it as broken."
+        },
+        {
+          "name": "Ripcord",
+          "tier": 2,
+          "fact": "The shareware Slack and Discord client last released 0.4.29 in June 2021 and only works on Discord with community patches."
+        },
+        {
+          "name": "Swiftcord v1",
+          "aliases": ["Swiftcordv1"],
+          "tier": 4,
+          "fact": "The open-source, 100% Swift macOS client was abandoned and broke; a closed-source Swiftcord v2 replaced it."
+        },
+        {
+          "name": "6cord",
+          "tier": 3,
+          "fact": "diamondburned's terminal front-end for Discord is listed as broken."
+        },
+        {
+          "name": "Cordless",
+          "tier": 2,
+          "fact": "The low-memory power-user client in Go broke for good after its developer got banned during development."
+        },
+        {
+          "name": "discord-screenaudio",
+          "tier": 4,
+          "fact": "A custom client made to stream with audio on Linux, discontinued once the official app could do it."
+        },
+        {
+          "name": "discord-term",
+          "aliases": ["Discord-Terminal"],
+          "tier": 5,
+          "fact": "An extensible terminal client that worked with bot or user tokens; the repo now only survives in the Wayback Machine."
+        },
+        {
+          "name": "Disorder",
+          "aliases": ["discorder"],
+          "tier": 5,
+          "fact": "A command-line Discord client written in Go, now discontinued."
+        },
+        {
+          "name": "Pesterchum-Discord",
+          "tier": 6,
+          "fact": "A client that made Discord look like the Pesterchum chat app from Homestuck, now discontinued."
+        },
+        {
+          "name": "Scor",
+          "tier": 6,
+          "fact": "A Discord client inside macOS's System Settings app, with Vencord support, now discontinued."
+        },
+        {
+          "name": "Nightcord",
+          "tier": 5,
+          "fact": "A client built from taken code plus malware; the Discord Client Encyclopedia lists it as discontinued and to avoid."
         }
       ]
     },
@@ -906,7 +980,8 @@
         {
           "name": "Discord Classic",
           "tier": 4,
-          "fact": "A bare-bones Discord client in Objective-C for iOS 5 and 6."
+          "fact": "A bare-bones Discord client in Objective-C for iOS 5 and 6.",
+          "aliases": ["Discord Classic continuation"]
         },
         {
           "name": "Kori",
@@ -970,7 +1045,7 @@
         },
         {
           "name": "Discord Messenger",
-          "aliases": ["DM"],
+          "aliases": ["DM", "Discord Messenger-DM"],
           "tier": 2,
           "fact": "A Discord-compatible C++ client from 2024 that targets both new and very old versions of Windows."
         },
@@ -1410,7 +1485,8 @@
         {
           "name": "Reliable Discord-client IRC Daemon",
           "tier": 4,
-          "fact": "Reliable personal discord-client to irc-server translation daemon"
+          "fact": "Reliable personal discord-client to irc-server translation daemon",
+          "aliases": ["rdircd"]
         },
         {
           "name": "DiscordBotClient",
@@ -1441,6 +1517,21 @@
           "name": "Voxa",
           "tier": 4,
           "fact": "A native macOS client built with SwiftUI on WebKit, started in 2024. The repo is archived."
+        },
+        {
+          "name": "Nightcord",
+          "tier": 5,
+          "fact": "A client built from code taken from other clients and mods, plus malware. Vencord's author published a warning about it."
+        },
+        {
+          "name": "Naticord",
+          "tier": 6,
+          "fact": "A Windows client built on DirectUI, Microsoft's undocumented UI framework, through DirectUI.Net."
+        },
+        {
+          "name": "Fshcord",
+          "tier": 6,
+          "fact": "An open, lightweight alternative Discord client that never got past work in progress."
         }
       ]
     },
