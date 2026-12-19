@@ -3848,6 +3848,233 @@
           "aliases": ["automatically convert emoticons", "emoticons"],
           "tier": 4,
           "fact": "Turns typed emoticons like :) into emoji as you send them."
+        },
+        {
+          "name": "Startup Timing",
+          "aliases": ["startup timings", "cold start times"],
+          "tier": 5,
+          "fact": "A developer-only screen with the app's cold start times, which you can copy to the clipboard."
+        },
+        {
+          "name": "Experiments",
+          "aliases": ["experiments tab", "experiment overrides", "experiments overrides active"],
+          "tier": 4,
+          "fact": "A staff and developer page for overriding which experiments you're in. Settings flag it when overrides are active."
+        },
+        {
+          "name": "Experimental Features",
+          "aliases": ["experimental"],
+          "tier": 5,
+          "fact": "Mobile options still in testing: 'These settings are still baking. Try not to get burnt 🔥'"
+        },
+        {
+          "name": "Build Overrides",
+          "aliases": ["build override"],
+          "tier": 5,
+          "fact": "Lets staff switch the app to a different build from settings."
+        },
+        {
+          "name": "Debug Logs",
+          "aliases": ["logs", "upload debug logs", "push notification logs"],
+          "tier": 4,
+          "fact": "Developer settings can show the app's debug logs and upload them for a bug report."
+        },
+        {
+          "name": "Cache Actions",
+          "aliases": ["clear caches", "clear cache", "disk usage"],
+          "tier": 5,
+          "fact": "A developer section that clears the app's caches and measures how much space it uses."
+        },
+        {
+          "name": "Copy Client Info",
+          "aliases": ["client info", "app version", "build number", "js build number"],
+          "tier": 4,
+          "fact": "Developer settings show the app version and build number and copy them for bug reports."
+        },
+        {
+          "name": "Bug Reporter",
+          "aliases": ["create bug report", "report a bug"],
+          "tier": 5,
+          "fact": "Lets staff and testers file a bug report straight from settings."
+        },
+        {
+          "name": "Show Dev Tools",
+          "aliases": ["dev tools", "devtools"],
+          "tier": 5,
+          "fact": "A developer toggle that turns on the app's dev tools."
+        },
+        {
+          "name": "Blocked Users",
+          "aliases": ["blocked", "block list", "blocked accounts"],
+          "tier": 2,
+          "fact": "Lists everyone you have blocked, so you can unblock them."
+        },
+        {
+          "name": "Ignored accounts",
+          "aliases": ["ignored users", "ignore", "ignored"],
+          "tier": 4,
+          "fact": "Lists people you've ignored: their messages are hidden from you without blocking them."
+        },
+        {
+          "name": "Account Standing",
+          "aliases": ["standing"],
+          "tier": 3,
+          "fact": "Shows whether your account has broken any rules, from All good down to Suspended."
+        },
+        {
+          "name": "Backup Codes",
+          "aliases": ["backup code", "recovery codes", "view backup codes"],
+          "tier": 3,
+          "fact": "One-time codes that get you into your account if you lose your authenticator app."
+        },
+        {
+          "name": "Email",
+          "aliases": ["change email", "email address"],
+          "tier": 2,
+          "fact": "My Account is where you change the email address on your account."
+        },
+        {
+          "name": "Phone Number",
+          "aliases": ["phone", "add phone", "change phone number"],
+          "tier": 2,
+          "fact": "You can add a phone number in My Account for verification and SMS backup."
+        },
+        {
+          "name": "Acknowledgements",
+          "aliases": ["licenses", "open source licenses"],
+          "tier": 5,
+          "fact": "Lists the open source software the app is built with."
+        },
+        {
+          "name": "Data Saving Mode",
+          "aliases": ["data saver", "low data mode"],
+          "tier": 4,
+          "fact": "A mobile option that makes Discord use less mobile data."
+        },
+        {
+          "name": "Contrast",
+          "aliases": ["high contrast", "contrast slider", "contrast mode"],
+          "tier": 4,
+          "fact": "An Accessibility option that raises the contrast of text and the interface."
+        },
+        {
+          "name": "Typing Indicator",
+          "aliases": ["custom typing indicator"],
+          "tier": 4,
+          "fact": "Lets you pick a custom typing indicator."
+        },
+        {
+          "name": "24-hour time",
+          "aliases": ["24 hour clock", "12-hour time", "timestamp hour cycle", "24-hour"],
+          "tier": 4,
+          "fact": "Chooses whether timestamps use a 12-hour or a 24-hour clock."
+        },
+        {
+          "name": "Scan QR Code",
+          "aliases": ["qr code", "qr code login", "qr login"],
+          "tier": 3,
+          "fact": "On mobile, scans the QR code on the desktop login page to log you in there."
+        },
+        {
+          "name": "Soundboard Volume",
+          "aliases": ["soundboard"],
+          "tier": 3,
+          "fact": "Sets how loud soundboard sounds play for you, apart from voice."
+        },
+        {
+          "name": "Double tap to react",
+          "aliases": ["double tap", "double tap emoji"],
+          "tier": 3,
+          "fact": "On mobile, double tapping a message adds a reaction."
+        },
+        {
+          "name": "Display Name Styles",
+          "aliases": ["display name style", "display name font", "name styles"],
+          "tier": 3,
+          "fact": "Nitro lets you give your display name a font, effect and colours."
+        },
+        {
+          "name": "With image descriptions",
+          "aliases": ["image descriptions", "alt text"],
+          "tier": 5,
+          "fact": "An Accessibility option for images with descriptions, the alt text people add when uploading."
+        },
+        {
+          "name": "Show Direct Messages in games",
+          "aliases": ["in-game dms", "in game dms", "in-game direct messages"],
+          "tier": 5,
+          "fact": "Lets friends' DMs show up inside games built with the Discord Social SDK."
+        },
+        {
+          "name": "Minimum notification duration",
+          "aliases": ["toast duration", "notification duration"],
+          "tier": 6,
+          "fact": "An Accessibility option that keeps pop-up notices on screen longer."
+        },
+        {
+          "name": "Show exact search result counts",
+          "aliases": ["exact search result counts", "search result counts"],
+          "tier": 6,
+          "fact": "Shows the exact number of search results instead of a rounded one."
+        },
+        {
+          "name": "Encryption",
+          "aliases": ["end-to-end encryption", "e2ee", "verified devices", "dave"],
+          "tier": 4,
+          "fact": "Lists the devices you've verified for end-to-end encrypted voice and video calls."
+        },
+        {
+          "name": "Party Mode",
+          "aliases": ["poggermode", "pogger mode", "power mode", "powermode", "powermode settings"],
+          "tier": 4,
+          "fact": "Called Poggermode in the code and 'Powermode Settings' in analytics: a combo gauge, crowd sounds, confetti and screen shake as you type."
+        },
+        {
+          "name": "Design Systems",
+          "aliases": ["design system"],
+          "tier": 6,
+          "fact": "A staff-only settings page that shows the app's design system components."
+        },
+        {
+          "name": "Text Playground",
+          "tier": 6,
+          "fact": "A staff-only settings page named Text Playground."
+        },
+        {
+          "name": "Intl Testing",
+          "aliases": ["intl", "translation testing"],
+          "tier": 6,
+          "fact": "A staff-only settings page for testing the app's translations."
+        },
+        {
+          "name": "Changelog Override",
+          "aliases": ["change log override"],
+          "tier": 6,
+          "fact": "A staff option to show a chosen changelog in What's New."
+        },
+        {
+          "name": "Client Themes",
+          "aliases": ["color themes", "colour themes", "nitro themes", "gradient themes"],
+          "tier": 2,
+          "fact": "Nitro colour themes that tint the whole app, picked in Appearance."
+        },
+        {
+          "name": "Connected Games",
+          "aliases": ["linked games"],
+          "tier": 4,
+          "fact": "Lists the games you've linked to your Discord account."
+        },
+        {
+          "name": "Sponsored Content Preferences",
+          "aliases": ["sponsored content", "ad preferences", "manage sponsored content"],
+          "tier": 4,
+          "fact": "Controls how ads such as Quests are picked for you."
+        },
+        {
+          "name": "Age Group",
+          "aliases": ["age verification", "confirm age"],
+          "tier": 4,
+          "fact": "Shows whether Discord treats your account as a teen or an adult, and lets you confirm your age."
         }
       ]
     },
