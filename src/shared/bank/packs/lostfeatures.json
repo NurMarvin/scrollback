@@ -1090,6 +1090,18 @@
           "aliases": ["slayer", "social layer", "slayer storefront"],
           "tier": 5,
           "fact": "Slayer is short for Social Layer, the code name behind the Discord Social SDK. In the client it covers in-game DMs and game shops like the Marvel Rivals Shop."
+        },
+        {
+          "name": "Wyvern → Discord",
+          "aliases": ["wyvern"],
+          "tier": 5,
+          "fact": "A loading screen line admits it: \"Discord was almost called Wyvern before we picked our name. Not too proud of that one.\""
+        },
+        {
+          "name": "Campfire → Discord",
+          "aliases": ["campfire"],
+          "tier": 5,
+          "fact": "Campfire was another name Discord went by before it settled on Discord."
         }
       ]
     },
