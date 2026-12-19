@@ -2442,6 +2442,42 @@
           "aliases": ["Opal Nitro", "Nitro Opal"],
           "tier": 5,
           "fact": "The evolving Nitro badge turns Opal after 6+ years of Nitro."
+        },
+        {
+          "name": "Golden Balance badge",
+          "aliases": ["gold balance", "gold hypesquad balance", "golden balance"],
+          "tier": 5,
+          "fact": "Balance won the Snowsgiving 2019 fundraiser, so its badge turned gold until February 3, 2020: the only animated badge Discord has had."
+        },
+        {
+          "name": "Community Server badge",
+          "aliases": ["community badge", "community server"],
+          "tier": 4,
+          "fact": "Shown next to the name of servers with Community features turned on."
+        },
+        {
+          "name": "Public Server badge",
+          "aliases": ["discoverable badge", "public server"],
+          "tier": 4,
+          "fact": "Shown next to the name of servers listed in Discovery."
+        },
+        {
+          "name": "Internal Employee badge",
+          "aliases": ["internal employee only"],
+          "tier": 6,
+          "fact": "Marks servers with the INTERNAL_EMPLOYEE_ONLY feature flag, for Discord staff."
+        },
+        {
+          "name": "Beta tag",
+          "aliases": ["beta"],
+          "tier": 5,
+          "fact": "Marks features still in beta, and is known for sitting slightly off centre."
+        },
+        {
+          "name": "SERVER tag",
+          "aliases": ["server tag on messages", "followed channel tag"],
+          "tier": 5,
+          "fact": "Appears on messages that arrive through a followed announcement channel."
         }
       ]
     }

@@ -1071,6 +1071,194 @@
           "name": "Bastion",
           "tier": 5,
           "fact": "Open-source TypeScript multipurpose bot, repo created February 2017."
+        },
+        {
+          "name": "GiselleBot",
+          "aliases": ["giselle"],
+          "tier": 5,
+          "fact": "A general moderation bot with many functions."
+        },
+        {
+          "name": "GearBot",
+          "tier": 4,
+          "fact": "A general moderation bot, and one of the few apps that ever got the Moderator Programs Alumni badge."
+        },
+        {
+          "name": "Fire",
+          "aliases": ["fire bot"],
+          "tier": 5,
+          "fact": "A moderation and utility bot that keeps up with new Discord features."
+        },
+        {
+          "name": "Blargbot",
+          "aliases": ["blarg"],
+          "tier": 4,
+          "fact": "A fully customisable multi-purpose bot."
+        },
+        {
+          "name": "AutoModerator",
+          "aliases": ["auto moderator"],
+          "tier": 5,
+          "fact": "A general auto-moderation bot built around buttons and dropdowns."
+        },
+        {
+          "name": "Sapphire",
+          "aliases": ["sapphire bot"],
+          "tier": 3,
+          "fact": "A free multi-purpose bot. Discord Resources named it the best newcomer bot of 2023, and it got the Moderator Programs Alumni badge."
+        },
+        {
+          "name": "Beemo",
+          "aliases": ["beemo helper"],
+          "tier": 4,
+          "fact": "An anti-spam bot that spots user-bot raids and mass-bans the raiders on sight."
+        },
+        {
+          "name": "Crosslink",
+          "tier": 5,
+          "fact": "Scores links by reputation so moderators can filter them."
+        },
+        {
+          "name": "Safelink",
+          "tier": 5,
+          "fact": "Catches Nitro scams, Steam scams and explicit links with an AI-backed API."
+        },
+        {
+          "name": "Fish",
+          "aliases": ["fish bot"],
+          "tier": 5,
+          "fact": "Auto-moderates phishing scam links and lets you exempt users and roles."
+        },
+        {
+          "name": "RTS Bot",
+          "tier": 6,
+          "fact": "Shares mental health and wellness resources."
+        },
+        {
+          "name": "Publisher",
+          "aliases": ["auto publisher"],
+          "tier": 5,
+          "fact": "Automatically publishes messages in announcement channels."
+        },
+        {
+          "name": "Activities Bot",
+          "tier": 5,
+          "fact": "Starts voice channel Activities before Discord had a button for them."
+        },
+        {
+          "name": "Reaction",
+          "aliases": ["reaction bot"],
+          "tier": 5,
+          "fact": "Reaction roles with buttons and dropdowns."
+        },
+        {
+          "name": "Datamining Updates",
+          "tier": 5,
+          "fact": "Posts new Discord Datamining commits in your server."
+        },
+        {
+          "name": "Tone Indicator Bot",
+          "aliases": ["tone indicator"],
+          "tier": 6,
+          "fact": "Looks up tone indicators like /j and /srs."
+        },
+        {
+          "name": "AMA",
+          "aliases": ["ama bot", "ask me anything"],
+          "tier": 6,
+          "fact": "Helps host and run Ask Me Anything sessions."
+        },
+        {
+          "name": "Suggester",
+          "tier": 4,
+          "fact": "A suggestions bot that lets server managers collect feedback from members."
+        },
+        {
+          "name": "ThreadPersist",
+          "aliases": ["thread persist"],
+          "tier": 5,
+          "fact": "Keeps threads from auto-archiving unless someone archives them by hand."
+        },
+        {
+          "name": "CleanLeave",
+          "aliases": ["clean leave"],
+          "tier": 6,
+          "fact": "Deletes a member's join message when they leave the server."
+        },
+        {
+          "name": "Iris XP",
+          "aliases": ["iris"],
+          "tier": 5,
+          "fact": "A customisable XP and levelling bot."
+        },
+        {
+          "name": "Wumplus",
+          "tier": 5,
+          "fact": "Does things users can't, like opening Activities, locking emoji and finding games."
+        },
+        {
+          "name": "Antouto",
+          "tier": 6,
+          "fact": "Looks up invites, servers, users and build overrides."
+        },
+        {
+          "name": "Tunes Ninja",
+          "tier": 5,
+          "fact": "Answers a posted song link with the same song on every big music platform."
+        },
+        {
+          "name": "Forms",
+          "aliases": ["forms bot"],
+          "tier": 6,
+          "fact": "Custom forms whose answers arrive in a channel through webhooks."
+        },
+        {
+          "name": "Emoji Guardian",
+          "tier": 6,
+          "fact": "Manages emoji with commands that only the API offers."
+        },
+        {
+          "name": "Now Live",
+          "tier": 5,
+          "fact": "Announces Twitch, YouTube and Trovo streams."
+        },
+        {
+          "name": "TacoShack",
+          "aliases": ["taco shack"],
+          "tier": 4,
+          "fact": "A simulation game where you own and run a taco shack."
+        },
+        {
+          "name": "Tourney Bot",
+          "tier": 5,
+          "fact": "Runs tournament brackets for players and teams inside Discord."
+        },
+        {
+          "name": "TempVoice",
+          "aliases": ["temp voice"],
+          "tier": 4,
+          "fact": "Makes temporary voice channels and deletes them when they empty."
+        },
+        {
+          "name": "Would You",
+          "tier": 4,
+          "fact": "Would You Rather questions with voting and daily messages."
+        },
+        {
+          "name": "Scripty",
+          "tier": 5,
+          "fact": "Free, private speech-to-text for voice channels."
+        },
+        {
+          "name": "Pylon",
+          "tier": 4,
+          "fact": "Let people build and host bots in JavaScript from an online studio, with no server to run."
+        },
+        {
+          "name": "NotifyMe",
+          "aliases": ["notify me"],
+          "tier": 5,
+          "fact": "Announces new YouTube and TikTok posts and Twitch and Kick streams."
         }
       ]
     },

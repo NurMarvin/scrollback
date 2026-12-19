@@ -3381,15 +3381,245 @@
           "fact": "A server where moderators talk about moderation and Discord meta. You can only join by referral."
         },
         {
-          "name": "Displace",
+          "name": "Discord Linux",
           "tier": 5,
-          "fact": "Billed itself as the biggest Discord meta community, for Discord news, help and resources. It soft-shut down on April 3, 2024."
+          "fact": "A fan server for news and help with Discord's Linux app."
         },
         {
-          "name": "Discord Hotline",
-          "aliases": ["hotline"],
+          "name": "Discord Networking",
+          "tier": 5,
+          "fact": "A server where people who help run Discord servers meet and swap advice. Joining needs an access request."
+        },
+        {
+          "name": "Community Architects",
+          "tier": 5,
+          "fact": "Brings community moderators, admins and designers together to build communities."
+        },
+        {
+          "name": "Moderatoren HQ",
+          "aliases": ["modhq", "mod hq"],
+          "tier": 5,
+          "fact": "A German community for moderators and admins, known for its workshops. English speakers are welcome too."
+        },
+        {
+          "name": "The Coding Den",
+          "aliases": ["coding den"],
+          "tier": 4,
+          "fact": "A friendly server that helps new and experienced programmers."
+        },
+        {
+          "name": "The Fish Project",
+          "aliases": ["fish project"],
           "tier": 6,
-          "fact": "A server where moderators talk about moderation and Discord meta. You can only join by referral."
+          "fact": "Spots new phishing attacks before they can be used on users. You can only join by referral."
+        },
+        {
+          "name": "Dev Hub",
+          "tier": 6,
+          "fact": "Developers share ideas and talk Discord meta. You can only join by referral."
+        },
+        {
+          "name": "The Programmers Hangout",
+          "aliases": ["programmers hangout"],
+          "tier": 4,
+          "fact": "A general programming server with a focus on hanging out, open source and career help."
+        },
+        {
+          "name": "Discord Creators",
+          "tier": 6,
+          "fact": "A private server for verified bot developers, server owners and creators."
+        },
+        {
+          "name": "Owners Portal",
+          "tier": 6,
+          "fact": "Connects server owners, bot developers, moderators and digital artists, after verification."
+        },
+        {
+          "name": "Discord Bot Owners",
+          "tier": 6,
+          "fact": "A private server for verified bot developers."
+        },
+        {
+          "name": "Discord Games Lab",
+          "aliases": ["games lab"],
+          "tier": 4,
+          "fact": "The official server of Discord's Games Lab, for playing Poker Night, Chess and Watch Together with friends."
+        },
+        {
+          "name": "Discord Moderator Ecosystem",
+          "aliases": ["moderator ecosystem", "dme"],
+          "tier": 4,
+          "fact": "Discord's official home for moderators, with a handbook and cheat-sheet."
+        },
+        {
+          "name": "Discord For Designers",
+          "tier": 5,
+          "fact": "Mockups, icons and UI kits for designing in Discord's style."
+        },
+        {
+          "name": "Discord Guild Features",
+          "tier": 5,
+          "fact": "A running list of Discord's guild feature flags with descriptions."
+        },
+        {
+          "name": "List of dis.gd URLs",
+          "aliases": ["dis.gd list", "disgd urls"],
+          "tier": 6,
+          "fact": "Lists every dis.gd short link Discord uses."
+        },
+        {
+          "name": "Discord Wiki",
+          "aliases": ["discord fandom wiki", "discord wiki fandom"],
+          "tier": 4,
+          "fact": "The unofficial Discord wiki on Fandom."
+        },
+        {
+          "name": "Nadeko Embed Builder",
+          "tier": 5,
+          "fact": "Builds Discord embeds and exports them as JSON."
+        },
+        {
+          "name": "List of Stickers",
+          "tier": 6,
+          "fact": "Previews and describes every default Discord sticker."
+        },
+        {
+          "name": "All Discord Loading Messages",
+          "aliases": ["discord loading messages"],
+          "tier": 5,
+          "fact": "A GitHub gist that collects every line Discord shows while it loads."
+        },
+        {
+          "name": "Growing A Discord Server",
+          "aliases": ["creating and growing communities"],
+          "tier": 6,
+          "fact": "Jagrosh's guide to creating and growing a community."
+        },
+        {
+          "name": "Discord Protocol Links",
+          "aliases": ["discord:// links"],
+          "tier": 5,
+          "fact": "Lists every discord:// link, which also work in buttons."
+        },
+        {
+          "name": "Discord Build Logger",
+          "tier": 5,
+          "fact": "Logs every Discord build as it ships."
+        },
+        {
+          "name": "Discord Markdown Guide",
+          "tier": 5,
+          "fact": "An in-depth guide to Discord's markdown."
+        },
+        {
+          "name": "All Discord Voice Activities",
+          "tier": 6,
+          "fact": "Lists every voice channel Activity with its ID."
+        },
+        {
+          "name": "Discord Top Servers Stats",
+          "tier": 6,
+          "fact": "A spreadsheet tracking the biggest servers' member counts every hour."
+        },
+        {
+          "name": "Discord Library",
+          "tier": 5,
+          "fact": "A collection of Discord assets, icons, characters and colours."
+        },
+        {
+          "name": "Discord Assets",
+          "tier": 6,
+          "fact": "A list of every icon in the client."
+        },
+        {
+          "name": "Discord Basic Templates",
+          "tier": 6,
+          "fact": "Fan-made server templates for most kinds of community."
+        },
+        {
+          "name": "Discord UI Mockup",
+          "tier": 6,
+          "fact": "A copy of the Discord client's interface, for mockups."
+        },
+        {
+          "name": "Discord Payloads",
+          "tier": 6,
+          "fact": "Documents all of Discord's payloads."
+        },
+        {
+          "name": "Dangercord",
+          "aliases": ["dangerous discord"],
+          "tier": 5,
+          "fact": "Formerly Dangerous Discord, a project that warns users about bad actors."
+        },
+        {
+          "name": "Discord Lookup",
+          "tier": 5,
+          "fact": "Looks up users, servers and invites, with experiment rollouts and features."
+        },
+        {
+          "name": "Discord Recap",
+          "tier": 5,
+          "fact": "Explores your Discord data package in more detail than the explorer that inspired it."
+        },
+        {
+          "name": "Discord Data Package Explorer",
+          "aliases": ["data package explorer"],
+          "tier": 4,
+          "fact": "Androz2091's tool for exploring the data package Discord lets you request."
+        },
+        {
+          "name": "Discord Friends Graph Maker",
+          "aliases": ["friends graph"],
+          "tier": 6,
+          "fact": "Draws a graph of your friends and how they know each other."
+        },
+        {
+          "name": "Scratch For Discord",
+          "aliases": ["s4d"],
+          "tier": 5,
+          "fact": "Builds Discord bots out of Scratch-style blocks, with no code."
+        },
+        {
+          "name": "Discord Colored Text Generator",
+          "aliases": ["ansi text generator"],
+          "tier": 6,
+          "fact": "Makes coloured text for Discord with ANSI code blocks."
+        },
+        {
+          "name": "DiscoTools",
+          "aliases": ["discotools.xyz"],
+          "tier": 6,
+          "fact": "Makes role icons and server icons for free."
+        },
+        {
+          "name": "Experiments Rollouts",
+          "aliases": ["experiment rollouts"],
+          "tier": 5,
+          "fact": "Shows Discord's current experiments and how far each has rolled out."
+        },
+        {
+          "name": "Phisherman",
+          "tier": 5,
+          "fact": "A shared database of phishing and scam links that bots check URLs against."
+        },
+        {
+          "name": "SinkingYachts",
+          "aliases": ["sinking yachts"],
+          "tier": 6,
+          "fact": "A phishing domain API used by anti-scam bots."
+        },
+        {
+          "name": "Phish.gg",
+          "aliases": ["phishgg"],
+          "tier": 6,
+          "fact": "An API for checking links against known phishing sites."
+        },
+        {
+          "name": "The Vaccinator",
+          "aliases": ["vaccinator"],
+          "tier": 6,
+          "fact": "Disarms Discord token stealers by deleting the webhook they send stolen data to."
         }
       ]
     }
