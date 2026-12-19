@@ -2689,6 +2689,96 @@
           "aliases": ["study group", "study groups"],
           "tier": 6,
           "fact": "Listed among the client's experiments as 2021-10_study_group, labelled \"Student hub study group\"."
+        },
+        {
+          "name": "AutoMod",
+          "aliases": ["auto mod", "auto moderation", "automod for all servers"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2022-11_automod_non_community_guilds_release, labelled \"Automod Non-Community Guilds Release\"."
+        },
+        {
+          "name": "Soundboard",
+          "aliases": ["sound board", "soundboard sounds"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2023-11_soundboard_recently_heard_frequently_played, labelled \"Soundboard Recently Heard & Frequently Played\"."
+        },
+        {
+          "name": "Forum channels",
+          "aliases": ["forums", "forum", "forum channel"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-01_forums_non_community, labelled \"Forum non-community\"."
+        },
+        {
+          "name": "App Launcher",
+          "aliases": ["app launcher desktop", "apps launcher"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-11_app_launcher_desktop, labelled \"App Launcher - Desktop\"."
+        },
+        {
+          "name": "Scheduled messages",
+          "aliases": ["schedule messages", "scheduled message", "send later", "message scheduling"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2024-11_scheduled_messages, labelled \"Scheduled Messages\"."
+        },
+        {
+          "name": "Overlay V3",
+          "aliases": ["new overlay", "game overlay", "overlay"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2024-10_overlay_v3, labelled \"Overlay V3 Shared Context OOP\"."
+        },
+        {
+          "name": "Free default stickers",
+          "aliases": ["free stickers", "stickers", "default stickers"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-03_free_discord_stickers, labelled \"Free Default Stickers\"."
+        },
+        {
+          "name": "Server Guide",
+          "aliases": ["server guides", "land on server guide"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-05_land_on_server_guide, labelled \"Land users on server guide\"."
+        },
+        {
+          "name": "Quest Home",
+          "aliases": ["quests tab", "quests home"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-05_quest_home, labelled \"Quest Home\"."
+        },
+        {
+          "name": "What's New",
+          "aliases": ["whats new", "what's new page"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-08_whats_new, labelled \"What's New\"."
+        },
+        {
+          "name": "Referral trials",
+          "aliases": ["referrals", "nitro referral", "referral program", "referral"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-02_referral_trials, labelled \"Referral Trials\"."
+        },
+        {
+          "name": "Activities in group DMs",
+          "aliases": ["activities in gdm", "activities in dms", "activities in group chats"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-01_activities_in_gdm, labelled \"Activities in GDM\"."
+        },
+        {
+          "name": "Settings search",
+          "aliases": ["user settings search", "search settings", "desktop user settings search"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-05_desktop_user_settings_search, labelled \"Desktop User Settings Search\"."
+        },
+        {
+          "name": "Apps in group DMs",
+          "aliases": ["apps in gdms", "bots in group dms", "apps in group chats"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-03_apps_in_gdms, labelled \"Apps in GDMs\"."
+        },
+        {
+          "name": "Friend request spam inbox",
+          "aliases": ["spam inbox", "spam friend requests"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2024-07_friend_request_spam_inbox, labelled \"Friend request spam inbox\"."
         }
       ]
     },
@@ -2699,147 +2789,171 @@
       "answers": [
         {
           "name": "Anime",
-          "aliases": ["anime collection", "anime v2", "anime v3"],
+          "aliases": ["anime collection", "anime 2", "anime 3"],
           "tier": 1,
-          "fact": "One of the five collections on the shelves when the Shop opened in October 2023, with Nervous and In-Love decorations."
+          "fact": "Its tagline in the Shop's own listing: \"Senpai will definitely notice you.\""
         },
         {
           "name": "Fantasy",
-          "aliases": ["fantasy collection", "fantasy v2"],
+          "aliases": ["fantasy collection", "fantasy 2"],
           "tier": 1,
-          "fact": "One of the five launch collections in October 2023: 'Bring your sword and shield to any server you adventure into.'"
+          "fact": "Its tagline in the Shop's own listing: \"You're walking in the forest and notice something magical and shiny.\""
         },
         {
           "name": "Halloween",
           "aliases": ["halloween collection", "halloween 2023"],
           "tier": 1,
-          "fact": "One of the five launch collections in October 2023, pitched with 'What're ya buyin', stranger?'"
+          "fact": "Its tagline in the Shop's own listing: \"Fright and delight your friends, strangers, and friendly strangers.\""
         },
         {
           "name": "Breakfast",
           "aliases": ["breakfast collection", "toast"],
           "tier": 2,
-          "fact": "One of the five launch collections in October 2023: wear a donut, toast or pancakes to show what you ate this morning."
+          "fact": "Its tagline in the Shop's own listing: \"Breakfast is definitely the most important meal of the day.\""
         },
         {
           "name": "Fall",
-          "aliases": ["autumn", "fall collection"],
+          "aliases": ["autumn", "fall collection", "fall 2"],
           "tier": 2,
-          "fact": "One of the five launch collections in October 2023, with a latte to slide next to your icon."
+          "fact": "Its tagline in the Shop's own listing: \"There's a calm and cozy vibe in the air.\""
         },
         {
-          "name": "Winter",
-          "aliases": ["winter collection", "winter 2023"],
+          "name": "Winter Wonderland",
+          "aliases": ["winter", "winter collection", "wonderland"],
           "tier": 2,
-          "fact": "Shop Archives lists it as category WINTER, and its ID dates it to November 2023; the December 2023 changelog announced new Monster and Winter-themed collections."
+          "fact": "Its tagline in the Shop's own listing: \"tis the season\""
         },
         {
           "name": "Cyberpunk",
           "aliases": ["cyber punk", "cyberpunk collection"],
           "tier": 2,
-          "fact": "Shop Archives lists it as category CYBERPUNK, and its ID dates it to January 2024."
+          "fact": "Its tagline in the Shop's own listing: \"Welcome to the neon embrace of the future.\""
         },
         {
           "name": "Pirates",
           "aliases": ["pirate", "pirates collection"],
           "tier": 2,
-          "fact": "Shop Archives lists it as category PIRATES, and its ID dates it to May 2024; Discord's first-anniversary post lists Pirates among the year's themes."
+          "fact": "Its tagline in the Shop's own listing: \"Don yer finest and set course, ye landlubbers.\""
         },
         {
           "name": "Galaxy",
           "aliases": ["galaxy collection", "space"],
           "tier": 2,
-          "fact": "Shop Archives lists it as category GALAXY, and its ID dates it to April 2024."
+          "fact": "Its tagline in the Shop's own listing: \"Reach for the stars.\""
         },
         {
           "name": "Lunar New Year",
-          "aliases": ["chinese new year", "lunar new year collection"],
+          "aliases": ["chinese new year", "lunar new year collection", "year of the dragon"],
           "tier": 2,
-          "fact": "Shop Archives lists it as category LUNAR_NEW_YEAR, and its ID dates it to January 2024."
+          "fact": "Its tagline in the Shop's own listing: \"Roar into the Year of the Dragon.\""
         },
         {
-          "name": "Valentine's",
-          "aliases": ["valentines", "valentines day", "valentine", "valentine's day"],
+          "name": "Valentines",
+          "aliases": ["valentine's", "valentines day", "valentine", "valentine's day"],
           "tier": 2,
-          "fact": "Shop Archives lists it as category VALENTINES, and its ID dates it to January 2025."
-        },
-        {
-          "name": "Winter Wonderland",
-          "aliases": ["wonderland"],
-          "tier": 3,
-          "fact": "Shop Archives lists it as category WINTER_WONDERLAND, and its ID dates it to December 2024."
+          "fact": "Its avatar decorations include Rose Bearer, Angel and Devil."
         },
         {
           "name": "Monsters",
           "aliases": ["monster", "monsters collection"],
           "tier": 3,
-          "fact": "Shop Archives lists it as category MONSTERS, and its ID dates it to November 2023; the December 2023 changelog announced new Monster and Winter-themed collections."
+          "fact": "Its tagline in the Shop's own listing: \"We're not a menace, just misunderstood.\""
         },
         {
           "name": "Elements",
-          "aliases": ["element", "elements collection", "fire and water"],
+          "aliases": ["element", "elements collection"],
           "tier": 3,
-          "fact": "Shop Archives lists it as category ELEMENTS, and its ID dates it to February 2024; the March 2024 changelog pitched its Fire and Water decorations."
+          "fact": "Its tagline in the Shop's own listing: \"Which will you unleash?\""
         },
         {
           "name": "Arcade",
           "aliases": ["arcade collection"],
           "tier": 3,
-          "fact": "Shop Archives lists it as category ARCADE, and its ID dates it to May 2024; the June 2024 changelog announced the Arcade-themed decorations and effects."
+          "fact": "Its tagline in the Shop's own listing: \"Press START to play.\""
         },
         {
           "name": "Lofi Vibes",
           "aliases": ["lofi", "lo-fi vibes", "lofi collection"],
           "tier": 3,
-          "fact": "Shop Archives lists it as category LOFI_VIBES, and its ID dates it to April 2024."
-        },
-        {
-          "name": "Kawaii Mode",
-          "aliases": ["kawaii"],
-          "tier": 3,
-          "fact": "Shop Archives lists it as category KAWAII_MODE, and its ID dates it to November 2024."
-        },
-        {
-          "name": "Steampunk",
-          "aliases": ["steam punk"],
-          "tier": 3,
-          "fact": "Shop Archives lists it as category STEAMPUNK, and its ID dates it to January 2025."
+          "fact": "Its tagline in the Shop's own listing: \"Where chill meets mood.\""
         },
         {
           "name": "Dark Fantasy",
           "aliases": ["dark fantasy collection"],
           "tier": 3,
-          "fact": "Shop Archives lists it as category DARK_FANTASY, and its ID dates it to June 2024."
+          "fact": "Its tagline in the Shop's own listing: \"Approach, wanderer... dangerously charming relics await.\""
         },
         {
           "name": "DISXCORE",
           "aliases": ["disxcore collection", "nitro decorations", "nitro collection"],
           "tier": 3,
-          "fact": "The Nitro-exclusive collection: Nitro members collect its profile effects for free but need an active subscription to use them."
+          "fact": "Its tagline in the Shop's own listing: \"Available to use with an active Nitro subscription.\""
+        },
+        {
+          "name": "Kawaii Mode",
+          "aliases": ["kawaii"],
+          "tier": 3,
+          "fact": "Its avatar decorations include Cat Ear Headset, Bubble Tea and Bunny Zzzs."
+        },
+        {
+          "name": "Steampunk",
+          "aliases": ["steam punk"],
+          "tier": 3,
+          "fact": "Its avatar decorations include Steampunk Cat Ears, Mech Flora and Bowler Hat."
+        },
+        {
+          "name": "Spooky Night",
+          "aliases": ["spooky nights"],
+          "tier": 3,
+          "fact": "Its avatar decorations include Spooky Cat Ears, Candlelight and Crimson Candlelight."
         },
         {
           "name": "Trick or Treat",
           "aliases": ["trick or treat collection", "trick-or-treat"],
           "tier": 3,
-          "fact": "Shop Archives lists it as category TRICK_OR_TREAT, and its ID dates it to September 2025."
+          "fact": "Its decorations come in pairs: Trick Pumpkin and Treat Pumpkin, Trick Spider and Treat Spider, Trick Skull and Treat Skull."
+        },
+        {
+          "name": "Zodiac",
+          "aliases": ["zodiac signs", "star signs", "horoscope"],
+          "tier": 3,
+          "fact": "Its avatar decorations include Aries, Taurus and Gemini."
+        },
+        {
+          "name": "Cosmos",
+          "aliases": ["cosmos collection", "moons"],
+          "tier": 3,
+          "fact": "Its avatar decorations include Moon, Planetary and Comets."
+        },
+        {
+          "name": "Tarot",
+          "aliases": ["tarot cards"],
+          "tier": 3,
+          "fact": "Its avatar decorations include The Fool, The Sun and The Devil."
+        },
+        {
+          "name": "Gothica",
+          "aliases": ["goth", "gothic"],
+          "tier": 3,
+          "fact": "Its avatar decorations include Widow's Hat, She-Bat and He-Bat."
         },
         {
           "name": "Springtoons",
-          "aliases": ["spring toons"],
+          "aliases": ["spring toons", "springtoon"],
           "tier": 4,
-          "fact": "Shop Archives lists it as category SPRINGTOONS, and its ID dates it to March 2024."
+          "fact": "Its tagline in the Shop's own listing: \"You awaken to find yourself in a springtime wonderland.\""
         },
         {
           "name": "Feelin' Retro",
           "aliases": ["feelin retro", "feeling retro", "retro"],
           "tier": 4,
-          "fact": "Shop Archives lists it as category FEELIN_RETRO, and its ID dates it to May 2024."
+          "fact": "Its tagline in the Shop's own listing: \"How ya feelin' today?\""
         },
         {
           "name": "Dojo",
           "aliases": ["dojo collection"],
           "tier": 4,
-          "fact": "Shop Archives lists it as category DOJO, and its ID dates it to July 2024."
+          "fact": "Its avatar decorations include Kabuto, Oni Mask and Straw Hat."
         },
         {
           "name": "The Vault",
@@ -2851,25 +2965,49 @@
           "name": "Mythical Creatures",
           "aliases": ["mythical", "mythical creature"],
           "tier": 4,
-          "fact": "Shop Archives lists it as category MYTHICAL_CREATURES, and its ID dates it to October 2024."
+          "fact": "Its avatar decorations include Kitsune, Unicorn and Phoenix."
         },
         {
-          "name": "Spooky Night",
-          "aliases": ["spooky nights"],
+          "name": "Chibi Cafe",
+          "aliases": ["chibi café", "chibi"],
           "tier": 4,
-          "fact": "Shop Archives lists it as category SPOOKY_NIGHT, and its ID dates it to September 2024."
-        },
-        {
-          "name": "Chibi Café",
-          "aliases": ["chibi cafe", "chibi"],
-          "tier": 4,
-          "fact": "Shop Archives lists it as category CHIBI_CAFE, and its ID dates it to March 2025."
+          "fact": "Its avatar decorations include Berry Bunny, Mochi Bunny and Nibbles."
         },
         {
           "name": "Cozy Valley",
           "aliases": ["cosy valley"],
           "tier": 4,
-          "fact": "Shop Archives lists it as category COZY_VALLEY, and its ID dates it to May 2025."
+          "fact": "Its avatar decorations include Dewdrop, Happy Harvest and Gone Fishin'."
+        },
+        {
+          "name": "Rawr xD",
+          "aliases": ["rawr", "rawr xd collection"],
+          "tier": 4,
+          "fact": "Its avatar decorations include Neon Cat Hoodie, Neon Decora Hair and Neon Spike Choker."
+        },
+        {
+          "name": "GGEZ",
+          "aliases": ["gg ez", "ggez collection"],
+          "tier": 4,
+          "fact": "Its avatar decorations include Copium, Trash and Grass Toucher."
+        },
+        {
+          "name": "Slumber Party",
+          "aliases": ["sleepover", "slumber"],
+          "tier": 4,
+          "fact": "Its avatar decorations include Cat Nap, Panda Onesie and Sleepy Seal."
+        },
+        {
+          "name": "Mood",
+          "aliases": ["mood collection", "k-heart"],
+          "tier": 4,
+          "fact": "Its avatar decorations include K-Heart, Clappy Feet and Umm, Actually."
+        },
+        {
+          "name": "Flux",
+          "aliases": ["flux vol 2", "flux vol. 2", "flux collection"],
+          "tier": 4,
+          "fact": "Its avatar decorations include Neon Glow, Drifting Glow and Electric Aura."
         },
         {
           "name": "10 Days of Discord",
@@ -2881,49 +3019,127 @@
           "name": "Summer Bliss",
           "aliases": ["summer"],
           "tier": 5,
-          "fact": "Shop Archives lists it as category SUMMER_BLISS, and its ID dates it to June 2025."
+          "fact": "Its avatar decorations include a duck, Bubble and Sunflowers."
         },
         {
           "name": "Secret Garden",
           "aliases": ["garden"],
           "tier": 5,
-          "fact": "Shop Archives lists it as category SECRET_GARDEN, and its ID dates it to August 2025."
+          "fact": "Its avatar decorations include Terrarium, Mushcaps and Blossomburst."
         },
         {
           "name": "Lunar Eclipse",
-          "aliases": ["eclipse"],
+          "aliases": ["lunar eclipse collection"],
           "tier": 5,
-          "fact": "Shop Archives lists it as category LUNAR_ECLIPSE, and its ID dates it to August 2025."
+          "fact": "Its avatar decorations include Lunar Flowers, Starlight Tiara and Astral Aura."
+        },
+        {
+          "name": "Solar Eclipse",
+          "aliases": ["solar eclipse collection"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Solar Pulse, Crystal Crown and Astrolabe."
         },
         {
           "name": "Woodland Friends",
           "aliases": ["woodland"],
           "tier": 5,
-          "fact": "Shop Archives lists it as category WOODLAND_FRIENDS, and its ID dates it to September 2025."
+          "fact": "Its avatar decorations include Forest Frolic, Cozy Deer and A Real Fungi."
         },
         {
           "name": "It's Showtime",
           "aliases": ["its showtime", "showtime"],
           "tier": 5,
-          "fact": "Shop Archives lists it as category ITS_SHOWTIME, and its ID dates it to September 2025."
+          "fact": "Its two avatar decorations are colour variants of Lights, Camera, Action!"
         },
         {
-          "name": "Rawr XD",
-          "aliases": ["rawr"],
+          "name": "Insomnia",
+          "aliases": ["insomnia collection"],
           "tier": 5,
-          "fact": "Shop Archives lists it as category RAWR_XD, and its ID dates it to August 2025."
+          "fact": "Its avatar decorations include Starlight Whales, Head In the Clouds and Mirage."
+        },
+        {
+          "name": "Shenanigans",
+          "aliases": ["shenanigans collection"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Nom Kitty, Egg and Chicken Nugget."
         },
         {
           "name": "Zen Protocol",
           "aliases": ["zen"],
-          "tier": 6,
-          "fact": "Shop Archives lists it as category ZEN_PROTOCOL, and its ID dates it to April 2025."
+          "tier": 5,
+          "fact": "Its avatar decorations include Bonsai, Sakura City and Hologram Dragon."
         },
         {
           "name": "Autumn Equinox",
           "aliases": ["equinox"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Twilight Chrysanthemums, Morning Chrysanthemums and Dusk and Dawn."
+        },
+        {
+          "name": "LOVE XP",
+          "aliases": ["lovexp", "love xp collection"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Sweetheart, Heartbreaker and Angel Headphones."
+        },
+        {
+          "name": "Year of the Horse",
+          "aliases": ["horse", "lunar new year 2026"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Horse Gallop, Floral Wreath and Hanging Lanterns."
+        },
+        {
+          "name": "Starlight Magic",
+          "aliases": ["starlight", "magical girl"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Starlight Wand, Cosmic Guardian and Enchanted Ribbon."
+        },
+        {
+          "name": "Fruitables",
+          "aliases": ["fruit"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Ichi-Nyan, Cherry Cream and Bananabelle."
+        },
+        {
+          "name": "Daydreaming",
+          "aliases": ["daydream"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Lily of the Valley, Butterfly Burst and Cosmic Rainbow."
+        },
+        {
+          "name": "Night Terrors",
+          "aliases": ["night terror"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Snack Time, Wraithling and Trapped Souls."
+        },
+        {
+          "name": "Twilight Seas",
+          "aliases": ["twilight sea"],
+          "tier": 5,
+          "fact": "Its avatar decorations include Deepsea Dreams, Fallen Star and Midnight Mantas."
+        },
+        {
+          "name": "Smol Bugs",
+          "aliases": ["small bugs", "bugs"],
           "tier": 6,
-          "fact": "Shop Archives lists it as category AUTUMN_EQUINOX, and its ID dates it to September 2024."
+          "fact": "Its avatar decorations include Busy Bee, Jar of Glowies and Lil' Inchy."
+        },
+        {
+          "name": "Cozy Getaway",
+          "aliases": ["cosy getaway", "getaway"],
+          "tier": 6,
+          "fact": "Its avatar decorations include Cloud Nine, Star Struck and Slow Burn."
+        },
+        {
+          "name": "Gooooal!",
+          "aliases": ["goal", "gooooal", "goooal"],
+          "tier": 6,
+          "fact": "Its avatar decorations include Match Day and Penalty."
+        },
+        {
+          "name": "It's Gametime",
+          "aliases": ["its gametime", "gametime"],
+          "tier": 6,
+          "fact": "Its two avatar decorations are Game Day and Go Sports!"
         }
       ]
     },
@@ -2940,7 +3156,7 @@
         },
         {
           "name": "VALORANT",
-          "aliases": ["valorant collection", "valo"],
+          "aliases": ["valorant collection", "valo", "valorant champions"],
           "tier": 1,
           "fact": "A limited-time collection in spring 2024 with decorations and effects of the Agents Jett, Reyna, Omen and Clove."
         },
@@ -2948,7 +3164,7 @@
           "name": "Genshin Impact",
           "aliases": ["genshin"],
           "tier": 1,
-          "fact": "HoYoverse's Quest offered in-game items and drove an 80% rise in gameplay hours."
+          "fact": "Genshin Impact's first Quest drove an 80% increase in gameplay hours and tripled friend-to-friend streams."
         },
         {
           "name": "Marvel Rivals",
@@ -2960,7 +3176,7 @@
           "name": "SpongeBob SquarePants",
           "aliases": ["spongebob", "sponge bob", "spongebob collection"],
           "tier": 2,
-          "fact": "A Shop collection for the show's 25th anniversary arrived on July 18, 2024."
+          "fact": "The Shop's own tagline for the 2024 collection: \"Celebrate 25 years of nautical nonsense!\""
         },
         {
           "name": "Grand Theft Auto VI",
@@ -2970,9 +3186,15 @@
         },
         {
           "name": "Star Wars",
-          "aliases": ["starwars", "star wars collection"],
+          "aliases": [
+            "starwars",
+            "star wars collection",
+            "mandalorian",
+            "grogu",
+            "the mandalorian and grogu"
+          ],
           "tier": 2,
-          "fact": "A Star Wars collection of profile decorations landed on May the 4th, 2025."
+          "fact": "A Star Wars collection of profile decorations was released on May 4, 2025."
         },
         {
           "name": "Arcane",
@@ -2996,31 +3218,31 @@
           "name": "My Hero Academia",
           "aliases": ["mha", "boku no hero academia", "my hero"],
           "tier": 2,
-          "fact": "A collection of eight avatar decorations and three profile effects arrived in May 2025."
+          "fact": "Discord's first anime collab collection, made with Crunchyroll, arrived on May 21, 2025."
         },
         {
           "name": "PUBG: BATTLEGROUNDS",
           "aliases": ["pubg", "playerunknowns battlegrounds", "battlegrounds"],
           "tier": 2,
-          "fact": "A Discord Quest for PUBG ran in May 2024."
+          "fact": "A May 2024 Quest marked the return of the Erangel Classic map with Discord-exclusive items."
         },
         {
           "name": "Rust",
           "aliases": ["rust game", "rust facepunch"],
           "tier": 3,
-          "fact": "The Rust Shop opened on Discord in May 2026 with a Discord-only 20% sale."
+          "fact": "From May 7, 2026 official Rust skins could be bought and gifted on Discord, with a launch sale of 20% off."
         },
         {
           "name": "Palworld",
           "aliases": ["pal world"],
           "tier": 3,
-          "fact": "Discord's first-anniversary Shop post names Palworld, with VALORANT, as a game the Shop had items for."
+          "fact": "The Shop's own tagline for the 2024 collection: \"New island, new Pals, new adventures!\""
         },
         {
           "name": "Dungeons & Dragons",
           "aliases": ["d&d", "dnd", "dungeons and dragons", "roll20"],
           "tier": 3,
-          "fact": "A Roll20 Adventure and D&D Shop collection arrived in October 2024."
+          "fact": "The Roll20 Adventure & D&D Shop collection of October 2024 marked the game's 50th anniversary."
         },
         {
           "name": "Diablo IV",
@@ -3165,6 +3387,114 @@
           "aliases": ["obsession movie"],
           "tier": 6,
           "fact": "Focus Features used Quests to launch an unknown horror film from a first-time director."
+        },
+        {
+          "name": "Jujutsu Kaisen",
+          "aliases": ["jjk", "jujutsu"],
+          "tier": 2,
+          "fact": "Its Shop collection has decorations such as Yuji's Black Flash, Satoru's Unlimited Void and Sukuna's Slashes."
+        },
+        {
+          "name": "Hello Kitty and Friends",
+          "aliases": ["hello kitty", "sanrio", "kuromi", "cinnamoroll", "my melody"],
+          "tier": 2,
+          "fact": "Its Shop collection has decorations such as Hello Kitty, Cinnamoroll and Pompompurin."
+        },
+        {
+          "name": "Dragon Ball Daima",
+          "aliases": ["dragon ball", "dragonball", "dbz", "goku", "daima"],
+          "tier": 2,
+          "fact": "Its Shop collection has decorations such as Dragon Balls, Gomah and Shenron."
+        },
+        {
+          "name": "Toy Story",
+          "aliases": ["toystory", "woody", "buzz lightyear"],
+          "tier": 2,
+          "fact": "Its Shop collection has decorations such as Woody, Buzz Lightyear and The Clawww."
+        },
+        {
+          "name": "Skibidi Toilet",
+          "aliases": ["skibidi"],
+          "tier": 2,
+          "fact": "Its Shop collection has decorations such as Cameraman Glitch, Speakerwoman and TV Woman."
+        },
+        {
+          "name": "Call of Duty: Black Ops 7",
+          "aliases": ["call of duty", "cod", "black ops 7", "bo7", "black ops"],
+          "tier": 2,
+          "fact": "Its Shop collection has decorations such as Cymbal Monkey, COD Squad Up and Final Circle."
+        },
+        {
+          "name": "League of Legends",
+          "aliases": ["lol", "league", "spirit blossom", "spirit blossom beyond"],
+          "tier": 2,
+          "fact": "Its Spirit Blossom Beyond collection has decorations such as Spirit Blossom Zed, Spirit Blossom Springs Sett and Spirit Blossom Morgana."
+        },
+        {
+          "name": "Spider-Man vs. Venom",
+          "aliases": ["spider-man", "spiderman", "venom", "spider man"],
+          "tier": 3,
+          "fact": "Its Shop collection has decorations such as Spider-Man and Venom."
+        },
+        {
+          "name": "Borderlands 4",
+          "aliases": ["borderlands"],
+          "tier": 3,
+          "fact": "Its Shop collection has decorations such as I'm Dancin'!, Finger Gun and Bandit Mask."
+        },
+        {
+          "name": "Fantastic 4",
+          "aliases": ["fantastic four", "the fantastic four"],
+          "tier": 3,
+          "fact": "Its Shop collection has decorations such as The Thing, Invisible Woman and Mister Fantastic."
+        },
+        {
+          "name": "Mickey & Friends",
+          "aliases": ["mickey mouse", "mickey", "disney", "mickey and friends"],
+          "tier": 3,
+          "fact": "Its Shop collection has decorations such as Mickey Ear Headband, Minnie Ear Headband and Donald Headband."
+        },
+        {
+          "name": "Avatar",
+          "aliases": ["avatar movie", "avatar fire and ash", "pandora", "james cameron's avatar"],
+          "tier": 3,
+          "fact": "Its Shop collection has decorations such as Pandoran Seas, Nightwraith and Playful Ilu."
+        },
+        {
+          "name": "Magic: The Gathering",
+          "aliases": ["mtg", "magic", "magic the gathering"],
+          "tier": 3,
+          "fact": "Its Shop collection has decorations such as White Mana, Blue Mana and Black Mana."
+        },
+        {
+          "name": "Lofi Girl",
+          "aliases": ["lofi girl collection", "chilledcow"],
+          "tier": 3,
+          "fact": "Its Shop collection has decorations such as Lofi Girl Outfit, Playful Lofi Cat and Sleepy ChilledCow."
+        },
+        {
+          "name": "TRON",
+          "aliases": ["tron ares", "tron legacy"],
+          "tier": 4,
+          "fact": "Its Shop collection has decorations such as Light Cycle Wheel, Hologram Disc and Legacy Disc."
+        },
+        {
+          "name": "Civilization VII",
+          "aliases": ["civ 7", "civilization 7", "civ vii", "civilization", "civ"],
+          "tier": 4,
+          "fact": "Its Shop collection has decorations such as Gold Laurel Wreath, Golden Hex and Terrain Tiles."
+        },
+        {
+          "name": "aespa",
+          "aliases": ["aespa collection", "aespa fanlight"],
+          "tier": 4,
+          "fact": "Its Shop collection has decorations such as Rocket Puncher, Got Xenoglossy and the aespa Fanlight."
+        },
+        {
+          "name": "JENNIE",
+          "aliases": ["jennie kim", "blackpink jennie", "ruby hearts"],
+          "tier": 5,
+          "fact": "Her Shop collection is listed with a single decoration, Ruby Hearts."
         }
       ]
     },
@@ -3328,13 +3658,13 @@
           "name": "WEBTOON",
           "aliases": ["webtoons", "wumpus wonderventures"],
           "tier": 4,
-          "fact": "A December 2024 promotion rewarded finding Wumpus in WEBTOON comics with a Nitro trial."
+          "fact": "In December 2024, finding Wumpus hidden in the WEBTOON series School Bus Graveyard earned a Nitro trial."
         },
         {
           "name": "Monster Hunter Now",
           "aliases": ["mh now", "monster hunter", "niantic"],
           "tier": 5,
-          "fact": "In March 2024 Nitro members could claim a reward bundle for Monster Hunter Now."
+          "fact": "From March 19, 2024 Niantic gave Monster Hunter Now players a month of Nitro for the game's six-month anniversary."
         },
         {
           "name": "Picsart",

@@ -1,4 +1,10 @@
-import { MessageResolversContext, UserPopout, useMessageResolvers } from "discord-mana";
+import {
+  MessageMarkdownRendererContext,
+  MessageResolversContext,
+  renderMessageMarkdown,
+  UserPopout,
+  useMessageResolvers,
+} from "discord-mana";
 import { useMemo } from "react";
 
 import { apiUser, avatarUrl, PEOPLE } from "@/shared/chat/people";
@@ -20,11 +26,17 @@ function earnedTiers(stats: Stats): Tier[] {
 }
 
 function bioOf(stats: Stats): string {
-  if (stats.runs === 0) return "Hasn't scrolled back yet. Play #daily to start a streak.";
+  if (stats.runs === 0) return "Hasn't scrolled back yet.\nPlay **#daily** to start a streak.";
+  const average = Math.round(stats.points / stats.runs);
   const found = earnedTiers(stats)
-    .map((tier) => `${stats.tierCounts[tier]} ${tierInfo(tier).name}`)
-    .join(" · ");
-  return `Best run ${stats.best} points, average ${Math.round(stats.points / stats.runs)}.\nAnswers found: ${found || "none yet"}.`;
+    .map((tier) => `${tierInfo(tier).square} **${stats.tierCounts[tier]}**`)
+    .join("  ");
+  return [
+    `**Best run** ${stats.best} · **Average** ${average}`,
+    found && `*Answers found*\n${found}`,
+  ]
+    .filter(Boolean)
+    .join("\n");
 }
 
 function activityOf(stats: Stats, now: Date) {
@@ -55,20 +67,26 @@ export function ProfileCard({ stats, now, onClose }: ProfileCardProps) {
   };
   return (
     <MessageResolversContext value={resolvers}>
-      <UserPopout
-        user={user}
-        guildId="1"
-        guild={SERVER}
-        profile={{
-          user,
-          user_profile: { bio: bioOf(stats), accent_color: color, theme_colors: [color, 0x1a1a1e] },
-        }}
-        roles={tiers.flatMap((tier) => tierRole(tierRoleId(tier)) ?? [])}
-        activities={stats.runs > 0 ? [activityOf(stats, now)] : []}
-        presence={{ status: "online", activities: [] }}
-        closePopout={onClose}
-        disableUserProfileLink
-      />
+      <MessageMarkdownRendererContext value={renderMessageMarkdown}>
+        <UserPopout
+          user={user}
+          guildId="1"
+          guild={SERVER}
+          profile={{
+            user,
+            user_profile: {
+              bio: bioOf(stats),
+              accent_color: color,
+              theme_colors: [color, 0x1a1a1e],
+            },
+          }}
+          roles={tiers.flatMap((tier) => tierRole(tierRoleId(tier)) ?? [])}
+          activities={stats.runs > 0 ? [activityOf(stats, now)] : []}
+          presence={{ status: "online", activities: [] }}
+          closePopout={onClose}
+          disableUserProfileLink
+        />
+      </MessageMarkdownRendererContext>
     </MessageResolversContext>
   );
 }
