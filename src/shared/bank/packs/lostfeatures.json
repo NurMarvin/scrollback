@@ -1,0 +1,3640 @@
+{
+  "pack": "Lost & datamined",
+  "prompts": [
+    {
+      "id": "removed-features",
+      "prompt": "Name something Discord removed, retired or shut down",
+      "hint": "Any era: app features, badges you can no longer earn, programs, perks",
+      "answers": [
+        {
+          "name": "Clyde AI",
+          "aliases": [
+            "clyde",
+            "clyde ai chatbot",
+            "clyde chatbot",
+            "use clyde permission",
+            "clyde leftovers"
+          ],
+          "tier": 1,
+          "fact": "Discord's OpenAI-powered Clyde chatbot was shut down on December 1, 2023, about eight months after launch."
+        },
+        {
+          "name": "Nitro Games",
+          "aliases": ["nitro games catalog", "nitro games library", "nitro game library"],
+          "tier": 2,
+          "fact": "Discord removed the Nitro Games catalog of about 100 titles on October 15, 2019, saying most subscribers never played them."
+        },
+        {
+          "name": "Discriminators",
+          "aliases": ["discriminator", "#0000", "discord tag", "username#0000", "tag numbers"],
+          "tier": 1,
+          "fact": "The 2023 'Pomelo' username change retired #0000 discriminators; migrated accounts report a discriminator of '0'."
+        },
+        {
+          "name": "Activity Feed",
+          "tier": 3,
+          "fact": "Cut in Discord's 'Tidying up Discord' blog post of January 29, 2020, along with the Universal Game Launcher."
+        },
+        {
+          "name": "Universal Game Launcher",
+          "aliases": ["ugl", "game launcher"],
+          "tier": 4,
+          "fact": "Retired in January 2020 when Discord stopped trying to double as a PC game launcher."
+        },
+        {
+          "name": "Library tab",
+          "aliases": ["library", "game library", "games library"],
+          "tier": 3,
+          "fact": "Discord's games Library was axed in early 2020 after feedback showed it wasn't pulling its weight."
+        },
+        {
+          "name": "Discord Store",
+          "aliases": [
+            "store",
+            "game store",
+            "store channels",
+            "selling games",
+            "game selling",
+            "selling games on discord",
+            "self serve game selling",
+            "store channel"
+          ],
+          "tier": 2,
+          "fact": "No new game-selling applications after Dec 1, 2021; store channels and selling game SKUs ended in March 2022."
+        },
+        {
+          "name": "Stage Discovery",
+          "aliases": ["stage discovery portal", "public stages"],
+          "tier": 4,
+          "fact": "Discord sunset Stage Discovery, its public directory of live Stage audio broadcasts, starting October 4, 2021."
+        },
+        {
+          "name": "Remix",
+          "aliases": ["remix image editor", "remix button"],
+          "tier": 4,
+          "fact": "Discord's mobile image/meme editor Remix stopped being available on October 16, 2025."
+        },
+        {
+          "name": "ICYMI",
+          "aliases": ["in case you missed it", "icymi tab"],
+          "tier": 4,
+          "fact": "Discord called ICYMI an experiment and removed it from the app on April 13, 2026."
+        },
+        {
+          "name": "HypeSquad house quiz",
+          "aliases": [
+            "hypesquad quiz",
+            "hypesquad houses",
+            "hypesquad settings tab",
+            "hypesquad",
+            "hypesquad online"
+          ],
+          "tier": 1,
+          "fact": "A Nov 2024 'HypeSquad Removal' experiment swapped the settings tab for a Discord Town Hall invite link."
+        },
+        {
+          "name": "Nitro Classic",
+          "tier": 2,
+          "fact": "Nitro Classic was retired and Nitro Basic took its place; existing Classic subscribers could keep it while active."
+        },
+        {
+          "name": "/roll command",
+          "aliases": ["roll", "roll slash command"],
+          "tier": 6,
+          "fact": "A built-in /roll [start] [end] slash command appeared in an April 7, 2020 build and was removed the very next day."
+        },
+        {
+          "name": "Nitro custom widgets",
+          "aliases": ["custom widgets", "profile custom widgets"],
+          "tier": 5,
+          "fact": "A Nov 3, 2026 client string: 'We're retiring Nitro custom widgets, so this one will be removed soon. Other widgets will remain!'"
+        },
+        {
+          "name": "Monthly Nitro Orbs",
+          "aliases": ["nitro orbs", "monthly orbs", "orb drops", "monthly orb drops"],
+          "tier": 4,
+          "fact": "A Nov 23, 2026 string: 'Monthly Orbs will no longer be included with Nitro'; Orbs already earned are kept."
+        },
+        {
+          "name": "Riot linked roles",
+          "aliases": [
+            "league of legends linked roles",
+            "riot connection linked roles",
+            "riot connection"
+          ],
+          "tier": 5,
+          "fact": "April 2026 strings warned that Linked Roles for League of Legends and Riot would be deprecated from June 12."
+        },
+        {
+          "name": "Battle.net linked roles",
+          "aliases": ["battlenet connection"],
+          "tier": 5,
+          "fact": "July 2026 builds added BATTLENET_CONNECTION_DEPRECATION notices for the Battle.net connection's linked roles."
+        },
+        {
+          "name": "App DMs experiment",
+          "aliases": ["app dms"],
+          "tier": 6,
+          "fact": "June 2025 removed '2024-09_app_dms', which gave DMs with apps a special UI and quick launch."
+        },
+        {
+          "name": "Game application type",
+          "aliases": ["deprecated game", "game apps"],
+          "tier": 5,
+          "fact": "July 2025: application type 'GAME = 1' was renamed 'DEPRECATED_GAME = 1' in the client."
+        },
+        {
+          "name": "First on Discord",
+          "tier": 4,
+          "fact": "Label for timed Discord Store exclusives such as Minion Masters (2018)."
+        },
+        {
+          "name": "Game SDK",
+          "aliases": ["discord game sdk"],
+          "tier": 4,
+          "fact": "Archived and no longer maintained; Discord points developers to the Discord Social SDK instead."
+        },
+        {
+          "name": "Moderator Academy exam",
+          "aliases": ["dma exam", "discord moderator academy exam", "moderator exam"],
+          "tier": 5,
+          "fact": "Exam built from Moderator Academy lessons that gated the Certified Moderator badge."
+        },
+        {
+          "name": "Paid sticker packs",
+          "aliases": [
+            "stickers",
+            "buying stickers",
+            "sticker shop",
+            "sticker packs",
+            "premium stickers"
+          ],
+          "tier": 3,
+          "fact": "In May 2023 Discord stopped selling stickers, made most of them free and refunded people who had bought them."
+        },
+        {
+          "name": "Early Supporter",
+          "tier": 2,
+          "fact": "Given to everyone who bought Nitro before October 10, 2018."
+        },
+        {
+          "name": "HypeSquad Events",
+          "tier": 3,
+          "fact": "For people who repped HypeSquad at events; Discord's help center lists it as no longer obtainable.",
+          "aliases": ["hypesquad events program"]
+        },
+        {
+          "name": "HypeSquad Bravery",
+          "aliases": ["bravery"],
+          "tier": 2,
+          "fact": "House badge from the in-settings quiz; a Nov 2024 experiment replaced the quiz tab with a Town Hall invite."
+        },
+        {
+          "name": "HypeSquad Brilliance",
+          "aliases": ["brilliance"],
+          "tier": 2,
+          "fact": "Quiz-assigned house badge; house texts and the /hypesquad/online endpoint left the client in Sept 2025."
+        },
+        {
+          "name": "HypeSquad Balance",
+          "aliases": ["balance"],
+          "tier": 2,
+          "fact": "In March 2019 Balance members got a special badge for winning the King of the Hat HypeSquad tournament."
+        },
+        {
+          "name": "Early Verified Bot Developer",
+          "aliases": [
+            "early verified developer",
+            "verified bot developer",
+            "verified developer badge"
+          ],
+          "tier": 2,
+          "fact": "Stopped being granted for bots submitted for verification after August 19, 2020."
+        },
+        {
+          "name": "Moderator Programs Alumni",
+          "aliases": [
+            "certified discord moderator",
+            "certified moderator",
+            "discord certified moderator",
+            "moderator alumni",
+            "moderator program",
+            "certified moderator program",
+            "discord moderator program"
+          ],
+          "tier": 4,
+          "fact": "Began as the Certified Discord Moderator badge; now thanks people in the mod programs before December 1, 2022."
+        },
+        {
+          "name": "Active Developer",
+          "aliases": ["active developer badge"],
+          "tier": 2,
+          "fact": "Discord's developer help center says the Active Developer Badge was decommissioned and can't be earned."
+        },
+        {
+          "name": "Legacy Username",
+          "aliases": ["originally known as"],
+          "tier": 2,
+          "fact": "Optional badge for accounts that had an old name#0000 username before the 2023 username change."
+        },
+        {
+          "name": "Last Meadow Online badge",
+          "tier": 4,
+          "fact": "Limited-edition badge for helping defeat Grass Toucher in the April 2026 Last Meadow Online event."
+        },
+        {
+          "name": "King of the Hat winner badge",
+          "aliases": ["king of the hat", "king of the hat tournament"],
+          "tier": 6,
+          "fact": "Temporary 2019 badge for HypeSquad Balance's tournament win; its experiment was removed in June 2019."
+        },
+        {
+          "name": "Server Home",
+          "aliases": ["server home beta", "home tab", "guild home", "guild feed", "community home"],
+          "tier": 4,
+          "fact": "The Server Home beta, a feed of a community's best moments, was phased out from March 22, 2023."
+        },
+        {
+          "name": "Party Mode",
+          "aliases": ["birthday party mode", "bir7hday party mode"],
+          "tier": 4,
+          "fact": "Party Mode and its video background were sunset once Discord's seventh birthday celebration ended in 2022."
+        },
+        {
+          "name": "Voice filters",
+          "aliases": ["voice filter", "voice changer", "voice changers"],
+          "tier": 4,
+          "fact": "Discord tested voice filters with a small group, then ended the experiment and rolled the feature back."
+        },
+        {
+          "name": "Windows 7 support",
+          "aliases": ["windows 7", "windows 8", "windows 8.1 support", "win7"],
+          "tier": 4,
+          "fact": "Discord stopped supporting Windows 7, 8 and 8.1 on March 15, 2024."
+        },
+        {
+          "name": "Nitro Squad",
+          "aliases": ["nitro squad beta", "nitro squad plan", "shared nitro plan"],
+          "tier": 5,
+          "fact": "The Nitro Squad beta, a plan shared with five friends in Australia and France, is ending with its December 2026 renewal."
+        },
+        {
+          "name": "TikTok LIVE role connection",
+          "aliases": [
+            "tiktok connection",
+            "tiktok live subscription role",
+            "tiktok linked role",
+            "tiktok live"
+          ],
+          "tier": 5,
+          "fact": "Setting up a new Discord role connection for TikTok LIVE Subscriptions is no longer available."
+        },
+        {
+          "name": "32-bit Windows support",
+          "aliases": ["32 bit windows", "32-bit client", "32 bit", "32-bit windows"],
+          "tier": 5,
+          "fact": "Discord stopped supporting 32-bit Windows on June 15, 2024."
+        }
+      ]
+    },
+    {
+      "id": "seasonal-events",
+      "prompt": "Name a Discord yearly event or prank, or something from one",
+      "hint": "Winter charity drives, October themes, joke updates, rewards and limited sound packs",
+      "answers": [
+        {
+          "name": "Snowsgiving",
+          "tier": 1,
+          "fact": "Discord's December event; the Snowsgiving 2021 server became the first Discord server to pass 1 million members."
+        },
+        {
+          "name": "April Fools",
+          "aliases": ["april fools day", "april 1"],
+          "tier": 1,
+          "fact": "Discord has run April 1 jokes since at least 2018's @someone; 2024's loot box video passed 1.4 billion views."
+        },
+        {
+          "name": "Halloween",
+          "aliases": [
+            "halloween event",
+            "spooky season",
+            "halloween theme",
+            "halloween sound pack",
+            "spooky"
+          ],
+          "tier": 1,
+          "fact": "Yearly themed client; the Oct 16, 2025 '2025-10_halloween_holiday' experiment brought a Halloween call sound."
+        },
+        {
+          "name": "Nitroween",
+          "tier": 3,
+          "fact": "October gifting promo: 'Gift Nitro this October and get this exclusive, spoOoky decoration for free!' (2024)."
+        },
+        {
+          "name": "Cauldron Chaos",
+          "tier": 4,
+          "fact": "Halloween 2026 promo: 'Something spooky is brewing. Unlock your exclusive Halloween item before it's gone.'"
+        },
+        {
+          "name": "Trick and Treat app icons",
+          "aliases": ["halloween app icons", "trick icon", "treat icon", "trick or treat icons"],
+          "tier": 4,
+          "fact": "A Sept 2025 '2025-09-halloween-app-icons' experiment added premium app icons named Trick and Treat."
+        },
+        {
+          "name": "Discord's birthday",
+          "aliases": ["birthday", "discord birthday", "blurpthday", "discord anniversary"],
+          "tier": 2,
+          "fact": "Discord celebrates each May; its sixth 'Blurpthday' on May 13, 2021 launched the new logo and brighter blurple."
+        },
+        {
+          "name": "Checkpoint",
+          "aliases": ["year in review", "discord wrapped", "checkpoint 2025"],
+          "tier": 2,
+          "fact": "Discord's first year-in-review recap, rolled out worldwide from December 4, 2025."
+        },
+        {
+          "name": "Winter Holiday",
+          "aliases": [
+            "winter holiday theme",
+            "winter 2025 holiday",
+            "christmas",
+            "christmas theme"
+          ],
+          "tier": 2,
+          "fact": "December themes ran as experiments: '2024-12_winter_holiday', then 'Winter 2025 Holiday' from Dec 17, 2025."
+        },
+        {
+          "name": "Seasonal gifting",
+          "aliases": ["holiday gifting", "seasonal gifting coachmark"],
+          "tier": 5,
+          "fact": "Nitro gift pushes with coachmarks SEASONAL_GIFTING_COACHMARK_2022 and _2023, cleaned out of the code in Sept 2025."
+        },
+        {
+          "name": "Pride Month charity competition",
+          "aliases": ["pride month", "pride charity competition"],
+          "tier": 6,
+          "fact": "June 2019: the HypeSquad house that won the Pride Month Charity competition got a limited-time badge."
+        },
+        {
+          "name": "To Write Love on Her Arms",
+          "aliases": ["twloha"],
+          "tier": 4,
+          "fact": "Snowsgiving 2021, the event's fifth year, raised $512,000 for this depression-support nonprofit."
+        },
+        {
+          "name": "1 million member server",
+          "aliases": ["million member server", "1 million members", "snowsgiving server"],
+          "tier": 3,
+          "fact": "The Snowsgiving 2021 server was the first Discord server to reach 1,000,000 members."
+        },
+        {
+          "name": "Wumpus sent to space",
+          "aliases": ["wumpus in space", "wumpus to space", "wumpus space launch"],
+          "tier": 4,
+          "fact": "The Snowsgiving 2021 finale sent mascot Wumpus into space."
+        },
+        {
+          "name": "Snowball bot",
+          "aliases": ["snowball", "snowball fight", "snowball throwing bot"],
+          "tier": 4,
+          "fact": "A snowball-throwing bot was one of 2021's eight days of 'Snowy Surprises'."
+        },
+        {
+          "name": "Snowy Surprises",
+          "tier": 5,
+          "fact": "2021's eight-day reward drop on the Snowsgiving site: emojis, video backgrounds, Nitro sticker packs and a bot."
+        },
+        {
+          "name": "Snowsgiving video backgrounds",
+          "aliases": [
+            "blurple blizzard",
+            "winter wilderness",
+            "cracklin n cozy",
+            "video backgrounds"
+          ],
+          "tier": 4,
+          "fact": "2021's limited camera backgrounds were named Blurple Blizzard, Winter Wilderness and Cracklin 'n' Cozy."
+        },
+        {
+          "name": "Snowsgiving emoji pack",
+          "aliases": ["emoji pack", "snowsgiving emojis"],
+          "tier": 3,
+          "fact": "Free Snowsgiving emoji packs were released for 2020 and 2021, plus an animated pack for Nitro users."
+        },
+        {
+          "name": "Snowsgiving sound pack",
+          "aliases": ["snowsgiving sounds", "snowy sounds", "snowsgiving sound"],
+          "tier": 3,
+          "fact": "A 'Snowsgiving' sound pack appeared in Dec 2021; 2022's experiment toggled it with a 'Snowy Theme'."
+        },
+        {
+          "name": "Snowsgiving Bot",
+          "aliases": ["snowsgiving daily quests", "daily quests bot"],
+          "tier": 4,
+          "fact": "2022 loading tip: 'Add the Snowsgiving Bot to your server for daily quests & rewards!'"
+        },
+        {
+          "name": "Minion Masters tournament",
+          "aliases": ["minion masters"],
+          "tier": 5,
+          "fact": "Snowsgiving 2018 featured a $25,000 tournament in First on Discord title Minion Masters."
+        },
+        {
+          "name": "Snowy role icons",
+          "aliases": ["role icons"],
+          "tier": 4,
+          "fact": "Snowy Role Icons were part of the Snowsgiving 2021 rewards."
+        },
+        {
+          "name": "HypeSquad Snowsgiving badges",
+          "aliases": ["snowsgiving badges"],
+          "tier": 6,
+          "fact": "Dec 2018 code added a '2019-01_hypesquad_snowsgiving_badges' experiment and a SnowsgivingHypeSquadHouseWinners constant."
+        },
+        {
+          "name": "Snowsgiving Tale",
+          "aliases": ["snowsgiving tale 2022"],
+          "tier": 6,
+          "fact": "Snowsgiving 2022 got its own microsite at snowsgiving-tale-2022.discord.com."
+        },
+        {
+          "name": "@someone",
+          "aliases": ["at someone", "someone mention"],
+          "tier": 2,
+          "fact": "April Fools 2018: a fake '@someone' mention that pinged a random person; a 2018-4_april-fools experiment powered it."
+        },
+        {
+          "name": "Deleted Light Theme",
+          "aliases": [
+            "light theme",
+            "we deleted light theme",
+            "no light theme",
+            "light theme deleted"
+          ],
+          "tier": 2,
+          "fact": "April 1, 2019: the update note just said 'We deleted Light Theme'. It came back the next day."
+        },
+        {
+          "name": "Lil Yachty sound pack",
+          "aliases": ["lil yachty", "yachty"],
+          "tier": 3,
+          "fact": "One of three limited April Fools 2021 notification sound packs, available until April 9, 2021."
+        },
+        {
+          "name": "My Uncle sound pack",
+          "aliases": ["my uncle", "uncle", "discords uncle"],
+          "tier": 4,
+          "fact": "April Fools 2021 pack voiced by 'Discord's uncle'; in code it was SOUNDPACK_UNCLE_LABEL: 'My Uncle'."
+        },
+        {
+          "name": "Chaos sound pack",
+          "aliases": ["chaos"],
+          "tier": 4,
+          "fact": "The third April Fools 2021 pack; Yachty, Uncle and Chaos were deleted from the code in March 2023."
+        },
+        {
+          "name": "Detune sound pack",
+          "aliases": ["detune", "discord but somethings off"],
+          "tier": 5,
+          "fact": "April Fools 2023's DETUNE pack was described in the code as 'discord but something's off'."
+        },
+        {
+          "name": "Loot boxes",
+          "aliases": ["loot box", "lootbox", "discord loot boxes"],
+          "tier": 1,
+          "fact": "April 1, 2024: free loot boxes with nine game items; the 17-second promo got ~1.4 billion YouTube views in a day."
+        },
+        {
+          "name": "Clown avatar decoration",
+          "aliases": ["clown", "clown decoration"],
+          "tier": 3,
+          "fact": "Opening all nine April Fools 2024 loot box items unlocked a Clown avatar decoration."
+        },
+        {
+          "name": "The Last Meadow",
+          "aliases": ["last meadow"],
+          "tier": 2,
+          "fact": "April Fools 2025: a clicker game inside Discord, playable until April 7, 2025; its strings left the code in Aug 2025."
+        },
+        {
+          "name": "Last Meadow Online",
+          "aliases": ["the last meadow online"],
+          "tier": 3,
+          "fact": "April Fools 2026 sequel, playable through April 7, 2026 on desktop and browser only."
+        },
+        {
+          "name": "Grass Toucher",
+          "tier": 3,
+          "fact": "Final boss of Last Meadow Online (2026); everyone who helped defeat it got a limited-edition profile badge."
+        },
+        {
+          "name": "Black Friday",
+          "aliases": ["black friday deals", "black friday sale", "black friday 2026"],
+          "tier": 3,
+          "fact": "From November 23 to 30, 2026 Discord ran Black Friday deals across Nitro, gifting, the Shop and Game Shops."
+        },
+        {
+          "name": "Winter ringtone",
+          "aliases": ["holiday ringtone", "christmas ringtone", "winter call sound"],
+          "tier": 3,
+          "fact": "Each holiday season the normal ringtone is swapped for 'something cheerier', on desktop and browsers only."
+        },
+        {
+          "name": "12 Days of Discord",
+          "aliases": ["twelve days of discord", "12 days"],
+          "tier": 4,
+          "fact": "A new winter Shop item with its own 24-hour deal every day from December 1 to 12, 2026."
+        },
+        {
+          "name": "10 Days of Discord",
+          "aliases": ["ten days of discord", "10 days"],
+          "tier": 4,
+          "fact": "A limited winter Shop collection from December 1 to 11, 2025: four decorations unlocked a bonus gift."
+        },
+        {
+          "name": "Familiar avatar decoration",
+          "aliases": ["familiar", "familiar decoration", "halloween gifting"],
+          "tier": 5,
+          "fact": "Gifting Nitro in October 2026 earned a free familiar avatar decoration of your choice."
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "prompt": "Name a Discord Activity, past or present",
+      "hint": "Games and apps launched inside a voice channel; old names count",
+      "answers": [
+        {
+          "name": "Watch Together",
+          "aliases": ["youtube together", "youtube", "youtube watch together"],
+          "tier": 1,
+          "fact": "Discord's YouTube watch party, sped up in Sept 2021 after YouTube shut the Groovy and Rythm music bots."
+        },
+        {
+          "name": "Poker Night",
+          "aliases": ["poker night 2.0", "poker"],
+          "tier": 1,
+          "fact": "The first Activities test, from November 2020, was literally the experiment '2020-11_poker_night'."
+        },
+        {
+          "name": "Chess in the Park",
+          "aliases": ["chess"],
+          "tier": 1,
+          "fact": "One of the early Activities (app ID 832012774040141894), still in Discord's list updated June 11, 2024."
+        },
+        {
+          "name": "Checkers in the Park",
+          "aliases": ["checkers"],
+          "tier": 2,
+          "fact": "Chess in the Park's sibling (app ID 832013003968348200), still listed by Discord in 2024."
+        },
+        {
+          "name": "Sketch Heads",
+          "aliases": ["doodle crew"],
+          "tier": 2,
+          "fact": "Was listed as Doodle Crew before a rename; a 'Haunted Sketch Heads' version ran for Halloween 2022."
+        },
+        {
+          "name": "Putt Party",
+          "aliases": ["putt party paradise"],
+          "tier": 1,
+          "fact": "Minigolf Activity listed as 'Putt Party Paradise' in Discord's official Activities post (updated June 2024)."
+        },
+        {
+          "name": "Gartic Phone",
+          "tier": 2,
+          "fact": "Announced in-app in March 2023 as a draw-and-guess game, 'Free until March 29.'"
+        },
+        {
+          "name": "Letter League",
+          "tier": 2,
+          "fact": "Word-tile game in Discord's official Activities list (last updated June 11, 2024)."
+        },
+        {
+          "name": "SpellCast",
+          "tier": 2,
+          "fact": "Word-spelling game in the 2021 Activities ID list (852509694341283871) and still listed in 2024."
+        },
+        {
+          "name": "Blazing 8s",
+          "aliases": ["blazing eights", "blazing 8"],
+          "tier": 2,
+          "fact": "Feb 2023 notice: 'Blazing 8’s, Sketch Heads, and Bobble League are free for a limited time.'"
+        },
+        {
+          "name": "Land-io",
+          "tier": 3,
+          "fact": "Territory-grabbing game in Discord's official Activities list (updated June 2024)."
+        },
+        {
+          "name": "Bobble League",
+          "tier": 3,
+          "fact": "Nov 2022 notice: 'Team up and aim your way to victory. Available for Nitro subscribers to launch in Voice Channels.'"
+        },
+        {
+          "name": "Know What I Meme",
+          "aliases": ["kwim"],
+          "tier": 3,
+          "fact": "Launched in January 2023 as 'New Activity! Know What I Meme', a GIF and caption game."
+        },
+        {
+          "name": "Jamspace Whiteboard",
+          "aliases": ["jamspace", "whiteboard"],
+          "tier": 3,
+          "fact": "Discord's shared whiteboard Activity; a 'Jamspace Mini Shelf Banner' experiment promoted it in Aug 2023."
+        },
+        {
+          "name": "Color Together",
+          "tier": 4,
+          "fact": "Collaborative colouring Activity in Discord's official list (updated June 2024)."
+        },
+        {
+          "name": "Bobble Bash",
+          "tier": 4,
+          "fact": "Brawler spin-off of Bobble League, listed in Discord's official Activities post."
+        },
+        {
+          "name": "Chef Showdown",
+          "tier": 4,
+          "fact": "Cooking game in Discord's official Activities list (updated June 2024)."
+        },
+        {
+          "name": "Colonist",
+          "tier": 4,
+          "fact": "Settlers-style board game in Discord's official Activities list (updated June 2024)."
+        },
+        {
+          "name": "Krunker Strike",
+          "aliases": ["krunker", "krunker strike frvr"],
+          "tier": 3,
+          "fact": "Shooter Activity once promoted as 'Updated! Krunker Strike FRVR'; those promo strings were removed March 2024."
+        },
+        {
+          "name": "BOPZ.io",
+          "aliases": ["bopz"],
+          "tier": 5,
+          "fact": "The last entry in Discord's official Activities list as updated June 11, 2024."
+        },
+        {
+          "name": "Betrayal.io",
+          "aliases": ["betrayal"],
+          "tier": 4,
+          "fact": "Treatment 3 of the Nov 2020 'Poker Night' Activities experiment; missing from Discord's 2024 list."
+        },
+        {
+          "name": "Fishington.io",
+          "aliases": ["fishington"],
+          "tier": 5,
+          "fact": "Fishing game, treatment 5 of the original 2020 Activities experiment; not on Discord's 2024 list."
+        },
+        {
+          "name": "Awkword",
+          "tier": 6,
+          "fact": "Word game from the 2021 Activities lineup (app ID 879863881349087252), gone from Discord's 2024 list."
+        },
+        {
+          "name": "Word Snacks",
+          "tier": 5,
+          "fact": "2021-era word Activity (app ID 879863976006127627), absent from Discord's 2024 list."
+        },
+        {
+          "name": "Letter Tile",
+          "tier": 6,
+          "fact": "Name used in the 2021 Activities ID list (879863686565621790); Discord's 2024 list has no Letter Tile."
+        },
+        {
+          "name": "Wordle",
+          "tier": 1,
+          "fact": "An official Activity licensed from The New York Times; it serves the same daily puzzle as the NYT Games site."
+        },
+        {
+          "name": "Farm Merge Valley",
+          "aliases": ["farm merge"],
+          "tier": 2,
+          "fact": "Its official Discord server grew to nearly 300,000 members in its first six months, per Discord's case study."
+        },
+        {
+          "name": "Death by AI",
+          "tier": 3,
+          "fact": "Playroom's AI party game reached almost 7 million users within weeks, according to Discord."
+        },
+        {
+          "name": "Amazon Music Listening Party",
+          "aliases": ["amazon music", "listening party"],
+          "tier": 4,
+          "fact": "Launched in August 2024; everyone listening needs their own Amazon Music Unlimited subscription."
+        },
+        {
+          "name": "Soulbound",
+          "tier": 5,
+          "fact": "Grand prize winner of Discord's 2024 App Pitches; the MMO launched globally on Discord on December 12, 2024."
+        },
+        {
+          "name": "Exoracer",
+          "tier": 5,
+          "fact": "A platformer and racing hybrid with a level editor, one of the 2024 App Pitches winners."
+        },
+        {
+          "name": "Rythm",
+          "aliases": ["rythm activity", "rhythm", "rythm music"],
+          "tier": 4,
+          "fact": "The client's experiment list has 2024-06_activity_rythm_mini_shelf_banner, labelled \"Activity Rythm Mini-Shelf Banner\"."
+        },
+        {
+          "name": "Roll20",
+          "aliases": ["roll20 activity", "roll 20"],
+          "tier": 5,
+          "fact": "The client's experiment list has 2024-07_activity_roll20_mini_shelf_banner, labelled \"Activity Roll20 Mini-Shelf Banner\"."
+        }
+      ]
+    },
+    {
+      "id": "renamed",
+      "prompt": "Name something Discord renamed, redesigned or gave a codename",
+      "hint": "Old names, new names, internal names and visual overhauls all count",
+      "answers": [
+        {
+          "name": "YouTube Together → Watch Together",
+          "aliases": ["watch together", "youtube together"],
+          "tier": 2,
+          "fact": "The YouTube watch-party Activity was tested as 'YouTube Together' before shipping as Watch Together in 2021."
+        },
+        {
+          "name": "Doodle Crew → Sketch Heads",
+          "aliases": ["sketch heads", "doodle crew"],
+          "tier": 3,
+          "fact": "Discord's FAQ says Sketch Heads used to be listed in Activities as Doodle Crew."
+        },
+        {
+          "name": "Premium Memberships → Server Subscriptions",
+          "aliases": ["server subscriptions", "premium memberships"],
+          "tier": 3,
+          "fact": "Tested as Premium Memberships from Dec 2021, renamed Server Subscriptions at the US-wide launch on Dec 1, 2022."
+        },
+        {
+          "name": "Verified Bot Developer → Early Verified Bot Developer",
+          "aliases": [
+            "early verified bot developer",
+            "verified bot developer",
+            "early verified developer"
+          ],
+          "tier": 3,
+          "fact": "On August 19, 2020 Discord renamed the badge and stopped granting it to new submissions."
+        },
+        {
+          "name": "Certified Discord Moderator → Moderator Programs Alumni",
+          "aliases": [
+            "moderator programs alumni",
+            "certified discord moderator",
+            "certified moderator"
+          ],
+          "tier": 4,
+          "fact": "The badge 'evolved' into Moderator Programs Alumni for those in the mod ecosystem before December 1, 2022."
+        },
+        {
+          "name": "Burst reactions → Super Reactions",
+          "aliases": ["super reactions", "burst reactions", "burst", "bursts"],
+          "tier": 3,
+          "fact": "Dataminers called it 'Burst Reactions'; it reached users as 'Super Reactions' in February 2023."
+        },
+        {
+          "name": "Clan tags → Server Tags",
+          "aliases": [
+            "server tags",
+            "clan tags",
+            "guild tags",
+            "clan tag",
+            "server tag",
+            "clans",
+            "clan"
+          ],
+          "tier": 2,
+          "fact": "July 2025: code flag AUTOMOD_QUARANTINED_CLAN_TAG was renamed AUTOMOD_QUARANTINED_SERVER_TAG."
+        },
+        {
+          "name": "@discordapp → @discord",
+          "aliases": ["discordapp", "@discordapp"],
+          "tier": 3,
+          "fact": "An April 6, 2020 build switched the client's Twitter link from @discordapp to @discord."
+        },
+        {
+          "name": "Nitro Classic → Nitro Basic",
+          "aliases": ["nitro basic", "nitro classic"],
+          "tier": 2,
+          "fact": "Discord says Nitro Classic was retired and Nitro Basic took its place."
+        },
+        {
+          "name": "Discord tag → username",
+          "aliases": ["username", "discord tag", "pomelo username", "pomelo"],
+          "tier": 1,
+          "fact": "May 2023: the add-friend hint changed from 'with their Discord tag' to 'with their Discord username'."
+        },
+        {
+          "name": "Create → Conjure",
+          "aliases": ["conjure", "magic builder"],
+          "tier": 6,
+          "fact": "Aug 21, 2026: the app-builder entry string changed from 'Create' to 'Conjure'."
+        },
+        {
+          "name": "2021 logo rebrand",
+          "aliases": [
+            "new logo",
+            "logo change",
+            "2021 logo",
+            "clyde logo",
+            "rebrand",
+            "2021 rebrand",
+            "logo",
+            "logo rebrand"
+          ],
+          "tier": 1,
+          "fact": "Unveiled on Discord's sixth birthday, May 13, 2021: a new Clyde logo and a wordmark font based on Ginto."
+        },
+        {
+          "name": "New blurple",
+          "aliases": ["blurple", "blurple change", "brighter blurple"],
+          "tier": 1,
+          "fact": "The May 2021 refresh made blurple brighter and more saturated, and many users complained."
+        },
+        {
+          "name": "gg sans",
+          "aliases": [
+            "font change",
+            "new font",
+            "gg sans font",
+            "whitney",
+            "whitney to gg sans",
+            "font"
+          ],
+          "tier": 2,
+          "fact": "Discord's custom font, rolled out from December 1, 2022 to replace Whitney."
+        },
+        {
+          "name": "2023 mobile redesign",
+          "aliases": ["mobile redesign", "tabs layout", "new mobile layout", "mobile tabs"],
+          "tier": 1,
+          "fact": "Dec 2023: the mobile app swapped its old navigation for tabs for Servers, Messages, Notifications and You."
+        },
+        {
+          "name": "Messages tab removal",
+          "aliases": ["messages tab rollback", "messages tab"],
+          "tier": 3,
+          "fact": "Users protested when a later mobile update folded the separate Messages tab back into the servers list."
+        },
+        {
+          "name": "2025 desktop refresh",
+          "aliases": ["desktop redesign", "desktop visual refresh", "desktop refresh"],
+          "tier": 2,
+          "fact": "March 25, 2025: new themes, UI density options, a resizable channel list and a rebuilt overlay."
+        },
+        {
+          "name": "Onyx theme",
+          "aliases": ["onyx"],
+          "tier": 3,
+          "fact": "Full-black dark theme brought to desktop in the March 2025 refresh; true black for OLED on mobile."
+        },
+        {
+          "name": "Ash theme",
+          "aliases": ["ash"],
+          "tier": 4,
+          "fact": "Discord's Aug 2026 mobile refresh brought back the original dark theme as 'Ash' with better contrast."
+        },
+        {
+          "name": "Squircles",
+          "aliases": ["mobile visual refresh", "squircle icons"],
+          "tier": 4,
+          "fact": "Aug 4, 2026 mobile refresh: people and DMs became circles, servers and apps squircles."
+        },
+        {
+          "name": "Settings redesign",
+          "aliases": ["user settings redesign", "new settings"],
+          "tier": 4,
+          "fact": "December 2025 patch notes introduced redesigned desktop User Settings to make options easier to find."
+        },
+        {
+          "name": "Light theme rework",
+          "aliases": ["light theme redeemed", "new light theme"],
+          "tier": 4,
+          "fact": "Discord's 'Light Theme, Redeemed' post covers fixing light theme's contrast after the 2019 April Fools prank."
+        },
+        {
+          "name": "Mana design system",
+          "aliases": ["mana", "mana desktop modals"],
+          "tier": 5,
+          "fact": "2025 experiments rolled out 'Mana' modals, text inputs and buttons across the desktop app."
+        },
+        {
+          "name": "Rapidash",
+          "tier": 5,
+          "fact": "Name behind Guilds: 2024 experiments included 'Rapidash Prepilot Application Gate' and 'Rapidash M3 Guilds'."
+        },
+        {
+          "name": "Tabs V2",
+          "aliases": ["tabs"],
+          "tier": 5,
+          "fact": "Sept 2022 experiment '2022-9-15_tabs_v2' testing a tabbed mobile layout, a year before the 2023 redesign."
+        },
+        {
+          "name": "Shy Project",
+          "aliases": ["shy"],
+          "tier": 6,
+          "fact": "March 2024 string NITRO_HOME_SHY_PROJECT_TITLE advertised '25% off VALORANT' styles in the Shop."
+        },
+        {
+          "name": "Apex experiments",
+          "aliases": ["apex"],
+          "tier": 5,
+          "fact": "Newer experiment system; 2025 build notes list 'Apex Experiments' such as 2025-08-halloween-gifting-2025."
+        },
+        {
+          "name": "Poker Night experiment",
+          "aliases": ["2020-11_poker_night", "poker night"],
+          "tier": 5,
+          "fact": "'2020-11_poker_night' gated every early Activity, including Betrayal and Fishington, not just poker."
+        },
+        {
+          "name": "Your place to talk → Imagine a place",
+          "aliases": ["imagine a place", "your place to talk", "slogan change"],
+          "tier": 4,
+          "fact": "In May 2021 Discord swapped its slogan 'Your place to talk' for 'Imagine a place', alongside the new logo."
+        },
+        {
+          "name": "Servers → guilds",
+          "aliases": ["guilds", "guild"],
+          "tier": 2,
+          "fact": "Servers are called guilds in Discord's developer documentation, to tell them apart from physical computer servers."
+        },
+        {
+          "name": "Project Phoenix",
+          "aliases": ["phoenix"],
+          "tier": 4,
+          "fact": "Name of the project Discord started in November 2026 to port its desktop and mobile apps to Rust."
+        },
+        {
+          "name": "discordapp.com → discord.com",
+          "aliases": [
+            "discord.com",
+            "discordapp.com",
+            "domain change",
+            "new domain",
+            "discordapp.com to discord.com"
+          ],
+          "tier": 2,
+          "fact": "Discord moved its domain from discordapp.com to discord.com on May 4, 2020."
+        },
+        {
+          "name": "Virtual Currency → Orbs",
+          "aliases": ["virtual currency", "orbs", "discord orbs"],
+          "tier": 4,
+          "fact": "Orbs are 'virtual currency' internally: the Quest reward type VIRTUAL_CURRENCY is documented as Discord Orbs."
+        },
+        {
+          "name": "Collectibles → Shop",
+          "aliases": ["collectibles", "shop", "discord shop"],
+          "tier": 4,
+          "fact": "The Shop's avatar decorations, profile effects and nameplates are all 'collectibles' in the API."
+        },
+        {
+          "name": "Secure Frames → DAVE",
+          "aliases": ["dave", "secure frames", "dave protocol", "secure frames encryption"],
+          "tier": 5,
+          "fact": "Experiment 2023-08_secure_frames_encryption is labelled \"Allowing testing DAVE protocol for voice/video\"."
+        },
+        {
+          "name": "Churro",
+          "aliases": ["churro experiment", "ps5 voice", "ps5 voice experiment"],
+          "tier": 6,
+          "fact": "Experiment 2022-08_churro_experiment is labelled \"PS5 Voice Experiment\"."
+        }
+      ]
+    },
+    {
+      "id": "launched-2020s",
+      "prompt": "Name a Discord feature that launched in 2020 or later",
+      "hint": "New channel types, chat tools, profile items, rewards and more",
+      "answers": [
+        {
+          "name": "Threads",
+          "aliases": ["thread"],
+          "tier": 1,
+          "fact": "Arrived in August 2021 as temporary side conversations that can disappear on their own."
+        },
+        {
+          "name": "Soundboard",
+          "aliases": ["sound board"],
+          "tier": 1,
+          "fact": "Rolled out in April 2023: free for everyone, with sounds from other servers for Nitro."
+        },
+        {
+          "name": "Voice messages",
+          "aliases": ["voice message", "voice notes", "voice note"],
+          "tier": 1,
+          "fact": "Arrived in April 2023 in the mobile app, with recordings up to 20 minutes long."
+        },
+        {
+          "name": "Polls",
+          "aliases": ["poll"],
+          "tier": 1,
+          "fact": "Native polls arrived in April 2024 with up to 10 answer options."
+        },
+        {
+          "name": "Forum channels",
+          "aliases": ["forums", "forum", "forum channel"],
+          "tier": 1,
+          "fact": "Introduced in September 2022 to bring a forum-style experience into servers."
+        },
+        {
+          "name": "Stage channels",
+          "aliases": ["stages", "stage", "stage channel"],
+          "tier": 2,
+          "fact": "Launched in May 2021 as live, moderated audio rooms much like Clubhouse."
+        },
+        {
+          "name": "Super Reactions",
+          "aliases": ["super reaction", "burst reactions"],
+          "tier": 2,
+          "fact": "Launched with Nitro in April 2023 alongside the Soundboard."
+        },
+        {
+          "name": "Unique usernames",
+          "aliases": ["new usernames", "username change", "handles", "new username system"],
+          "tier": 2,
+          "fact": "In May 2023 Discord dropped #0000 tags in favour of unique, handle-style usernames."
+        },
+        {
+          "name": "Avatar decorations",
+          "aliases": ["avatar decoration", "decorations"],
+          "tier": 2,
+          "fact": "Added in October 2023 and sold in Discord's Shop."
+        },
+        {
+          "name": "Shop",
+          "aliases": ["discord shop"],
+          "tier": 2,
+          "fact": "Discord's Shop sells avatar decorations, profile effects and nameplates."
+        },
+        {
+          "name": "Stickers",
+          "aliases": ["sticker"],
+          "tier": 1,
+          "fact": "Discord began testing stickers in Canada in October 2020; Nitro members got a free 'What's Up Wumpus' pack."
+        },
+        {
+          "name": "Watch Together",
+          "aliases": ["youtube together"],
+          "tier": 2,
+          "fact": "Discord tested it with YouTube in 2021, two weeks after Google's notices to the Groovy and Rythm music bots."
+        },
+        {
+          "name": "Slash commands",
+          "aliases": ["slash command", "application commands"],
+          "tier": 2,
+          "fact": "Discord's 'Slash Commands are Here' post came out on March 24, 2021."
+        },
+        {
+          "name": "AutoMod",
+          "aliases": ["auto mod", "auto moderation"],
+          "tier": 2,
+          "fact": "Launched in June 2022 to block flagged words before they post and time out people who try."
+        },
+        {
+          "name": "Quests",
+          "aliases": ["quest"],
+          "tier": 2,
+          "fact": "A May 28, 2025 Discord post announced Orbs as a new reward for completing Quests."
+        },
+        {
+          "name": "Orbs",
+          "aliases": ["discord orbs", "orb"],
+          "tier": 2,
+          "fact": "Discord's earnable reward currency reached all of its 200+ million monthly users on July 14, 2025."
+        },
+        {
+          "name": "Server Tags",
+          "aliases": ["server tag", "guild tags", "clan tags"],
+          "tier": 2,
+          "fact": "Four-character tags shown next to your name in chat, member lists and DMs."
+        },
+        {
+          "name": "Clips",
+          "aliases": ["clip"],
+          "tier": 2,
+          "fact": "A shortcut such as Alt+C saves the last 30 seconds to 2 minutes of the stream you're sharing."
+        },
+        {
+          "name": "Message forwarding",
+          "aliases": ["forwarding", "forward messages", "forward"],
+          "tier": 2,
+          "fact": "Rolled out widely in October 2024; forwarded messages are clearly labelled as forwarded."
+        },
+        {
+          "name": "Media channels",
+          "aliases": ["media channel"],
+          "tier": 3,
+          "fact": "Launched in June 2023 for images and videos only."
+        },
+        {
+          "name": "Nitro Basic",
+          "tier": 2,
+          "fact": "Replaced Nitro Classic in October 2022 as a $2.99 tier with a subset of Nitro's perks."
+        },
+        {
+          "name": "About Me",
+          "aliases": ["about me section", "bio", "profile banners", "profile banner", "banners"],
+          "tier": 2,
+          "fact": "Added in June 2021 together with a coloured banner at the top of profiles."
+        },
+        {
+          "name": "Nameplates",
+          "aliases": ["nameplate"],
+          "tier": 3,
+          "fact": "Arrived in the Shop in 2025 with eight styles such as Cyberpunk, Galaxy and Anime."
+        },
+        {
+          "name": "Profile effects",
+          "aliases": ["profile effect"],
+          "tier": 2,
+          "fact": "Sold in the Shop alongside avatar decorations and nameplates."
+        },
+        {
+          "name": "Server Subscriptions",
+          "aliases": ["server subscription", "premium memberships"],
+          "tier": 3,
+          "fact": "Paid server memberships launched across the US on December 1, 2022."
+        },
+        {
+          "name": "Clyde AI",
+          "aliases": ["clyde"],
+          "tier": 2,
+          "fact": "An OpenAI-powered chatbot Discord tested from March 2023 and shut down that December."
+        },
+        {
+          "name": "Checkpoint",
+          "aliases": ["year in review", "discord wrapped"],
+          "tier": 3,
+          "fact": "Discord's first year-in-review recap, rolled out worldwide from December 4, 2025."
+        },
+        {
+          "name": "Krisp noise suppression",
+          "aliases": ["krisp", "noise suppression"],
+          "tier": 3,
+          "fact": "Added to the mobile app in July 2020 using Krisp's audio filtering."
+        },
+        {
+          "name": "End-to-end encrypted calls",
+          "aliases": ["e2ee", "end to end encryption", "encrypted calls", "end-to-end encryption"],
+          "tier": 4,
+          "fact": "Voice and video calls have been end-to-end encrypted by default since May 2025."
+        },
+        {
+          "name": "App Directory",
+          "aliases": ["app directory", "apps directory"],
+          "tier": 3,
+          "fact": "Released in spring 2022 so server owners can add bots without leaving Discord."
+        },
+        {
+          "name": "Auto Clips",
+          "aliases": ["auto clip", "autoclips"],
+          "tier": 4,
+          "fact": "Early access for Nitro in November 2026: it saves gameplay when your call bursts out laughing."
+        },
+        {
+          "name": "Social SDK",
+          "aliases": ["discord social sdk"],
+          "tier": 5,
+          "fact": "Released in March 2025 so games can bring Discord's friends and chat features in-game."
+        },
+        {
+          "name": "Google search indexing",
+          "aliases": ["google indexing", "google search", "messages in google"],
+          "tier": 4,
+          "fact": "From October 2026 messages on discoverable public servers can appear in Google results; under-18s are opted out."
+        },
+        {
+          "name": "Community Servers",
+          "aliases": ["community server", "community"],
+          "tier": 3,
+          "fact": "Announced in July 2020: admins can mark a server as a Community Server to unlock community features."
+        },
+        {
+          "name": "Rust desktop app",
+          "aliases": ["rust client", "rust app", "rust desktop client"],
+          "tier": 6,
+          "fact": "In December 2026 Discord released an early-access desktop app built in Rust."
+        },
+        {
+          "name": "Display Name Styles",
+          "aliases": ["name styles", "display name style", "name fonts", "display name fonts"],
+          "tier": 2,
+          "fact": "A Nitro feature for custom display-name fonts, colors and effects; its help article dates from July 2025."
+        },
+        {
+          "name": "Family Center",
+          "aliases": ["parental controls", "family centre"],
+          "tier": 3,
+          "fact": "Discord introduced Family Center in July 2023 to keep parents connected with their teens."
+        },
+        {
+          "name": "Message bookmarks",
+          "aliases": [
+            "bookmarks",
+            "reminders",
+            "bookmark",
+            "bookmarks and reminders",
+            "message reminders"
+          ],
+          "tier": 3,
+          "fact": "Bookmarks and reminders save a message and ping you about it later; the help article dates from September 2024."
+        },
+        {
+          "name": "Wishlist",
+          "aliases": ["wishlists", "shop wishlist", "profile wishlist"],
+          "tier": 3,
+          "fact": "Wishlist saves Shop items to your profile; its help article dates from November 2025."
+        },
+        {
+          "name": "Profile Frames",
+          "aliases": ["profile frame", "frames"],
+          "tier": 3,
+          "fact": "Profile Frames, decorative borders around your profile, were introduced on July 29, 2026."
+        },
+        {
+          "name": "Leaderboards",
+          "aliases": ["leaderboard"],
+          "tier": 4,
+          "fact": "Leaderboards let a community compete on game and app stats; the help article dates from November 2024."
+        },
+        {
+          "name": "Emoji Confetti",
+          "aliases": ["confetti"],
+          "tier": 4,
+          "fact": "Emoji Confetti adds a burst of emoji to a message; its help article dates from January 2025."
+        },
+        {
+          "name": "Favorites",
+          "aliases": ["favorite channels", "favourites", "favorites tab"],
+          "tier": 4,
+          "fact": "Favorites gathers a Nitro user's most-used channels and DMs in one place; the help article dates from March 2026."
+        },
+        {
+          "name": "Game Shops",
+          "aliases": ["game shop", "in-game item shop"],
+          "tier": 4,
+          "fact": "Game Shops sell in-game items for Marvel Rivals, Rust and Bloons TD 6 inside Discord."
+        },
+        {
+          "name": "You Bar",
+          "aliases": ["youbar"],
+          "tier": 4,
+          "fact": "The You Bar, a mobile navigation bar showing your avatar, name and status, was introduced on June 8, 2026."
+        },
+        {
+          "name": "Spoiler Channels",
+          "aliases": ["spoiler channel"],
+          "tier": 4,
+          "fact": "Spoiler channels hide a whole channel until a member chooses to see it; the help article dates from May 2026."
+        },
+        {
+          "name": "Custom Typing Indicator",
+          "aliases": ["typing indicator", "custom typing"],
+          "tier": 4,
+          "fact": "It swaps the 'is typing…' text for your own emoji and word; the help article dates from August 2026."
+        },
+        {
+          "name": "Desktop tabs",
+          "aliases": ["tabs", "tabs on desktop"],
+          "tier": 4,
+          "fact": "Tabs keep several servers, channels and DMs open along the top of the desktop app; the help article dates from December 2026."
+        },
+        {
+          "name": "Game Servers",
+          "aliases": ["game server", "game server hosting"],
+          "tier": 5,
+          "fact": "Game Servers turn Server Boosts into dedicated servers for games such as Palworld, Rust and Minecraft."
+        },
+        {
+          "name": "LFG Channels",
+          "aliases": ["lfg channel", "lfg", "looking for group"],
+          "tier": 5,
+          "fact": "LFG Channels give select communities a place to post live game invites; the help article dates from July 2026."
+        },
+        {
+          "name": "Server Hub",
+          "aliases": ["hub"],
+          "tier": 5,
+          "fact": "Server Hub shows a community's top games, a leaderboard and a shared Whiteboard; the help article dates from October 2026."
+        }
+      ]
+    },
+    {
+      "id": "launched-before-2020",
+      "prompt": "Name a Discord feature that launched before 2020",
+      "hint": "Anything added from the 2015 release to the end of 2019",
+      "answers": [
+        {
+          "name": "Screen share",
+          "aliases": ["screen sharing", "screenshare"],
+          "tier": 1,
+          "fact": "Rolled out to everyone in DMs and group DMs in fall 2017, together with video chat."
+        },
+        {
+          "name": "Video chat",
+          "aliases": ["video calls", "video call", "video calling", "camera"],
+          "tier": 1,
+          "fact": "Video calling reached all users in fall 2017, first for up to 10 people."
+        },
+        {
+          "name": "Nitro",
+          "aliases": ["discord nitro"],
+          "tier": 1,
+          "fact": "Debuted in early 2017 with perks like using server emoji anywhere and animated avatars."
+        },
+        {
+          "name": "Server Boosting",
+          "aliases": ["server boosts", "server boost", "boosts", "boosting", "nitro boost"],
+          "tier": 1,
+          "fact": "Arrived in summer 2019 to unlock community perks for a server."
+        },
+        {
+          "name": "Custom emoji",
+          "aliases": ["custom emojis", "server emoji", "custom server emoji", "emoji"],
+          "tier": 1,
+          "fact": "Servers could upload their own emoji from summer 2016."
+        },
+        {
+          "name": "Go Live",
+          "aliases": ["golive", "go live streaming", "streaming"],
+          "tier": 1,
+          "fact": "Summer 2019: lets you stream a game to friends in a server voice channel."
+        },
+        {
+          "name": "Voice calls in DMs",
+          "aliases": [
+            "dm calls",
+            "dm voice calls",
+            "private calls",
+            "group calls",
+            "group dm calls",
+            "voice calls"
+          ],
+          "tier": 2,
+          "fact": "Summer 2016 brought voice calls in DMs and group DMs."
+        },
+        {
+          "name": "In-game overlay",
+          "aliases": ["overlay", "game overlay"],
+          "tier": 2,
+          "fact": "Discord's PC in-game overlay arrived in spring 2016."
+        },
+        {
+          "name": "Friends list",
+          "aliases": ["friends", "friend list"],
+          "tier": 1,
+          "fact": "Added in spring 2016, a year after launch."
+        },
+        {
+          "name": "Animated avatars",
+          "aliases": ["animated avatar", "gif avatar", "gif pfp", "animated pfp"],
+          "tier": 2,
+          "fact": "One of Nitro's launch perks in January 2017."
+        },
+        {
+          "name": "Rich Presence",
+          "aliases": ["rich presence api"],
+          "tier": 2,
+          "fact": "Launched in fall 2017 so games can show details like your match or level on your profile."
+        },
+        {
+          "name": "Spotify connection",
+          "aliases": ["spotify", "spotify integration", "listen along"],
+          "tier": 2,
+          "fact": "Announced February 1, 2018: show what you're listening to, and Premium users can let friends listen along."
+        },
+        {
+          "name": "Channel categories",
+          "aliases": ["categories", "category"],
+          "tier": 2,
+          "fact": "Discord's 2017 wrap-up post lists them among that year's shipped features."
+        },
+        {
+          "name": "Search",
+          "aliases": ["message search"],
+          "tier": 2,
+          "fact": "Message search was one of the features Discord shipped in 2017."
+        },
+        {
+          "name": "Audit logs",
+          "aliases": ["audit log"],
+          "tier": 3,
+          "fact": "Shipped in 2017, according to Discord's year-end post."
+        },
+        {
+          "name": "Verified servers",
+          "aliases": ["verified server", "server verification"],
+          "tier": 3,
+          "fact": "Called 'recently launched' in Discord's December 2017 post; esports teams and artists joined in February 2018."
+        },
+        {
+          "name": "Official API",
+          "aliases": ["discord api", "bot api", "api", "bots"],
+          "tier": 3,
+          "fact": "Discord launched its official API in spring 2016."
+        },
+        {
+          "name": "Game store",
+          "aliases": ["discord store", "store", "games store"],
+          "tier": 3,
+          "fact": "Discord opened a curated games storefront in beta in August 2018."
+        },
+        {
+          "name": "Nitro Games",
+          "aliases": ["nitro games catalog", "nitro game library"],
+          "tier": 3,
+          "fact": "Nitro included a rotating set of PC games from 2018 until October 2019."
+        },
+        {
+          "name": "Nitro Classic",
+          "tier": 2,
+          "fact": "Introduced in October 2018 as the $4.99 tier without games; the old Nitro got the new name."
+        },
+        {
+          "name": "Nitro badge",
+          "aliases": ["nitro subscriber badge"],
+          "tier": 2,
+          "fact": "A profile badge was one of the original Nitro perks in January 2017."
+        },
+        {
+          "name": "Custom discriminator",
+          "aliases": ["custom tag", "choose your tag", "custom discord tag"],
+          "tier": 3,
+          "fact": "Early Nitro let you pick your own #0001-#9999 tag."
+        },
+        {
+          "name": "Xbox Live connection",
+          "aliases": ["xbox connection", "xbox live", "xbox"],
+          "tier": 3,
+          "fact": "In April 2018 Microsoft let Xbox Live users link their accounts to Discord."
+        },
+        {
+          "name": "Server Discovery",
+          "aliases": ["discovery", "explore servers", "server search"],
+          "tier": 3,
+          "fact": "A May 2019 guide already pointed to Server Discovery, Discord's built-in server search."
+        },
+        {
+          "name": "First on Discord",
+          "aliases": ["fod"],
+          "tier": 4,
+          "fact": "From 2018, games that launched on the Discord store with about 90 days of PC exclusivity."
+        },
+        {
+          "name": "Store channels",
+          "aliases": ["store channel"],
+          "tier": 4,
+          "fact": "From March 2019 developers could sell their games through a store channel in their own server."
+        },
+        {
+          "name": "90/10 revenue split",
+          "aliases": ["90 10 split", "9010", "10 percent cut"],
+          "tier": 5,
+          "fact": "Announced in December 2018 after Epic's store launch: developers would keep 90% of sales."
+        },
+        {
+          "name": "Mobile app",
+          "aliases": ["mobile", "phone app", "ios app", "android app"],
+          "tier": 2,
+          "fact": "The very first Discord release in May 2015 already ran on desktop and mobile."
+        },
+        {
+          "name": "Early Supporter badge",
+          "aliases": ["early supporter"],
+          "tier": 2,
+          "fact": "Given to everyone who bought Nitro before October 10, 2018."
+        },
+        {
+          "name": "Games Library",
+          "aliases": ["library", "game library", "library tab"],
+          "tier": 3,
+          "fact": "Discord cut its games Library in early 2020 when it stopped doubling as a game launcher."
+        },
+        {
+          "name": "Activity Feed",
+          "tier": 4,
+          "fact": "A game news and friend activity hub that Discord retired on January 29, 2020."
+        },
+        {
+          "name": "Universal Game Launcher",
+          "aliases": ["ugl", "game launcher"],
+          "tier": 5,
+          "fact": "Let you launch games bought elsewhere until Discord retired it in January 2020."
+        },
+        {
+          "name": "GameBridge API",
+          "aliases": ["gamebridge", "game bridge"],
+          "tier": 6,
+          "fact": "Introduced in December 2016 so game developers could integrate directly with Discord."
+        },
+        {
+          "name": "Streamer Mode",
+          "aliases": ["streamer mode 101"],
+          "tier": 2,
+          "fact": "Discord's help article on Streamer Mode dates from April 2016."
+        },
+        {
+          "name": "Pinned messages",
+          "aliases": ["pins", "pin messages", "pinned message", "pin"],
+          "tier": 2,
+          "fact": "Discord's help article on pinning messages dates from June 2016."
+        },
+        {
+          "name": "Server nicknames",
+          "aliases": ["nicknames", "nickname", "nick"],
+          "tier": 2,
+          "fact": "Discord's help article on Server nicknames dates from April 2016."
+        },
+        {
+          "name": "Group DMs",
+          "aliases": ["group chat", "group dm", "group chats", "group dms"],
+          "tier": 2,
+          "fact": "Discord's help article on group chats and calls dates from July 2016."
+        },
+        {
+          "name": "Spoiler tags",
+          "aliases": ["spoilers", "spoiler tag", "spoiler"],
+          "tier": 2,
+          "fact": "Discord's help article on Spoiler tags dates from January 2019."
+        },
+        {
+          "name": "Slowmode",
+          "aliases": ["slow mode"],
+          "tier": 2,
+          "fact": "Discord's help article on Slowmode dates from September 2018."
+        },
+        {
+          "name": "Server folders",
+          "aliases": ["folders", "server folder", "folder"],
+          "tier": 2,
+          "fact": "Discord's help article on Server folders dates from July 2019."
+        },
+        {
+          "name": "Custom Status",
+          "aliases": ["custom statuses", "status message"],
+          "tier": 2,
+          "fact": "Discord's help article on Custom Status dates from October 2019."
+        },
+        {
+          "name": "Text-to-Speech",
+          "aliases": ["tts", "/tts", "text to speech"],
+          "tier": 3,
+          "fact": "Discord's help article on Text-to-Speech dates from October 2015."
+        },
+        {
+          "name": "Webhooks",
+          "aliases": ["webhook"],
+          "tier": 3,
+          "fact": "Discord's help article on Webhooks dates from September 2016."
+        },
+        {
+          "name": "Two-factor authentication",
+          "aliases": [
+            "2fa",
+            "mfa",
+            "multi-factor authentication",
+            "two factor",
+            "multi factor authentication"
+          ],
+          "tier": 3,
+          "fact": "Discord's help article on multi-factor authentication dates from May 2016."
+        },
+        {
+          "name": "Quick Switcher",
+          "aliases": ["ctrl k", "quickswitcher"],
+          "tier": 3,
+          "fact": "Discord's help article on the Quick Switcher dates from March 2017."
+        },
+        {
+          "name": "Twitch integration",
+          "aliases": ["twitch", "twitch connection", "twitch subscriber roles"],
+          "tier": 3,
+          "fact": "Discord's help article on Twitch integration dates from October 2015."
+        },
+        {
+          "name": "Priority Speaker",
+          "aliases": ["priority speaking"],
+          "tier": 3,
+          "fact": "Discord's help article on Priority Speaker dates from August 2018."
+        },
+        {
+          "name": "Nitro gifting",
+          "aliases": ["gifting", "gift nitro", "nitro gifts", "nitro gift"],
+          "tier": 3,
+          "fact": "Discord's help article on Nitro gifting dates from December 2018."
+        },
+        {
+          "name": "Server banners",
+          "aliases": ["server banner"],
+          "tier": 3,
+          "fact": "Discord's help article on Server banners dates from May 2019."
+        },
+        {
+          "name": "Announcement channels",
+          "aliases": ["announcement channel", "news channels", "news channel"],
+          "tier": 3,
+          "fact": "Discord's help article on Announcement channels dates from August 2019."
+        },
+        {
+          "name": "Channel Following",
+          "aliases": ["follow channel", "channel follow", "following channels"],
+          "tier": 4,
+          "fact": "Discord's help article on Channel Following dates from May 2019."
+        },
+        {
+          "name": "Game invites",
+          "aliases": ["ask to join", "game invite"],
+          "tier": 4,
+          "fact": "Discord's help article on Game invites dates from September 2017."
+        },
+        {
+          "name": "Mobile presence",
+          "aliases": ["mobile status indicator", "phone icon", "mobile indicator"],
+          "tier": 4,
+          "fact": "Discord's help article on the mobile presence indicator dates from January 2019."
+        },
+        {
+          "name": "Nearby Friends",
+          "aliases": ["nearby", "nearby scan"],
+          "tier": 5,
+          "fact": "Discord's help article on adding nearby friends on mobile dates from August 2018."
+        }
+      ]
+    },
+    {
+      "id": "nitro-games",
+      "prompt": "Name a PC game you could play free with Nitro in 2018-2019",
+      "hint": "About a hundred titles, from indie hits to old classics",
+      "answers": [
+        {
+          "name": "BioShock Remastered",
+          "aliases": ["bioshock", "bioshock 1"],
+          "tier": 1,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Saints Row: The Third",
+          "aliases": ["saints row 3", "saints row the third", "saints row iii"],
+          "tier": 1,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Super Meat Boy",
+          "aliases": ["meat boy"],
+          "tier": 1,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Limbo",
+          "tier": 1,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "BioShock 2 Remastered",
+          "aliases": ["bioshock 2"],
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Saints Row IV",
+          "aliases": ["saints row 4"],
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Inside",
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "FTL",
+          "aliases": ["ftl faster than light", "faster than light"],
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Psychonauts",
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Star Wars: Knights of the Old Republic",
+          "aliases": ["kotor", "knights of the old republic", "kotor 1"],
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Sid Meier's Civilization IV",
+          "aliases": ["civilization 4", "civ 4", "civ iv", "civilization iv"],
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "RollerCoaster Tycoon 2",
+          "aliases": ["rct2", "rollercoaster tycoon"],
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Risk of Rain",
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "XCOM: Enemy Unknown",
+          "aliases": ["xcom", "xcom enemy unknown"],
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Paladins",
+          "tier": 2,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Duck Game",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Torchlight II",
+          "aliases": ["torchlight 2"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Torchlight",
+          "aliases": ["torchlight 1"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "The Secret of Monkey Island",
+          "aliases": ["monkey island", "secret of monkey island"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Monkey Island 2: LeChuck's Revenge",
+          "aliases": ["monkey island 2", "lechucks revenge"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Metro 2033 Redux",
+          "aliases": ["metro 2033"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Metro: Last Light Redux",
+          "aliases": ["metro last light", "last light"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Star Wars: Knights of the Old Republic II",
+          "aliases": ["kotor 2", "kotor ii", "knights of the old republic 2"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Brothers: A Tale of Two Sons",
+          "aliases": ["brothers", "brothers a tale of two sons"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Guacamelee!",
+          "aliases": ["guacamelee"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "SOMA",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Amnesia",
+          "aliases": ["amnesia the dark descent"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Abzu",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Ticket to Ride",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Mafia",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "System Shock 2",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Orcs Must Die!",
+          "aliases": ["orcs must die"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Dungeon Defenders",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Trine: Enhanced Edition",
+          "aliases": ["trine", "trine 1"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Trine 2: Complete Story",
+          "aliases": ["trine 2"],
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Trine 3",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Super Hexagon",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "VVVVVV",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Nidhogg",
+          "tier": 3,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Monaco",
+          "aliases": ["monaco whats yours is mine"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Brütal Legend",
+          "aliases": ["brutal legend"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Broken Age",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Tyranny",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Wasteland 2: Director's Cut",
+          "aliases": ["wasteland 2"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Titan Quest: Anniversary Edition",
+          "aliases": ["titan quest"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Star Wars: Republic Commando",
+          "aliases": ["republic commando"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Star Wars: Dark Forces",
+          "aliases": ["dark forces"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Star Wars Jedi Knight",
+          "aliases": ["jedi knight", "dark forces 2", "dark forces ii"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Star Wars Jedi Knight II: Jedi Outcast",
+          "aliases": ["jedi outcast", "jedi knight 2", "jedi knight ii"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Star Wars Jedi Knight: Jedi Academy",
+          "aliases": ["jedi academy"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Indiana Jones and the Fate of Atlantis",
+          "aliases": ["fate of atlantis", "indiana jones"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "The Dig",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Oddworld: New 'n' Tasty",
+          "aliases": [
+            "new n tasty",
+            "abes oddysee",
+            "oddworld abes oddysee",
+            "oddworld new n tasty"
+          ],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Oddworld: Stranger's Wrath HD",
+          "aliases": ["strangers wrath", "oddworld strangers wrath"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Red Faction",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Hearts of Iron III",
+          "aliases": ["hearts of iron 3", "hoi3"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Galactic Civilizations III",
+          "aliases": ["galactic civilizations 3", "galciv 3"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Sins of a Solar Empire: Rebellion",
+          "aliases": ["sins of a solar empire"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Ashes of the Singularity: Escalation",
+          "aliases": ["ashes of the singularity"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "System Shock: Enhanced Edition",
+          "aliases": ["system shock", "system shock 1"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Shadow Tactics",
+          "aliases": ["shadow tactics blades of the shogun"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Bridge Constructor",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Bridge Constructor Medieval",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Kingdom",
+          "aliases": ["kingdom classic"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Kingdom: New Lands",
+          "aliases": ["kingdom new lands"],
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Dandara",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Gonner",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Pony Island",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Hacknet",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Hob",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Jotun",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Risen",
+          "tier": 4,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Battle Chef Brigade",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Last Day of June",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "This Is the Police",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Project Highrise",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Tooth and Tail",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "The End Is Nigh",
+          "aliases": ["the end is night"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Chaos Reborn",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Dead Age",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Lost Horizon",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Kathy Rain",
+          "aliases": ["katy rain", "kathy rain a detective is born"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Kingsway",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Monster Slayers",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Seasons after Fall",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Slime-san",
+          "aliases": ["slime san"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Sundered",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Super House of Dead Ninjas",
+          "aliases": ["super house of dead ninja"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "The Book of Unwritten Tales",
+          "aliases": ["book of unwritten tales"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "The Book of Unwritten Tales 2",
+          "aliases": ["book of unwritten tales 2"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "The Inner World",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "The Metronomicon",
+          "aliases": ["metronomicon"],
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Tormentor X Punisher",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Unleash",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Regular Human Basketball",
+          "tier": 5,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "140",
+          "aliases": ["one forty"],
+          "tier": 6,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        },
+        {
+          "name": "Zenzizenzic",
+          "tier": 6,
+          "fact": "In the Nitro Games catalog of 97 titles as of September 15, 2019, a month before it closed."
+        }
+      ]
+    },
+    {
+      "id": "experiments",
+      "prompt": "Name something Discord tested as an experiment before launching or scrapping it",
+      "hint": "Dataminers read these off the app's test list; plain names and codenames both count",
+      "answers": [
+        {
+          "name": "Clyde AI",
+          "aliases": ["clyde", "clydeai", "clyde chatbot"],
+          "tier": 1,
+          "fact": "Listed among the client's experiments as 2023-03_clyde_ai, labelled \"ClydeAI\"."
+        },
+        {
+          "name": "Polls",
+          "aliases": ["poll", "guild polls", "server polls", "create guild polls"],
+          "tier": 1,
+          "fact": "Listed among the client's experiments as 2023-09_guild_polls, labelled \"Create Guild Polls\"."
+        },
+        {
+          "name": "Unique usernames",
+          "aliases": [
+            "pomelo",
+            "new usernames",
+            "usernames",
+            "username change",
+            "pomelo usernames"
+          ],
+          "tier": 1,
+          "fact": "Listed among the client's experiments as 2023-03_pomelo, labelled \"Pomelo\"; Pomelo was the codename for dropping discriminators."
+        },
+        {
+          "name": "Super Reactions",
+          "aliases": ["burst reactions", "burst reaction", "super reaction", "bursts"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2022-09_burst_reactions, labelled \"Burst Reactions User Experiment\"."
+        },
+        {
+          "name": "Clips",
+          "aliases": ["clip", "clips experiment", "game clips"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2022-11_clips_experiment, labelled \"Clips Experiment\"."
+        },
+        {
+          "name": "Message forwarding",
+          "aliases": ["forwarding", "forward", "forward messages", "forward message"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2024-05_message_forwarding, labelled \"Message forwarding\"."
+        },
+        {
+          "name": "Quests",
+          "aliases": ["quest", "discord quests"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2023-12_quests, labelled \"Quests\"."
+        },
+        {
+          "name": "Shop collectibles",
+          "aliases": [
+            "collectibles",
+            "shop",
+            "discord shop",
+            "avatar decorations",
+            "avatar decoration shop"
+          ],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2023-05_collectibles, labelled \"Collectibles\"; the Shop's avatar decorations are called collectibles internally."
+        },
+        {
+          "name": "Profile effects",
+          "aliases": ["profile effect"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2023-08_profile_effects, labelled \"Profile Effects User Experiment\"."
+        },
+        {
+          "name": "Mobile redesign",
+          "aliases": [
+            "tabs v2",
+            "mobile tabs",
+            "new mobile layout",
+            "mobile app redesign",
+            "mobile redesign toggle"
+          ],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2023-09_mobile_redesign_toggle, labelled \"Tabs V2 - manual toggles\"; one of dozens of experiments behind the 2023 mobile layout."
+        },
+        {
+          "name": "Desktop Visual Refresh",
+          "aliases": ["desktop refresh", "desktop redesign", "visual refresh", "new desktop ui"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2024-05_desktop_visual_refresh, labelled \"Desktop Visual Refresh\"."
+        },
+        {
+          "name": "Clans",
+          "aliases": ["clan", "guild tags", "server tags", "clan tags", "server tag"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2024-02_clans, labelled \"Clans\"; with separate Genshin and Valorant pilot experiments, before becoming Server Tags."
+        },
+        {
+          "name": "Watch Together",
+          "aliases": ["youtube together", "watch together rollout"],
+          "tier": 2,
+          "fact": "Listed among the client's experiments as 2021-09_watch_together_rollout, labelled \"Exposure tracking for Watch Together (do not override)\"."
+        },
+        {
+          "name": "Nameplates",
+          "aliases": ["nameplate", "name plate"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2025-02_name_plate_experiment, labelled \"Nameplates Experiment\"."
+        },
+        {
+          "name": "Orbs",
+          "aliases": ["virtual currency", "discord orbs", "virtual currency rollout", "orb"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2025-01_virtual_currency_rollout, labelled \"Virtual Currency Rollout\"; the documented Quest reward type VIRTUAL_CURRENCY is Discord Orbs."
+        },
+        {
+          "name": "Client themes",
+          "aliases": ["nitro themes", "color themes", "gradient themes", "new themes"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-03_client_themes_16thru21, labelled \"Client Themes New Themes\"."
+        },
+        {
+          "name": "Remix",
+          "aliases": ["remixing", "mobile remix", "remix image editor"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-03_mobile_remix, labelled \"Remixing User Experiment\"."
+        },
+        {
+          "name": "Soundmoji",
+          "aliases": ["sound emoji", "soundmojis", "soundboard emoji"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-09_soundmoji, labelled \"Soundmoji\"."
+        },
+        {
+          "name": "Voice channel status",
+          "aliases": ["voice channel statuses", "vc status", "voice status", "channel status"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-02_voice_channel_statuses, labelled \"Voice Channel Status Guild Experiment\"."
+        },
+        {
+          "name": "Silent messages",
+          "aliases": ["@silent", "silent message", "silent"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-01_silent_messages, labelled \"Silent Messages\"."
+        },
+        {
+          "name": "Custom app icons",
+          "aliases": ["app icons", "app icon", "custom app icon"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-08_custom_app_icons, labelled \"Custom App Icons\"."
+        },
+        {
+          "name": "Hang Status",
+          "aliases": ["hang statuses", "hang status v2"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-11_enable_hang_status, labelled \"Hang Statuses\"."
+        },
+        {
+          "name": "Media channels",
+          "aliases": ["media channel", "guild media channel"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-03_guild_media_channel, labelled \"Media Channel\"."
+        },
+        {
+          "name": "Channel summaries",
+          "aliases": [
+            "summaries",
+            "ai summaries",
+            "conversation summaries",
+            "summarization",
+            "p13n summarization"
+          ],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-02_p13n_summarization, labelled \"Channel Summaries Guild Experiment\"."
+        },
+        {
+          "name": "Server Subscriptions",
+          "aliases": [
+            "guild role subscriptions",
+            "role subscriptions",
+            "server subscription",
+            "premium memberships"
+          ],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2021-06_guild_role_subscriptions, labelled \"Guild Role Subscriptions\"."
+        },
+        {
+          "name": "Mobile account switcher",
+          "aliases": ["account switcher", "switch accounts", "multiple accounts"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2022-09_mobile_account_switcher, labelled \"Mobile Account Switcher\"."
+        },
+        {
+          "name": "AMOLED mode",
+          "aliases": ["amoled", "amoled theme", "amoled dark mode"],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2022-08_amoled_mode_web, labelled \"Enabled AMOLED Mode on Web\"."
+        },
+        {
+          "name": "DAVE protocol",
+          "aliases": [
+            "dave",
+            "secure frames",
+            "e2ee",
+            "end to end encryption",
+            "secure frames encryption",
+            "encrypted calls"
+          ],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2023-08_secure_frames_encryption, labelled \"Allowing testing DAVE protocol for voice/video\"; it began under the name Secure Frames."
+        },
+        {
+          "name": "Message bookmarks",
+          "aliases": [
+            "bookmarks",
+            "for later",
+            "reminders",
+            "message reminders",
+            "bookmark",
+            "bookmarks and reminders"
+          ],
+          "tier": 3,
+          "fact": "Listed among the client's experiments as 2024-06_message_bookmarks, labelled \"For Later - Bookmarks & Reminders\"."
+        },
+        {
+          "name": "Voice filters",
+          "aliases": ["voice filter", "voice changer", "voice changers"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2025-02_voice_filters_pre_process_mute, labelled \"Voice Filters Pre Process Mute\"."
+        },
+        {
+          "name": "User apps",
+          "aliases": [
+            "user-installable apps",
+            "user installed apps",
+            "user app commands",
+            "user installable apps"
+          ],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-08_user_apps, labelled \"Allow user app commands\"."
+        },
+        {
+          "name": "ICYMI",
+          "aliases": ["in case you missed it", "icymi tab"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-07_icymi, labelled \"In-case-you-missed-it tab\"."
+        },
+        {
+          "name": "Leaderboards",
+          "aliases": ["leaderboard", "game leaderboards"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-06_leaderboard, labelled \"Leaderboard\"."
+        },
+        {
+          "name": "Friend anniversaries",
+          "aliases": ["friendversary", "friend anniversary", "friendiversary"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-08_friend_anniversaries, labelled \"Friend Anniversaries\"."
+        },
+        {
+          "name": "Subtext",
+          "aliases": ["subtext markdown", "small text", "tiny text"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-04_markdown_subtext, labelled \"Subtext Markdown\"."
+        },
+        {
+          "name": "Passwordless login",
+          "aliases": ["passkeys", "passkey login", "passwordless", "passkey"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-03_passwordless_login, labelled \"Passwordless Login\"."
+        },
+        {
+          "name": "HypeSquad removal",
+          "aliases": ["hypesquad", "hypesquad houses removal"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-11_hypesquad_removal, labelled \"HypeSquad Removal\"."
+        },
+        {
+          "name": "Nitro tenure rewards",
+          "aliases": [
+            "tenure badges",
+            "evolving nitro badges",
+            "nitro tenure",
+            "evolving badges",
+            "tenure rewards"
+          ],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-02_nitro_tenure_rewards, labelled \"Nitro Tenure Reward Experiment\"."
+        },
+        {
+          "name": "DM chat wallpapers",
+          "aliases": ["chat wallpapers", "wallpapers", "dm wallpapers", "chat wallpaper"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2025-03_dm_chat_wallpapers_setter, labelled \"DM Chat Wallpapers\"."
+        },
+        {
+          "name": "Recent avatars",
+          "aliases": ["avatar history", "recent avatar", "previous avatars"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2025-01_recent_avatars, labelled \"Recent Avatars\"."
+        },
+        {
+          "name": "Recurring events",
+          "aliases": ["recurring event", "repeating events"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-09_recurring_events, labelled \"Allows guild to create recurring events\"."
+        },
+        {
+          "name": "Server Shop",
+          "aliases": ["server shop storefront", "server products", "server storefront"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-08_server_shop_storefront, labelled \"Server Shop Storefront\"."
+        },
+        {
+          "name": "Friend Finder",
+          "aliases": ["find your friends", "contact sync"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2023-03_friend_finder, labelled \"Friend Finder User Experiment\"."
+        },
+        {
+          "name": "Seasonal gifting",
+          "aliases": ["holiday gifting", "seasonal gifts"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2022-12_seasonal_gifting, labelled \"Seasonal Gifting\"; it returned as experiments in 2023 and 2024."
+        },
+        {
+          "name": "Game Profile",
+          "aliases": ["game profiles", "game profile page"],
+          "tier": 4,
+          "fact": "Listed among the client's experiments as 2024-06_game_profile, labelled \"Enables the Game Profile\"."
+        },
+        {
+          "name": "App DMs",
+          "aliases": ["app dms experiment", "dm an app"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2024-09_app_dms, labelled \"App DMs Experiment\"."
+        },
+        {
+          "name": "HD streaming potion",
+          "aliases": [
+            "potions",
+            "potion",
+            "consumable hd streaming",
+            "hd potion",
+            "hd splash potion"
+          ],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2024-09_hd_streaming_potion, labelled \"Consumable HD Streaming Experiment\"."
+        },
+        {
+          "name": "Confetti potion",
+          "aliases": ["emoji confetti", "confetti"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2024-12_confetti_potion, labelled \"Confetti Potion Experiment\"."
+        },
+        {
+          "name": "Go Live broadcasting",
+          "aliases": ["broadcasting", "broadcast"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-04_broadcasting, labelled \"Go Live Broadcasting\"."
+        },
+        {
+          "name": "Shared Canvas",
+          "aliases": ["canvas", "shared whiteboard"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-01_shared_canvas, labelled \"Shared Canvas\"."
+        },
+        {
+          "name": "Custom call sounds",
+          "aliases": ["call sounds", "custom ringtone", "custom call sound"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-06_custom_call_sounds, labelled \"Custom Call Sounds\"."
+        },
+        {
+          "name": "Channel Highlights",
+          "aliases": ["highlights", "channel highlight"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2022-07_channel_highlights, labelled \"Channel Highlights\"."
+        },
+        {
+          "name": "Desktop notification center",
+          "aliases": ["notification center"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2022-11_desktop_notification_center, labelled \"Desktop notification center\"."
+        },
+        {
+          "name": "Favorites server",
+          "aliases": ["favorites", "favorite channels", "favourites"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2021-09_favorites_server, labelled \"Favorites Server\"."
+        },
+        {
+          "name": "PS5 Voice",
+          "aliases": [
+            "churro",
+            "churro experiment",
+            "playstation voice",
+            "ps5 voice chat",
+            "playstation 5 voice"
+          ],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2022-08_churro_experiment, labelled \"PS5 Voice Experiment\"; Churro was the codename."
+        },
+        {
+          "name": "Xbox game invites",
+          "aliases": ["xbox invites", "xbox game invite"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-11_xbox_game_invites, labelled \"Xbox Game Invites Experiment\"."
+        },
+        {
+          "name": "Global Discovery",
+          "aliases": ["discovery", "new discovery"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2024-07_global_discovery, labelled \"Global Discovery\"."
+        },
+        {
+          "name": "Channel emojis",
+          "aliases": ["channel name emojis", "channel emoji", "channel icons"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-03_channel_name_emojis, labelled \"Channel Emojis\"."
+        },
+        {
+          "name": "Safety Hub",
+          "aliases": ["safetyhub"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-07_safetyhub, labelled \"Safety Hub\"."
+        },
+        {
+          "name": "Mod View",
+          "aliases": ["member mod view", "guild member mod view", "moderator view"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-08_guild_member_mod_view, labelled \"Guild Member Mod View\"."
+        },
+        {
+          "name": "Fortnite Go Live Quest",
+          "aliases": ["fortnite quest", "go live quest"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-05_go_live_quest_fortnite, labelled \"Fortnite: Go Live Quest\"; it predates the Quests experiment by half a year."
+        },
+        {
+          "name": "Domain connection",
+          "aliases": ["domain", "domain verification", "connect a domain"],
+          "tier": 5,
+          "fact": "Listed among the client's experiments as 2023-07_domain_connection, labelled \"Domain Connection\"."
+        },
+        {
+          "name": "Skill Trees",
+          "aliases": ["skill tree"],
+          "tier": 6,
+          "fact": "Listed among the client's experiments as 2025-02_skill_trees, labelled \"Skill Trees\"."
+        },
+        {
+          "name": "Voice in Threads",
+          "aliases": ["thread voice", "voice threads"],
+          "tier": 6,
+          "fact": "Listed among the client's experiments as 2022-07_voice_in_threads, labelled \"Voice in Threads\"."
+        },
+        {
+          "name": "Message TODO list",
+          "aliases": ["todo list", "message todos", "to-do list", "todos"],
+          "tier": 6,
+          "fact": "Listed among the client's experiments as 2022-08_message_todos_staff_only, labelled \"Message TODO list\"; its id marks it as staff only."
+        },
+        {
+          "name": "Midjourney onboarding",
+          "aliases": ["midjourney"],
+          "tier": 6,
+          "fact": "Listed among the client's experiments as 2023-11_midjourney_onboarding, labelled \"Midjourney Onboarding\"."
+        },
+        {
+          "name": "Student hub study group",
+          "aliases": ["study group", "study groups"],
+          "tier": 6,
+          "fact": "Listed among the client's experiments as 2021-10_study_group, labelled \"Student hub study group\"."
+        }
+      ]
+    },
+    {
+      "id": "shop-collections",
+      "prompt": "Name a themed collection from the Discord Shop",
+      "hint": "Discord's own sets of profile cosmetics since 2023, not the brand collabs",
+      "answers": [
+        {
+          "name": "Anime",
+          "aliases": ["anime collection", "anime v2", "anime v3"],
+          "tier": 1,
+          "fact": "One of the five collections on the shelves when the Shop opened in October 2023, with Nervous and In-Love decorations."
+        },
+        {
+          "name": "Fantasy",
+          "aliases": ["fantasy collection", "fantasy v2"],
+          "tier": 1,
+          "fact": "One of the five launch collections in October 2023: 'Bring your sword and shield to any server you adventure into.'"
+        },
+        {
+          "name": "Halloween",
+          "aliases": ["halloween collection", "halloween 2023"],
+          "tier": 1,
+          "fact": "One of the five launch collections in October 2023, pitched with 'What're ya buyin', stranger?'"
+        },
+        {
+          "name": "Breakfast",
+          "aliases": ["breakfast collection", "toast"],
+          "tier": 2,
+          "fact": "One of the five launch collections in October 2023: wear a donut, toast or pancakes to show what you ate this morning."
+        },
+        {
+          "name": "Fall",
+          "aliases": ["autumn", "fall collection"],
+          "tier": 2,
+          "fact": "One of the five launch collections in October 2023, with a latte to slide next to your icon."
+        },
+        {
+          "name": "Winter",
+          "aliases": ["winter collection", "winter 2023"],
+          "tier": 2,
+          "fact": "Shop Archives lists it as category WINTER, and its ID dates it to November 2023; the December 2023 changelog announced new Monster and Winter-themed collections."
+        },
+        {
+          "name": "Cyberpunk",
+          "aliases": ["cyber punk", "cyberpunk collection"],
+          "tier": 2,
+          "fact": "Shop Archives lists it as category CYBERPUNK, and its ID dates it to January 2024."
+        },
+        {
+          "name": "Pirates",
+          "aliases": ["pirate", "pirates collection"],
+          "tier": 2,
+          "fact": "Shop Archives lists it as category PIRATES, and its ID dates it to May 2024; Discord's first-anniversary post lists Pirates among the year's themes."
+        },
+        {
+          "name": "Galaxy",
+          "aliases": ["galaxy collection", "space"],
+          "tier": 2,
+          "fact": "Shop Archives lists it as category GALAXY, and its ID dates it to April 2024."
+        },
+        {
+          "name": "Lunar New Year",
+          "aliases": ["chinese new year", "lunar new year collection"],
+          "tier": 2,
+          "fact": "Shop Archives lists it as category LUNAR_NEW_YEAR, and its ID dates it to January 2024."
+        },
+        {
+          "name": "Valentine's",
+          "aliases": ["valentines", "valentines day", "valentine", "valentine's day"],
+          "tier": 2,
+          "fact": "Shop Archives lists it as category VALENTINES, and its ID dates it to January 2025."
+        },
+        {
+          "name": "Winter Wonderland",
+          "aliases": ["wonderland"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category WINTER_WONDERLAND, and its ID dates it to December 2024."
+        },
+        {
+          "name": "Monsters",
+          "aliases": ["monster", "monsters collection"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category MONSTERS, and its ID dates it to November 2023; the December 2023 changelog announced new Monster and Winter-themed collections."
+        },
+        {
+          "name": "Elements",
+          "aliases": ["element", "elements collection", "fire and water"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category ELEMENTS, and its ID dates it to February 2024; the March 2024 changelog pitched its Fire and Water decorations."
+        },
+        {
+          "name": "Arcade",
+          "aliases": ["arcade collection"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category ARCADE, and its ID dates it to May 2024; the June 2024 changelog announced the Arcade-themed decorations and effects."
+        },
+        {
+          "name": "Lofi Vibes",
+          "aliases": ["lofi", "lo-fi vibes", "lofi collection"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category LOFI_VIBES, and its ID dates it to April 2024."
+        },
+        {
+          "name": "Kawaii Mode",
+          "aliases": ["kawaii"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category KAWAII_MODE, and its ID dates it to November 2024."
+        },
+        {
+          "name": "Steampunk",
+          "aliases": ["steam punk"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category STEAMPUNK, and its ID dates it to January 2025."
+        },
+        {
+          "name": "Dark Fantasy",
+          "aliases": ["dark fantasy collection"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category DARK_FANTASY, and its ID dates it to June 2024."
+        },
+        {
+          "name": "DISXCORE",
+          "aliases": ["disxcore collection", "nitro decorations", "nitro collection"],
+          "tier": 3,
+          "fact": "The Nitro-exclusive collection: Nitro members collect its profile effects for free but need an active subscription to use them."
+        },
+        {
+          "name": "Trick or Treat",
+          "aliases": ["trick or treat collection", "trick-or-treat"],
+          "tier": 3,
+          "fact": "Shop Archives lists it as category TRICK_OR_TREAT, and its ID dates it to September 2025."
+        },
+        {
+          "name": "Springtoons",
+          "aliases": ["spring toons"],
+          "tier": 4,
+          "fact": "Shop Archives lists it as category SPRINGTOONS, and its ID dates it to March 2024."
+        },
+        {
+          "name": "Feelin' Retro",
+          "aliases": ["feelin retro", "feeling retro", "retro"],
+          "tier": 4,
+          "fact": "Shop Archives lists it as category FEELIN_RETRO, and its ID dates it to May 2024."
+        },
+        {
+          "name": "Dojo",
+          "aliases": ["dojo collection"],
+          "tier": 4,
+          "fact": "Shop Archives lists it as category DOJO, and its ID dates it to July 2024."
+        },
+        {
+          "name": "The Vault",
+          "aliases": ["vault", "legacy shop favorites"],
+          "tier": 4,
+          "fact": "For the Shop's first anniversary the Vault reopened retired items, such as Toast and the Sakura decorations, until September 30, 2024."
+        },
+        {
+          "name": "Mythical Creatures",
+          "aliases": ["mythical", "mythical creature"],
+          "tier": 4,
+          "fact": "Shop Archives lists it as category MYTHICAL_CREATURES, and its ID dates it to October 2024."
+        },
+        {
+          "name": "Spooky Night",
+          "aliases": ["spooky nights"],
+          "tier": 4,
+          "fact": "Shop Archives lists it as category SPOOKY_NIGHT, and its ID dates it to September 2024."
+        },
+        {
+          "name": "Chibi Café",
+          "aliases": ["chibi cafe", "chibi"],
+          "tier": 4,
+          "fact": "Shop Archives lists it as category CHIBI_CAFE, and its ID dates it to March 2025."
+        },
+        {
+          "name": "Cozy Valley",
+          "aliases": ["cosy valley"],
+          "tier": 4,
+          "fact": "Shop Archives lists it as category COZY_VALLEY, and its ID dates it to May 2025."
+        },
+        {
+          "name": "10 Days of Discord",
+          "aliases": ["ten days of discord", "10 days winter collection"],
+          "tier": 4,
+          "fact": "A limited winter collection sold from December 1 to 11, 2025: four discounted decorations unlocked a bonus gift."
+        },
+        {
+          "name": "Summer Bliss",
+          "aliases": ["summer"],
+          "tier": 5,
+          "fact": "Shop Archives lists it as category SUMMER_BLISS, and its ID dates it to June 2025."
+        },
+        {
+          "name": "Secret Garden",
+          "aliases": ["garden"],
+          "tier": 5,
+          "fact": "Shop Archives lists it as category SECRET_GARDEN, and its ID dates it to August 2025."
+        },
+        {
+          "name": "Lunar Eclipse",
+          "aliases": ["eclipse"],
+          "tier": 5,
+          "fact": "Shop Archives lists it as category LUNAR_ECLIPSE, and its ID dates it to August 2025."
+        },
+        {
+          "name": "Woodland Friends",
+          "aliases": ["woodland"],
+          "tier": 5,
+          "fact": "Shop Archives lists it as category WOODLAND_FRIENDS, and its ID dates it to September 2025."
+        },
+        {
+          "name": "It's Showtime",
+          "aliases": ["its showtime", "showtime"],
+          "tier": 5,
+          "fact": "Shop Archives lists it as category ITS_SHOWTIME, and its ID dates it to September 2025."
+        },
+        {
+          "name": "Rawr XD",
+          "aliases": ["rawr"],
+          "tier": 5,
+          "fact": "Shop Archives lists it as category RAWR_XD, and its ID dates it to August 2025."
+        },
+        {
+          "name": "Zen Protocol",
+          "aliases": ["zen"],
+          "tier": 6,
+          "fact": "Shop Archives lists it as category ZEN_PROTOCOL, and its ID dates it to April 2025."
+        },
+        {
+          "name": "Autumn Equinox",
+          "aliases": ["equinox"],
+          "tier": 6,
+          "fact": "Shop Archives lists it as category AUTUMN_EQUINOX, and its ID dates it to September 2024."
+        }
+      ]
+    },
+    {
+      "id": "quest-collabs",
+      "prompt": "Name a game, film, show or brand that got its own Discord Quest, Shop collection or Game Shop",
+      "hint": "Sponsored rewards for playing or watching, licensed profile cosmetics, and in-game items sold inside Discord",
+      "answers": [
+        {
+          "name": "Fortnite",
+          "aliases": ["fortnite quest", "epic fortnite"],
+          "tier": 1,
+          "fact": "The May the 4th Fortnite Quest of 2023 gave the Coruscant's Pride Wrap for streaming the game on Discord."
+        },
+        {
+          "name": "VALORANT",
+          "aliases": ["valorant collection", "valo"],
+          "tier": 1,
+          "fact": "A limited-time collection in spring 2024 with decorations and effects of the Agents Jett, Reyna, Omen and Clove."
+        },
+        {
+          "name": "Genshin Impact",
+          "aliases": ["genshin"],
+          "tier": 1,
+          "fact": "HoYoverse's Quest offered in-game items and drove an 80% rise in gameplay hours."
+        },
+        {
+          "name": "Marvel Rivals",
+          "aliases": ["rivals", "marvel rivals shop"],
+          "tier": 1,
+          "fact": "The Marvel Rivals Shop is one of three Game Shops that sell in-game items inside Discord."
+        },
+        {
+          "name": "SpongeBob SquarePants",
+          "aliases": ["spongebob", "sponge bob", "spongebob collection"],
+          "tier": 2,
+          "fact": "A Shop collection for the show's 25th anniversary arrived on July 18, 2024."
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "aliases": ["gta 6", "gta vi", "gta", "vice city", "grand theft auto", "gta6"],
+          "tier": 2,
+          "fact": "In November 2026 Discord got a Vice City colour theme and app icon, plus a GTA VI Pre-Load Video Quest."
+        },
+        {
+          "name": "Star Wars",
+          "aliases": ["starwars", "star wars collection"],
+          "tier": 2,
+          "fact": "A Star Wars collection of profile decorations landed on May the 4th, 2025."
+        },
+        {
+          "name": "Arcane",
+          "aliases": ["arcane collection", "arcane season 2"],
+          "tier": 2,
+          "fact": "A Shop collection with Jinx, Vi and Ekko marked the show's final season in November 2024."
+        },
+        {
+          "name": "Street Fighter 6",
+          "aliases": ["street fighter", "sf6", "streetfighter"],
+          "tier": 2,
+          "fact": "Capcom ran a Play Quest on desktop, Xbox and PlayStation for the debut of the fighter Terry Bogard."
+        },
+        {
+          "name": "World of Warcraft",
+          "aliases": ["wow", "the war within", "warcraft"],
+          "tier": 2,
+          "fact": "The War Within Quest had more than a million participants."
+        },
+        {
+          "name": "My Hero Academia",
+          "aliases": ["mha", "boku no hero academia", "my hero"],
+          "tier": 2,
+          "fact": "A collection of eight avatar decorations and three profile effects arrived in May 2025."
+        },
+        {
+          "name": "PUBG: BATTLEGROUNDS",
+          "aliases": ["pubg", "playerunknowns battlegrounds", "battlegrounds"],
+          "tier": 2,
+          "fact": "A Discord Quest for PUBG ran in May 2024."
+        },
+        {
+          "name": "Rust",
+          "aliases": ["rust game", "rust facepunch"],
+          "tier": 3,
+          "fact": "The Rust Shop opened on Discord in May 2026 with a Discord-only 20% sale."
+        },
+        {
+          "name": "Palworld",
+          "aliases": ["pal world"],
+          "tier": 3,
+          "fact": "Discord's first-anniversary Shop post names Palworld, with VALORANT, as a game the Shop had items for."
+        },
+        {
+          "name": "Dungeons & Dragons",
+          "aliases": ["d&d", "dnd", "dungeons and dragons", "roll20"],
+          "tier": 3,
+          "fact": "A Roll20 Adventure and D&D Shop collection arrived in October 2024."
+        },
+        {
+          "name": "Diablo IV",
+          "aliases": ["diablo 4", "diablo", "vessel of hatred"],
+          "tier": 3,
+          "fact": "Blizzard's Quest asked players to stream Diablo IV for 15 minutes to unlock the Sea of Voices Weapon Bundle."
+        },
+        {
+          "name": "THE FINALS",
+          "aliases": ["finals", "skill issue quest"],
+          "tier": 3,
+          "fact": "The Skill Issue Quest gave an in-game reward that became coveted in the community."
+        },
+        {
+          "name": "DOOM: The Dark Ages",
+          "aliases": ["doom", "doom the dark ages", "doom dark ages"],
+          "tier": 3,
+          "fact": "Bethesda launched a Video Quest for the game."
+        },
+        {
+          "name": "Brawl Stars",
+          "aliases": ["supercell", "brawlstars"],
+          "tier": 3,
+          "fact": "Supercell's mobile Video Quest for Brawl Stars had almost a million users watch the full trailer."
+        },
+        {
+          "name": "R.E.P.O.",
+          "aliases": ["repo"],
+          "tier": 3,
+          "fact": "A Play Quest built on a viral meme re-engaged R.E.P.O. players."
+        },
+        {
+          "name": "Deadpool/Wolverine",
+          "aliases": [
+            "deadpool",
+            "wolverine",
+            "deadpool and wolverine",
+            "deadpool & wolverine",
+            "babypool"
+          ],
+          "tier": 3,
+          "fact": "Collecting four items from the Deadpool/Wolverine Shop collection in November 2026 unlocked a free Babypool decoration."
+        },
+        {
+          "name": "Marvel Snap",
+          "aliases": ["snap", "second dinner"],
+          "tier": 4,
+          "fact": "Second Dinner's mobile Video Quests reached over 8 million users."
+        },
+        {
+          "name": "Where Winds Meet",
+          "aliases": ["wwm"],
+          "tier": 4,
+          "fact": "A Play Quest made Discord the game's top acquisition channel at its global launch."
+        },
+        {
+          "name": "The First Descendant",
+          "aliases": ["first descendant", "tfd"],
+          "tier": 4,
+          "fact": "Nexon used Video Quests for the Season 2 launch, with a Discord-exclusive reward."
+        },
+        {
+          "name": "Dune: Prophecy",
+          "aliases": ["dune", "dune prophecy"],
+          "tier": 4,
+          "fact": "Max's trailer for the series was the first ever Video Quest."
+        },
+        {
+          "name": "Monopoly GO!",
+          "aliases": ["monopoly go", "monopoly"],
+          "tier": 4,
+          "fact": "The mobile game ran Quests to build community and drive installs."
+        },
+        {
+          "name": "Mission: Impossible",
+          "aliases": ["mission impossible", "the final reckoning", "final reckoning"],
+          "tier": 4,
+          "fact": "Paramount's puzzle Play Quest for The Final Reckoning engaged over a million players."
+        },
+        {
+          "name": "Krunker Strike",
+          "aliases": ["krunker", "krunker strike frvr"],
+          "tier": 4,
+          "fact": "FRVR ran an in-game Quest through a direct API integration with the Activity."
+        },
+        {
+          "name": "Bloons TD 6",
+          "aliases": ["bloons", "btd6", "ninja kiwi", "bloons tower defense"],
+          "tier": 4,
+          "fact": "Ninja Kiwi's Game Shop is one of three listed, with Marvel Rivals and Rust."
+        },
+        {
+          "name": "Mountain Dew",
+          "aliases": ["mtn dew", "dew"],
+          "tier": 4,
+          "fact": "With World of Warcraft, Mountain Dew ran the first Quest by a consumer brand."
+        },
+        {
+          "name": "Wendy's",
+          "aliases": ["wendys", "wednesday"],
+          "tier": 4,
+          "fact": "Wendy's tied in with Netflix's Wednesday to become the first fast-food brand to launch a Quest."
+        },
+        {
+          "name": "SUPERVIVE",
+          "aliases": ["super vive", "theorycraft"],
+          "tier": 5,
+          "fact": "Theorycraft Games paired a Play Quest with Social SDK integration for the launch."
+        },
+        {
+          "name": "Black Phone 2",
+          "aliases": ["the black phone 2", "black phone"],
+          "tier": 5,
+          "fact": "Universal Pictures promoted the film with a Video Quest."
+        },
+        {
+          "name": "The Odyssey",
+          "aliases": ["odyssey"],
+          "tier": 5,
+          "fact": "A Quest before the film's release sent fans on 'their very own hero's journey'."
+        },
+        {
+          "name": "Walmart",
+          "aliases": ["walmart skyward", "skyward"],
+          "tier": 5,
+          "fact": "The first brand to use Video Quests to bring players into its own custom server experience."
+        },
+        {
+          "name": "Monster Hunter Rise",
+          "aliases": ["monster hunter rise sunbreak", "sunbreak", "monster hunter", "capcom"],
+          "tier": 5,
+          "fact": "In autumn 2022 players who streamed Sunbreak on Discord got the Fall Fashion Set of layered armor."
+        },
+        {
+          "name": "Mouse: P.I. For Hire",
+          "aliases": ["mouse pi for hire", "mouse", "mouse p.i."],
+          "tier": 6,
+          "fact": "PlaySide Studios reported a 4.5x return on ad spend from Quest-driven sales."
+        },
+        {
+          "name": "Obsession",
+          "aliases": ["obsession movie"],
+          "tier": 6,
+          "fact": "Focus Features used Quests to launch an unknown horror film from a first-time director."
+        }
+      ]
+    },
+    {
+      "id": "nitro-promos",
+      "prompt": "Name a company, service or game that has run a Nitro giveaway or deal with Discord",
+      "hint": "Free months for their customers, or extras for people who already pay",
+      "answers": [
+        {
+          "name": "Xbox Game Pass",
+          "aliases": [
+            "game pass",
+            "xbox",
+            "xbox game pass ultimate",
+            "pc game pass",
+            "gamepass",
+            "game pass ultimate"
+          ],
+          "tier": 1,
+          "fact": "Xbox Game Pass Ultimate subscribers get 3 months of Nitro under the 'Xbox x Discord Nitro' offer."
+        },
+        {
+          "name": "Epic Games Store",
+          "aliases": ["epic games", "epic", "egs", "epic store"],
+          "tier": 1,
+          "fact": "Epic Games Store members could claim a month of Nitro from December 10, 2026 to January 7, 2027."
+        },
+        {
+          "name": "YouTube Premium",
+          "aliases": ["youtube", "yt premium"],
+          "tier": 1,
+          "fact": "Eligible YouTube Premium subscribers can claim a 3-month Nitro trial."
+        },
+        {
+          "name": "PlayStation Plus",
+          "aliases": ["ps plus", "playstation", "ps+", "playstation plus premium"],
+          "tier": 2,
+          "fact": "In March 2026 PS Plus Essential and Extra members got 1 month of Nitro and Premium members got 3."
+        },
+        {
+          "name": "Twitch",
+          "aliases": ["twitch subs", "twitch subscription"],
+          "tier": 2,
+          "fact": "From November 18 to December 2, 2025, buying or gifting one Twitch sub unlocked 3 months of Nitro."
+        },
+        {
+          "name": "Opera GX",
+          "aliases": ["opera", "gx", "gx rewards"],
+          "tier": 2,
+          "fact": "Opera GX users enrolled in GX Rewards could claim a month of Nitro from November 30, 2026."
+        },
+        {
+          "name": "Crunchyroll",
+          "aliases": ["crunchyroll premium"],
+          "tier": 2,
+          "fact": "In November 2022 Crunchyroll subscribers could claim a month of Nitro, and Nitro subscribers a month of Crunchyroll Premium."
+        },
+        {
+          "name": "Call of Duty",
+          "aliases": ["cod", "modern warfare 4", "mw4", "call of duty modern warfare 4"],
+          "tier": 2,
+          "fact": "Eligible Call of Duty: Modern Warfare 4 players could claim a free month of Nitro from November 6, 2026."
+        },
+        {
+          "name": "Riot Games",
+          "aliases": ["riot", "riot cash", "riot cash code"],
+          "tier": 2,
+          "fact": "New Nitro subscribers in autumn 2026 got a $10 Riot Cash Code for games such as League of Legends and VALORANT."
+        },
+        {
+          "name": "Microsoft Rewards",
+          "aliases": ["microsoft", "bing", "bing rewards"],
+          "tier": 3,
+          "fact": "Microsoft Rewards members get 1 or 3 months of Nitro depending on their level: Gold gets three."
+        },
+        {
+          "name": "NVIDIA GeForce",
+          "aliases": ["nvidia", "geforce", "geforce now"],
+          "tier": 3,
+          "fact": "NVIDIA GeForce subscribers could claim 3 months of Nitro from July 28 to August 24, 2026."
+        },
+        {
+          "name": "AMD",
+          "aliases": ["amd gaming", "amd rewards"],
+          "tier": 3,
+          "fact": "AMD Gaming members could claim a month of Nitro from December 3, 2026."
+        },
+        {
+          "name": "Best Buy",
+          "aliases": ["my best buy", "bestbuy"],
+          "tier": 3,
+          "fact": "My Best Buy Plus and Total members could claim 3 months of Nitro in December 2025."
+        },
+        {
+          "name": "T-Mobile",
+          "aliases": ["tmobile", "t mobile", "metro by t-mobile"],
+          "tier": 3,
+          "fact": "T-Mobile and Metro by T-Mobile members could claim 3 months of Nitro for one week from September 29, 2026."
+        },
+        {
+          "name": "Meta Quest",
+          "aliases": ["meta", "quest", "oculus"],
+          "tier": 3,
+          "fact": "Meta Quest users could claim a month of Nitro from June 30 to September 30, 2026."
+        },
+        {
+          "name": "Logitech",
+          "aliases": ["logitech g", "logitech discount"],
+          "tier": 3,
+          "fact": "Nitro subscribers get a new Logitech discount code each month they stay subscribed."
+        },
+        {
+          "name": "SteelSeries",
+          "aliases": ["steel series"],
+          "tier": 3,
+          "fact": "SteelSeries customers could claim a month of Nitro from October 8 to December 31, 2025."
+        },
+        {
+          "name": "Corsair",
+          "aliases": ["corsair gaming"],
+          "tier": 3,
+          "fact": "Buyers of select Corsair products could claim a month of Nitro from June 26, 2025."
+        },
+        {
+          "name": "GOG",
+          "aliases": ["gog galaxy", "gog.com", "good old games"],
+          "tier": 3,
+          "fact": "GOG customers and GOG Galaxy users could claim a month of Nitro from October 28 to November 5, 2026."
+        },
+        {
+          "name": "Elgato",
+          "aliases": ["elgato stream deck"],
+          "tier": 4,
+          "fact": "Buyers of select Elgato products can claim a month of Nitro, a promotion running from June 2025 through 2027."
+        },
+        {
+          "name": "UNiDAYS",
+          "aliases": ["unidays", "student discount", "uni days"],
+          "tier": 4,
+          "fact": "UNiDAYS users can claim a month of Nitro from July 9, 2026 for a year."
+        },
+        {
+          "name": "Cloudflare",
+          "aliases": ["warp", "warp+", "cloudflare warp", "warp unlimited"],
+          "tier": 4,
+          "fact": "Some Nitro users get Cloudflare's WARP+ Unlimited as a 'privacy perk' of their subscription."
+        },
+        {
+          "name": "Tracker.gg",
+          "aliases": ["tracker network", "trackergg", "tracker gg", "tracker"],
+          "tier": 4,
+          "fact": "Tracker.gg users could claim a month of Nitro from March 16 to June 16, 2026."
+        },
+        {
+          "name": "Chess.com",
+          "aliases": ["chess", "chesscom"],
+          "tier": 4,
+          "fact": "A September 2024 promotion: 'Defeat Discord on Chess.com, Win a Month of Nitro!'"
+        },
+        {
+          "name": "WEBTOON",
+          "aliases": ["webtoons", "wumpus wonderventures"],
+          "tier": 4,
+          "fact": "A December 2024 promotion rewarded finding Wumpus in WEBTOON comics with a Nitro trial."
+        },
+        {
+          "name": "Monster Hunter Now",
+          "aliases": ["mh now", "monster hunter", "niantic"],
+          "tier": 5,
+          "fact": "In March 2024 Nitro members could claim a reward bundle for Monster Hunter Now."
+        },
+        {
+          "name": "Picsart",
+          "aliases": ["picsart gold", "pics art"],
+          "tier": 5,
+          "fact": "In March 2022 Nitro users got three months of Picsart Gold."
+        },
+        {
+          "name": "ExitLag",
+          "aliases": ["exit lag"],
+          "tier": 5,
+          "fact": "Nitro subscribers could claim a month of ExitLag's Solo Plan in June 2025."
+        },
+        {
+          "name": "GearUP",
+          "aliases": ["gearup booster", "gear up"],
+          "tier": 5,
+          "fact": "GearUP users received a month of Nitro from April 22 to June 3, 2026."
+        },
+        {
+          "name": "Drop.com",
+          "aliases": ["drop", "massdrop"],
+          "tier": 5,
+          "fact": "Buyers of select Drop.com products could claim a month of Nitro from August 2025 to August 2026."
+        },
+        {
+          "name": "WAND",
+          "aliases": ["wand pro"],
+          "tier": 6,
+          "fact": "Paid WAND pro users can claim a month of Nitro, an offer running from April 2026 to April 2027."
+        }
+      ]
+    },
+    {
+      "id": "where-it-runs",
+      "prompt": "Name something Discord runs on or can be downloaded from",
+      "hint": "Operating systems old and new, consoles, headsets, package formats, storefronts and early-access builds",
+      "answers": [
+        {
+          "name": "Windows",
+          "aliases": ["windows 10", "windows 11", "pc", "windows pc", "win"],
+          "tier": 1,
+          "fact": "The desktop app's minimum is Windows 10."
+        },
+        {
+          "name": "macOS",
+          "aliases": ["mac", "macbook", "mac os", "osx", "os x", "apple mac", "monterey"],
+          "tier": 1,
+          "fact": "The desktop app's minimum is macOS 12 Monterey."
+        },
+        {
+          "name": "Android",
+          "aliases": ["android phone", "android app", "android phones"],
+          "tier": 1,
+          "fact": "The mobile app needs Android 7 or later, and only supports devices that ship with Google Play Services."
+        },
+        {
+          "name": "iPhone",
+          "aliases": ["ios", "iphone app", "ios app", "apple iphone"],
+          "tier": 1,
+          "fact": "The mobile app needs iOS 16.0 or later."
+        },
+        {
+          "name": "Web browser",
+          "aliases": ["browser", "web", "web app", "web client", "in the browser", "website"],
+          "tier": 1,
+          "fact": "The web client at discord.com/app is the same client the desktop app wraps with native modules."
+        },
+        {
+          "name": "Linux",
+          "aliases": ["linux desktop", "linux app"],
+          "tier": 2,
+          "fact": "Supported on Ubuntu 20.04+, Debian 11+, openSUSE 16.2+ and Fedora 32+."
+        },
+        {
+          "name": "iPad",
+          "aliases": ["ipados", "ipad app", "tablet"],
+          "tier": 2,
+          "fact": "The iOS requirements point to the iPhones and iPads that can run iOS 16."
+        },
+        {
+          "name": "Google Chrome",
+          "aliases": ["chrome", "chrome browser"],
+          "tier": 2,
+          "fact": "The web app needs Chrome 108 or later."
+        },
+        {
+          "name": "Firefox",
+          "aliases": ["mozilla firefox", "mozilla"],
+          "tier": 2,
+          "fact": "The web app needs Firefox 142 or later."
+        },
+        {
+          "name": "Xbox",
+          "aliases": [
+            "xbox series x",
+            "xbox series s",
+            "xbox one",
+            "xbox console",
+            "series x",
+            "xbox series xs"
+          ],
+          "tier": 2,
+          "fact": "On Xbox Series X|S and Xbox One you can join voice, call friends and watch Discord streams from the console."
+        },
+        {
+          "name": "PlayStation 5",
+          "aliases": ["ps5", "playstation", "ps5 console", "playstation5"],
+          "tier": 2,
+          "fact": "Since June 2024 you can join a Discord call straight from the PS5's Game Base, with no phone needed."
+        },
+        {
+          "name": "Google Play",
+          "aliases": ["play store", "google play store", "playstore"],
+          "tier": 2,
+          "fact": "Stable installers come from discord.com/download, the Google Play Store and Apple's App Store."
+        },
+        {
+          "name": "App Store",
+          "aliases": ["apple app store", "ios app store", "appstore"],
+          "tier": 2,
+          "fact": "Stable installers come from discord.com/download, the Google Play Store and Apple's App Store."
+        },
+        {
+          "name": "Canary",
+          "aliases": ["discord canary", "canary build", "canary client"],
+          "tier": 3,
+          "fact": "The alpha desktop build: 'the most unstable version of Discord, with lots of updates'."
+        },
+        {
+          "name": "PTB",
+          "aliases": ["public test build", "discord ptb", "ptb build"],
+          "tier": 3,
+          "fact": "The Public Test Build is the desktop beta, between Stable and Canary."
+        },
+        {
+          "name": "Stable",
+          "aliases": ["stable build", "stable client", "discord stable", "release build"],
+          "tier": 3,
+          "fact": "The standard release: 'This usually doesn't have a lot of bugs and everyone can use it.'"
+        },
+        {
+          "name": "Safari",
+          "aliases": ["apple safari"],
+          "tier": 3,
+          "fact": "The web app needs Safari 15.4 or later."
+        },
+        {
+          "name": "Microsoft Edge",
+          "aliases": ["edge", "ms edge"],
+          "tier": 3,
+          "fact": "The web app needs Edge 86 or later."
+        },
+        {
+          "name": "Opera",
+          "aliases": ["opera browser"],
+          "tier": 3,
+          "fact": "The web app needs Opera 72 or later."
+        },
+        {
+          "name": "Meta Quest",
+          "aliases": [
+            "quest",
+            "quest 3",
+            "oculus",
+            "oculus quest",
+            "vr headset",
+            "vr",
+            "meta quest 3"
+          ],
+          "tier": 3,
+          "fact": "A full Discord app arrived for Meta Quest headsets on June 30, 2026."
+        },
+        {
+          "name": "Steam Deck",
+          "aliases": ["steamdeck", "steamos", "steam os"],
+          "tier": 3,
+          "fact": "Go Live works in both Game Mode and Desktop Mode on the Steam Deck."
+        },
+        {
+          "name": "Ubuntu",
+          "aliases": ["ubuntu linux"],
+          "tier": 3,
+          "fact": "Ubuntu 20.04 or later is the first Linux distribution in the system requirements."
+        },
+        {
+          "name": "Windows 7",
+          "aliases": ["windows 8", "windows 8.1", "win7", "win 7", "win8"],
+          "tier": 3,
+          "fact": "Support for Windows 7, 8 and 8.1 ended on March 15, 2024."
+        },
+        {
+          "name": "Electron",
+          "aliases": ["electron app", "electron desktop"],
+          "tier": 3,
+          "fact": "Discord's Windows, macOS and Linux desktop clients are Electron apps."
+        },
+        {
+          "name": "TestFlight",
+          "aliases": ["ios beta", "ios testflight", "testflight beta", "test flight"],
+          "tier": 4,
+          "fact": "iOS beta builds are handed out through Apple's TestFlight."
+        },
+        {
+          "name": "Android Beta",
+          "aliases": ["play store beta", "beta android", "google play beta"],
+          "tier": 4,
+          "fact": "Android's beta channel is joined through Google Play's own beta programme."
+        },
+        {
+          "name": ".deb",
+          "aliases": ["deb", "deb package", "debian package", "dpkg"],
+          "tier": 4,
+          "fact": "The classic Linux download; a new updater ended 'the days of downloading a fresh .deb every week'."
+        },
+        {
+          "name": "tar.gz",
+          "aliases": ["tarball", "tar gz", "targz", "tar"],
+          "tier": 4,
+          "fact": "One of four Linux package formats on the download page, the one community packages are built from."
+        },
+        {
+          "name": "Debian",
+          "aliases": ["debian linux"],
+          "tier": 4,
+          "fact": "Debian 11 or later is in the Linux system requirements."
+        },
+        {
+          "name": "Fedora",
+          "aliases": ["fedora linux"],
+          "tier": 4,
+          "fact": "Fedora Linux 32 or later is in the system requirements."
+        },
+        {
+          "name": "32-bit Windows",
+          "aliases": ["32 bit", "32-bit", "x86", "32 bit windows", "32-bit client", "win32"],
+          "tier": 4,
+          "fact": "Discord stopped supporting 32-bit Windows on June 15, 2024."
+        },
+        {
+          "name": "64-bit",
+          "aliases": ["x64", "64 bit", "64-bit windows", "amd64"],
+          "tier": 4,
+          "fact": "x64 is one of three desktop architecture types, alongside x86 and arm64."
+        },
+        {
+          "name": "React Native",
+          "aliases": ["react native android", "rna"],
+          "tier": 4,
+          "fact": "The Android app was rebuilt on React Native in August 2022."
+        },
+        {
+          "name": ".rpm",
+          "aliases": ["rpm", "rpm package"],
+          "tier": 5,
+          "fact": "By November 2026 the download page offered .rpm next to .deb and .tar.gz, with a nod to Fedora users."
+        },
+        {
+          "name": "Development build",
+          "aliases": ["development", "discord development", "dev build", "development channel"],
+          "tier": 5,
+          "fact": "A fourth desktop release channel that follows Canary and 'is not recommended for use'."
+        },
+        {
+          "name": "Android Alpha",
+          "aliases": ["alpha android", "android alpha app", "alpha"],
+          "tier": 5,
+          "fact": "Android's most unstable channel, joined through a Google group of alpha testers."
+        },
+        {
+          "name": "Meta Horizon Store",
+          "aliases": ["horizon store", "meta store", "quest store"],
+          "tier": 5,
+          "fact": "The Quest app is downloaded from the Meta Horizon Store."
+        },
+        {
+          "name": "openSUSE",
+          "aliases": ["suse", "open suse"],
+          "tier": 5,
+          "fact": "openSUSE 16.2 or later is in the Linux system requirements."
+        },
+        {
+          "name": "macOS Catalina",
+          "aliases": ["macos 10.15", "catalina", "10.15"],
+          "tier": 5,
+          "fact": "Support for macOS 10.15 ended on January 21, 2025."
+        },
+        {
+          "name": "arm64",
+          "aliases": ["arm", "arm 64", "64-bit arm", "aarch64"],
+          "tier": 5,
+          "fact": "arm64 is one of three desktop architecture types, alongside x86 and x64."
+        },
+        {
+          "name": "pkg.tar.zst",
+          "aliases": ["arch package", "pkg tar zst", "zst", "arch linux", "arch"],
+          "tier": 6,
+          "fact": "The Arch package format, on the download page by November 2026 next to .deb, .rpm and .tar.gz."
+        }
+      ]
+    }
+  ]
+}

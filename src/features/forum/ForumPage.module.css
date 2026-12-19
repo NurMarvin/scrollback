@@ -1,0 +1,54 @@
+.content {
+  padding: 0 16px;
+}
+
+.headerRow {
+  margin-top: 20px;
+  padding: 0 4px 16px 0;
+}
+
+.searchCard {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 50px;
+  box-sizing: border-box;
+  padding: 0 8px 0 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: oklab(0 0 0 / 0.12);
+  color: var(--text-muted);
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  padding: 4px 12px 0 0;
+  border: 0;
+  background: none;
+  color: var(--text-default);
+  font: 600 20px/24px var(--font-primary, inherit);
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: var(--text-muted);
+}
+
+.list {
+  margin: 0;
+  padding: 0 4px 0 0;
+  list-style: none;
+}
+
+.card {
+  padding-bottom: 16px;
+}
+
+.empty {
+  margin: 32px 0;
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+}

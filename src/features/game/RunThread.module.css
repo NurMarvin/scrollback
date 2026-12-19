@@ -1,0 +1,205 @@
+.thread {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid var(--app-frame-border, var(--border-subtle));
+  border-width: 1px 1px 0 0;
+  border-top-right-radius: 12px;
+  background: var(--background-base-lower);
+}
+
+.thread > :first-child {
+  background: var(--background-base-low);
+}
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 100%;
+}
+
+.messages {
+  flex: 1;
+  min-height: 0;
+  padding: 0 0 24px;
+}
+
+.squares {
+  display: flex;
+  flex: none;
+  gap: 3px;
+  margin-right: 8px;
+}
+
+.square,
+.emptySquare {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.emptySquare {
+  box-shadow: inset 0 0 0 1.5px var(--border-strong, var(--text-muted));
+  opacity: 0.6;
+}
+
+.depth {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  background: var(--background-base-low);
+  color: var(--text-default);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.depth:hover {
+  background: var(--interactive-background-hover);
+}
+
+@media (min-width: 769px) {
+  .depth {
+    display: none;
+  }
+}
+
+.composer {
+  flex: none;
+  padding: 0 8px 8px;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+
+.field {
+  overflow: hidden;
+  border: 1px solid var(--app-frame-border, var(--border-subtle));
+  border-radius: 8px;
+  background: var(--chat-background-default, var(--background-base-low));
+}
+
+.context {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  box-sizing: border-box;
+  padding: 0 12px 0 16px;
+  border-bottom: 1px solid var(--app-frame-border, var(--border-subtle));
+  background: var(--background-base-low);
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 18px;
+}
+
+.context b {
+  color: var(--text-default);
+  font-weight: 600;
+}
+
+.contextText {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.inputRow {
+  display: flex;
+  align-items: stretch;
+}
+
+.inputRow > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.input,
+.input > div {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+.timer,
+.low {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-default);
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.low {
+  color: var(--text-feedback-critical, #f23f43);
+}
+
+.drain {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: var(--brand-500, #5865f2);
+  transition: width 0.2s linear;
+}
+
+.drainLow {
+  background: var(--text-feedback-critical, #f23f43);
+}
+
+.archived {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 8px 8px;
+  padding: 12px 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--background-base-low);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.send {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .squares {
+    display: none;
+  }
+
+  .send {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    width: 44px;
+    height: 44px;
+    margin: 0 6px 0 0;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: var(--brand-500, #5865f2);
+    color: var(--white, #fff);
+    cursor: pointer;
+  }
+}

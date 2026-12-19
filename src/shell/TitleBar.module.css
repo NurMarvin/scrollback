@@ -1,0 +1,41 @@
+.bar {
+  position: relative;
+  grid-area: title;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 32px;
+  padding-right: 12px;
+}
+
+.title {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-strong);
+  pointer-events: none;
+}
+
+.title img {
+  border-radius: 4px;
+}
+
+.help {
+  position: relative;
+  display: flex;
+  padding: 4px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--interactive-text-default, var(--text-muted));
+  cursor: pointer;
+}
+
+.help:hover {
+  color: var(--interactive-text-hover);
+}

@@ -1,0 +1,33 @@
+.nav {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.rail {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 72px;
+  padding-top: 0;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 72px;
+  margin-bottom: 8px;
+}
+
+.pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 40px;
+  border-radius: 0 4px 4px 0;
+  background: var(--header-primary, var(--text-strong));
+}

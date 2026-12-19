@@ -1,0 +1,27 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  border-top: 1px solid var(--app-frame-border, var(--border-subtle));
+  background: var(--background-base-lower);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  padding-bottom: 24px;
+}
+
+.footer {
+  flex: none;
+  padding: 0 8px 8px;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+
+@media (max-width: 768px) {
+  .page {
+    border-top: 0;
+  }
+}

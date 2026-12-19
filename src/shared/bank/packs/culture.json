@@ -1,0 +1,2449 @@
+{
+  "pack": "Culture & secrets",
+  "prompts": [
+    {
+      "id": "discord-easter-egg",
+      "prompt": "Name an easter egg or hidden trick in the app",
+      "hint": "Secrets in the app, website and docs, plus loading-screen tips",
+      "answers": [
+        {
+          "name": "Snek",
+          "aliases": [
+            "Snake game",
+            "404 snake",
+            "Konami code",
+            "404 page game",
+            "Snek game",
+            "404",
+            "Snake"
+          ],
+          "tier": 2,
+          "fact": "Discord's 404 page hides a Snake clone; click the snake sign or enter the Konami code to play."
+        },
+        {
+          "name": "Discordo",
+          "aliases": [
+            "Discordo sound",
+            "Click the logo 16 times",
+            "Discord logo clicks",
+            "Discodo"
+          ],
+          "tier": 3,
+          "fact": "Click the Discord logo 16 times and a voice says \"Discordo\" on every launch; 16 more clicks turns it off."
+        },
+        {
+          "name": "Rare ringtone",
+          "aliases": [
+            "Secret ringtone",
+            "Alternate ringtone",
+            "Rare call sound",
+            "Super rare ringtone"
+          ],
+          "tier": 2,
+          "fact": "A loading-screen line admits there's a 'very small' chance of a secret ringtone when calling someone."
+        },
+        {
+          "name": "Halloween ringtone",
+          "aliases": ["Spooky ringtone", "Halloween call sound"],
+          "tier": 3,
+          "fact": "Around Halloween the call ringtone switches to a spooky variant."
+        },
+        {
+          "name": "Raging Demon",
+          "aliases": ["Akuma", "Akuma Raging Demon", "Shun Goku Satsu", "HH right NK"],
+          "tier": 4,
+          "fact": "In the Ctrl+/ shortcuts window, type H, H, Right, N, K for an animation of Akuma's Raging Demon from Street Fighter."
+        },
+        {
+          "name": "Music notes",
+          "aliases": ["Arrow key music", "Shortcut menu music", "Musical notes"],
+          "tier": 5,
+          "fact": "Pressing arrow keys inside the keyboard-shortcuts window plays synthesized musical notes."
+        },
+        {
+          "name": "Lofi Wumpus",
+          "aliases": [
+            "Relax with Wumpus",
+            "Lofi with Wumpus",
+            "Lofi beats with Wumpus",
+            "Ctrl Shift Alt W"
+          ],
+          "tier": 5,
+          "fact": "With the shortcuts window open, Ctrl+Shift+Alt+W plays lo-fi beats with Wumpus."
+        },
+        {
+          "name": "Copy username combo",
+          "aliases": [
+            "Double Copy",
+            "Godlike",
+            "Beyond Godlike",
+            "Copy username",
+            "Username copy combo"
+          ],
+          "tier": 2,
+          "fact": "Repeatedly copying your username escalates the toast from 'Copied!' to 'BEYOND GODLIKE!!!!', shaking at the top tiers."
+        },
+        {
+          "name": "Empathy Banana",
+          "aliases": ["Banana", "Search banana"],
+          "tier": 4,
+          "fact": "A search with no results can show an 'empathy banana' instead of the usual message."
+        },
+        {
+          "name": "Broken magnifying glass",
+          "aliases": ["Cracked magnifying glass"],
+          "tier": 5,
+          "fact": "Another rare no-results graphic: a cracked magnifying glass."
+        },
+        {
+          "name": "humans.txt",
+          "aliases": ["humans txt", "Discord humans.txt"],
+          "tier": 5,
+          "fact": "discord.com/humans.txt shows the logo in ASCII art, a nod to robots.txt."
+        },
+        {
+          "name": "Computer Man",
+          "aliases": ["printer.discord.com", "Vid Kids"],
+          "tier": 6,
+          "fact": "printer.discord.com redirects to a clip from the Canadian TV show Vid Kids."
+        },
+        {
+          "name": "Party Mode",
+          "aliases": ["Boost confetti", "Nitro confetti", "Confetti Wumpus"],
+          "tier": 3,
+          "fact": "Hovering a server-boost message makes Wumpus toss confetti; clicking him unlocks Party Mode."
+        },
+        {
+          "name": "AMOLED theme toggle",
+          "aliases": ["AMOLED", "AMOLED mode", "Tap Dark 10 times"],
+          "tier": 5,
+          "fact": "Old Android trick: tapping the Dark theme repeatedly unlocked a pure-black AMOLED option."
+        },
+        {
+          "name": "Flashlight",
+          "aliases": ["Flashlight easter egg", "Tap Light 6 times"],
+          "tier": 6,
+          "fact": "Reported Android egg: tapping Light theme six times flashes the screen and briefly turns on the flashlight."
+        },
+        {
+          "name": "Take b1nzy to space",
+          "aliases": ["b1nzy", "b1nzy to space", "Rate limits easter egg"],
+          "tier": 6,
+          "fact": "Clicking a blue colon on the developer Rate Limits docs page launches an animation sending b1nzy to space."
+        },
+        {
+          "name": "Tableflip",
+          "aliases": ["/tableflip", "Table flip", "Unflip", "/unflip"],
+          "tier": 1,
+          "fact": "/tableflip sends (╯°□°)╯︵ ┻━┻ and /unflip puts it back; a loading tip says they 'spice up your messages'."
+        },
+        {
+          "name": "Shift+Enter new line",
+          "aliases": ["Shift Enter", "New line", "Shift Return"],
+          "tier": 1,
+          "fact": "A loading tip: Shift+Enter makes a new line without sending your message."
+        },
+        {
+          "name": "Drag and drop files",
+          "aliases": ["Drag and drop", "Drag files", "Drop files to upload"],
+          "tier": 1,
+          "fact": "A loading tip: drag and drop files onto the window to upload them."
+        },
+        {
+          "name": "Per-user volume",
+          "aliases": [
+            "User volume",
+            "Change someone's volume",
+            "Right click volume",
+            "Volume slider"
+          ],
+          "tier": 1,
+          "fact": "A loading tip: right-click anyone in a call to change their volume just for you."
+        },
+        {
+          "name": "Server folders",
+          "aliases": ["Folders", "Drag servers together", "Server folder"],
+          "tier": 2,
+          "fact": "A loading tip: drop one server on another to make a folder."
+        },
+        {
+          "name": "Quick Switcher",
+          "aliases": ["Ctrl+K", "Ctrl K", "Cmd K", "Quickswitcher"],
+          "tier": 2,
+          "fact": "A loading tip: Ctrl+K finds a previous conversation or channel."
+        },
+        {
+          "name": "Up arrow to edit",
+          "aliases": ["Up arrow", "Edit last message", "Press up to edit"],
+          "tier": 2,
+          "fact": "A loading tip: press Up to edit your most recent message."
+        },
+        {
+          "name": "Streamer Mode",
+          "aliases": ["Streamer"],
+          "tier": 2,
+          "fact": "A loading tip: Streamer Mode hides personal details while you stream."
+        },
+        {
+          "name": "Custom status",
+          "aliases": ["Set a status", "Status"],
+          "tier": 2,
+          "fact": "A loading tip: click your avatar in the lower-left corner to set a custom status."
+        },
+        {
+          "name": "Favorite GIFs",
+          "aliases": ["Star a GIF", "GIF favorites", "Favourite GIFs", "Save GIFs"],
+          "tier": 2,
+          "fact": "A loading tip: hover a GIF and click the star to save it to your favorites."
+        },
+        {
+          "name": "Plus reaction",
+          "aliases": ["+:emoji:", "Plus emoji", "React with plus", "+emoji"],
+          "tier": 3,
+          "fact": "A loading tip: type a plus sign before an emoji name to react to the last message."
+        },
+        {
+          "name": "Temporary mute",
+          "aliases": ["Mute for a while", "Temporarily mute", "Snooze a server"],
+          "tier": 2,
+          "fact": "A loading tip: right-click a server or channel to mute it for a set time."
+        },
+        {
+          "name": "Shortcut list",
+          "aliases": ["Ctrl+Slash", "Ctrl Slash", "Keyboard shortcuts window"],
+          "tier": 3,
+          "fact": "A loading tip: Ctrl+/ brings up the keyboard shortcuts, where several eggs hide."
+        },
+        {
+          "name": "Hide muted channels",
+          "aliases": ["Hide muted"],
+          "tier": 3,
+          "fact": "A loading tip: right-click the server name to hide its muted channels."
+        },
+        {
+          "name": "Alt+Click to mark unread",
+          "aliases": ["Alt click", "Mark as unread", "Alt+Click"],
+          "tier": 3,
+          "fact": "A loading tip: Alt-click a message to mark it unread."
+        },
+        {
+          "name": "Shift+Esc to mark read",
+          "aliases": ["Shift Escape", "Mark server read", "Shift Esc"],
+          "tier": 4,
+          "fact": "A loading tip: Shift+Esc marks a whole server as read."
+        },
+        {
+          "name": "Alt+Click multiple emoji",
+          "aliases": ["Multiple emoji", "Send several emoji"],
+          "tier": 4,
+          "fact": "A loading tip: hold Alt while clicking emoji to pick several at once."
+        },
+        {
+          "name": "Hide a server's emoji",
+          "aliases": ["Collapse server emoji", "Hide server emoji"],
+          "tier": 4,
+          "fact": "A loading tip: click a server name in the emoji picker to hide its emoji."
+        },
+        {
+          "name": "Quick Switcher prefixes",
+          "aliases": ["Quick Switcher symbols", "@ # ! *"],
+          "tier": 5,
+          "fact": "A loading tip: starting with @, #, ! or * narrows Quick Switcher results."
+        },
+        {
+          "name": "Jump between unread channels",
+          "aliases": ["Alt Shift Up", "Alt Shift Down"],
+          "tier": 5,
+          "fact": "A loading tip: Alt+Shift+Up or Down moves between unread channels."
+        },
+        {
+          "name": "Red mic icon",
+          "aliases": ["Server mute icon", "Red mic"],
+          "tier": 3,
+          "fact": "A loading tip: a red mic icon means a server admin muted that person."
+        },
+        {
+          "name": "Top role sets name color",
+          "aliases": ["Role color", "Name color"],
+          "tier": 3,
+          "fact": "A loading tip: a user's top-most role decides their name color."
+        }
+      ]
+    },
+    {
+      "id": "keyboard-shortcut",
+      "prompt": "Name a Discord hotkey or keybind",
+      "hint": "Desktop app on Windows; Ctrl = Cmd on Mac",
+      "answers": [
+        {
+          "name": "Ctrl+K",
+          "aliases": ["Quick Switcher", "Cmd K", "Ctrl K", "Control K", "Command K"],
+          "tier": 1,
+          "fact": "Opens the Quick Switcher to jump to any conversation or channel."
+        },
+        {
+          "name": "Shift+Enter",
+          "aliases": ["New line", "Shift Enter"],
+          "tier": 1,
+          "fact": "Makes a new line without sending the message."
+        },
+        {
+          "name": "Up arrow",
+          "aliases": ["Up", "Edit last message"],
+          "tier": 2,
+          "fact": "In an empty message box, edits your most recent message."
+        },
+        {
+          "name": "Ctrl+Slash",
+          "aliases": [
+            "Cmd slash",
+            "Shortcut list",
+            "Keyboard shortcuts",
+            "Ctrl Slash",
+            "Control Slash",
+            "Command Slash"
+          ],
+          "tier": 3,
+          "fact": "Opens the keyboard-shortcuts list, home of several easter eggs."
+        },
+        {
+          "name": "Ctrl+Shift+M",
+          "aliases": [
+            "Toggle mute",
+            "Mute",
+            "Ctrl Shift M",
+            "Control Shift M",
+            "Cmd Shift M",
+            "Command Shift M"
+          ],
+          "tier": 2,
+          "fact": "Toggles your mic even while Discord is in the background."
+        },
+        {
+          "name": "Ctrl+Shift+D",
+          "aliases": [
+            "Toggle deafen",
+            "Deafen",
+            "Ctrl Shift D",
+            "Control Shift D",
+            "Cmd Shift D",
+            "Command Shift D"
+          ],
+          "tier": 3,
+          "fact": "Toggles deafen even while Discord is in the background."
+        },
+        {
+          "name": "Ctrl+E",
+          "aliases": ["Emoji picker", "Ctrl E", "Control E", "Cmd E", "Command E"],
+          "tier": 3,
+          "fact": "Opens the emoji picker."
+        },
+        {
+          "name": "Ctrl+G",
+          "aliases": ["GIF picker", "Ctrl G", "Control G", "Cmd G", "Command G"],
+          "tier": 3,
+          "fact": "Opens the GIF picker."
+        },
+        {
+          "name": "Ctrl+S",
+          "aliases": ["Sticker picker", "Ctrl S", "Control S", "Cmd S", "Command S"],
+          "tier": 4,
+          "fact": "Opens the sticker picker."
+        },
+        {
+          "name": "Ctrl+Shift+U",
+          "aliases": [
+            "Upload file",
+            "Attach file",
+            "Ctrl Shift U",
+            "Control Shift U",
+            "Cmd Shift U",
+            "Command Shift U"
+          ],
+          "tier": 4,
+          "fact": "Attaches a file to your message."
+        },
+        {
+          "name": "Ctrl+Shift+B",
+          "aliases": [
+            "Soundboard",
+            "Ctrl Shift B",
+            "Control Shift B",
+            "Cmd Shift B",
+            "Command Shift B"
+          ],
+          "tier": 4,
+          "fact": "Opens the soundboard while in a call."
+        },
+        {
+          "name": "Ctrl+Enter",
+          "aliases": [
+            "Answer call",
+            "Ctrl Return",
+            "Ctrl Enter",
+            "Control Enter",
+            "Cmd Enter",
+            "Command Enter"
+          ],
+          "tier": 4,
+          "fact": "Answers an incoming call."
+        },
+        {
+          "name": "Ctrl+Apostrophe",
+          "aliases": [
+            "Start call",
+            "Call DM",
+            "Ctrl quote",
+            "Ctrl Apostrophe",
+            "Control Apostrophe",
+            "Cmd Apostrophe",
+            "Command Apostrophe"
+          ],
+          "tier": 4,
+          "fact": "Calls the DM you are looking at."
+        },
+        {
+          "name": "Ctrl+Shift+Alt+V",
+          "aliases": [
+            "Jump to call",
+            "Ctrl Alt Shift V",
+            "Ctrl Shift Alt V",
+            "Control Shift Alt V",
+            "Cmd Shift Alt V",
+            "Command Shift Alt V"
+          ],
+          "tier": 4,
+          "fact": "Jumps back to the call or voice channel you are in."
+        },
+        {
+          "name": "Esc",
+          "aliases": ["Escape", "Decline call", "Mark channel read"],
+          "tier": 3,
+          "fact": "Declines an incoming call, or marks the current channel read."
+        },
+        {
+          "name": "Shift+Esc",
+          "aliases": ["Shift Escape", "Mark server read", "Shift Esc"],
+          "tier": 4,
+          "fact": "Loading tip: marks an entire server as read."
+        },
+        {
+          "name": "Alt+Click",
+          "aliases": ["Mark unread", "Alt click message", "Alt Click"],
+          "tier": 4,
+          "fact": "Alt-clicking a message marks it unread."
+        },
+        {
+          "name": "Alt+Click emoji",
+          "aliases": ["Multiple emoji", "Alt Click emoji"],
+          "tier": 4,
+          "fact": "Loading tip: holding Alt while clicking emoji lets you send several."
+        },
+        {
+          "name": "Alt+Shift+Up/Down",
+          "aliases": ["Alt Shift Up", "Alt Shift Down", "Unread channels"],
+          "tier": 4,
+          "fact": "Jumps between unread channels."
+        },
+        {
+          "name": "Alt+Up/Down",
+          "aliases": ["Alt Up", "Alt Down"],
+          "tier": 4,
+          "fact": "Moves up or down the channel list."
+        },
+        {
+          "name": "Ctrl+Alt+Up/Down",
+          "aliases": ["Ctrl Alt Up", "Ctrl Alt Down"],
+          "tier": 4,
+          "fact": "Moves up or down the server list."
+        },
+        {
+          "name": "Ctrl+Shift+Alt+Up/Down",
+          "aliases": ["Ctrl Shift Alt Up", "Ctrl Shift Alt Down", "Unread mentions"],
+          "tier": 6,
+          "fact": "Jumps between unread channels that have mentions."
+        },
+        {
+          "name": "Ctrl+P",
+          "aliases": ["Pinned messages", "Pins", "Ctrl P", "Control P", "Cmd P", "Command P"],
+          "tier": 4,
+          "fact": "Toggles the pinned messages pop-out."
+        },
+        {
+          "name": "Ctrl+I",
+          "aliases": ["Mentions", "Italics", "Cmd I", "Ctrl I", "Control I", "Command I"],
+          "tier": 4,
+          "fact": "Toggles your mentions inbox; with text selected it italicizes."
+        },
+        {
+          "name": "Ctrl+U",
+          "aliases": ["Member list", "Underline", "Cmd U", "Ctrl U", "Control U", "Command U"],
+          "tier": 4,
+          "fact": "Toggles the member list; with text selected it underlines."
+        },
+        {
+          "name": "Ctrl+B",
+          "aliases": ["Bold", "Cmd B", "Ctrl B", "Control B", "Command B"],
+          "tier": 2,
+          "fact": "With text selected in the chat bar, makes it bold."
+        },
+        {
+          "name": "Ctrl+F",
+          "aliases": ["Search", "Ctrl F", "Control F", "Cmd F", "Command F"],
+          "tier": 2,
+          "fact": "Toggles the search bar."
+        },
+        {
+          "name": "Ctrl+R",
+          "aliases": ["Refresh", "Reload", "Ctrl R", "Control R", "Cmd R", "Command R"],
+          "tier": 2,
+          "fact": "Reloads the Discord app."
+        },
+        {
+          "name": "Ctrl+Backtick",
+          "aliases": [
+            "Ctrl grave",
+            "Overlay",
+            "Ctrl Backtick",
+            "Control Backtick",
+            "Cmd Backtick",
+            "Command Backtick"
+          ],
+          "tier": 5,
+          "fact": "Toggles the in-game overlay."
+        },
+        {
+          "name": "Ctrl+Shift+N",
+          "aliases": [
+            "Create server",
+            "Join server",
+            "Ctrl Shift N",
+            "Control Shift N",
+            "Cmd Shift N",
+            "Command Shift N"
+          ],
+          "tier": 4,
+          "fact": "Opens create-or-join a server."
+        },
+        {
+          "name": "Ctrl+Shift+T",
+          "aliases": [
+            "Create group DM",
+            "Group DM",
+            "Ctrl Shift T",
+            "Control Shift T",
+            "Cmd Shift T",
+            "Command Shift T"
+          ],
+          "tier": 5,
+          "fact": "Creates a private group."
+        },
+        {
+          "name": "Ctrl+Shift+H",
+          "aliases": ["Help", "Ctrl Shift H", "Control Shift H", "Cmd Shift H", "Command Shift H"],
+          "tier": 5,
+          "fact": "Opens Discord help."
+        },
+        {
+          "name": "Shift+Page Up",
+          "aliases": ["Shift PgUp", "Oldest unread", "Shift Page Up"],
+          "tier": 5,
+          "fact": "Jumps to the oldest unread message."
+        },
+        {
+          "name": "Page Up/Down",
+          "aliases": ["PgUp", "PgDn", "Page Up", "Page Down"],
+          "tier": 4,
+          "fact": "Scrolls the chat."
+        },
+        {
+          "name": "Ctrl+Shift+Alt+W",
+          "aliases": [
+            "Ctrl Alt Shift W",
+            "Lofi Wumpus",
+            "Ctrl Shift Alt W",
+            "Control Shift Alt W",
+            "Cmd Shift Alt W",
+            "Command Shift Alt W"
+          ],
+          "tier": 6,
+          "fact": "Inside the shortcuts window this plays lo-fi beats with Wumpus."
+        },
+        {
+          "name": "Enter",
+          "aliases": ["Return", "Send message"],
+          "tier": 1,
+          "fact": "Sends your message; Shift+Enter starts a new line instead."
+        },
+        {
+          "name": "Push to Talk",
+          "aliases": ["PTT", "Push-to-talk"],
+          "tier": 1,
+          "fact": "A hold keybind you set under User Settings > Keybinds so your mic only sends while held."
+        },
+        {
+          "name": "Push to Mute",
+          "aliases": ["Push-to-mute"],
+          "tier": 3,
+          "fact": "A hold keybind that mutes you while it's held."
+        },
+        {
+          "name": "Priority Push to Talk",
+          "aliases": ["Priority PTT", "Priority Push-to-talk"],
+          "tier": 4,
+          "fact": "A hold keybind for priority speaker push to talk."
+        },
+        {
+          "name": "Toggle VAD",
+          "aliases": ["Toggle Voice Activity", "Toggle voice activation"],
+          "tier": 4,
+          "fact": "A keybind that switches between Push to Talk and Voice Activity."
+        },
+        {
+          "name": "Toggle Streamer Mode",
+          "aliases": ["Streamer Mode keybind"],
+          "tier": 4,
+          "fact": "A keybind that turns Streamer Mode on or off."
+        },
+        {
+          "name": "Navigate Back",
+          "aliases": ["Back"],
+          "tier": 4,
+          "fact": "A keybind that goes back, like a browser."
+        },
+        {
+          "name": "Navigate Forward",
+          "aliases": ["Forward"],
+          "tier": 4,
+          "fact": "A keybind that goes forward again."
+        },
+        {
+          "name": "Switch to Voice Channel",
+          "aliases": ["Join voice channel keybind"],
+          "tier": 5,
+          "fact": "A keybind that jumps you into a chosen voice channel."
+        },
+        {
+          "name": "Disconnect from Voice Channel",
+          "aliases": ["Disconnect", "Leave voice"],
+          "tier": 3,
+          "fact": "A keybind that hangs up your voice connection."
+        },
+        {
+          "name": "Tab",
+          "aliases": ["Tab key", "Focus text area"],
+          "tier": 3,
+          "fact": "Focuses the message box, or with arrow keys lets you pick a message to act on."
+        },
+        {
+          "name": "Backspace",
+          "aliases": ["Delete message", "Delete key"],
+          "tier": 4,
+          "fact": "With a message picked using Tab and arrows, Backspace deletes it."
+        },
+        {
+          "name": "R",
+          "aliases": ["R key", "Reply"],
+          "tier": 4,
+          "fact": "With a message picked using Tab and arrows, R replies to it."
+        },
+        {
+          "name": "P",
+          "aliases": ["P key", "Pin message"],
+          "tier": 4,
+          "fact": "With a message picked using Tab and arrows, P pins it."
+        },
+        {
+          "name": "F",
+          "aliases": ["F key", "Forward message"],
+          "tier": 4,
+          "fact": "With a message picked using Tab and arrows, F forwards it."
+        },
+        {
+          "name": "E",
+          "aliases": ["E key", "Edit message"],
+          "tier": 4,
+          "fact": "With your message picked using Tab and arrows, E edits it."
+        },
+        {
+          "name": "Plus key",
+          "aliases": ["+", "Add reaction"],
+          "tier": 4,
+          "fact": "With a message picked using Tab and arrows, + adds a reaction."
+        },
+        {
+          "name": "Ctrl+Right Bracket",
+          "aliases": [
+            "Ctrl Right Bracket",
+            "Ctrl Bracket",
+            "Group call",
+            "Control Right Bracket",
+            "Cmd Right Bracket",
+            "Command Right Bracket"
+          ],
+          "tier": 6,
+          "fact": "Starts a call in a private group."
+        },
+        {
+          "name": "Alt+Left",
+          "aliases": ["Alt Left", "Option Left", "Back to voice channel"],
+          "tier": 5,
+          "fact": "Returns to the voice channel you're connected to."
+        },
+        {
+          "name": "Alt+Right",
+          "aliases": ["Alt Right", "Option Right", "Previous text channel"],
+          "tier": 5,
+          "fact": "Returns to the previous text channel."
+        },
+        {
+          "name": "Ctrl+Alt+Right",
+          "aliases": [
+            "Ctrl Alt Right",
+            "Last server",
+            "Control Alt Right",
+            "Cmd Alt Right",
+            "Command Alt Right"
+          ],
+          "tier": 5,
+          "fact": "Goes to the last server or private message."
+        },
+        {
+          "name": "Shift+Page Down",
+          "aliases": ["Shift PgDn", "Newest unread", "Shift Page Down"],
+          "tier": 5,
+          "fact": "Jumps to the newest unread message."
+        },
+        {
+          "name": "Ctrl+Plus/Minus",
+          "aliases": ["Ctrl Plus", "Ctrl Minus", "Zoom in", "Zoom out", "Zoom"],
+          "tier": 3,
+          "fact": "Zooms the whole app in or out."
+        }
+      ]
+    },
+    {
+      "id": "discord-character",
+      "prompt": "Name a Discord mascot, character or sticker pack",
+      "hint": "Mascots, comic and event characters, and first-party stickers",
+      "answers": [
+        {
+          "name": "Wumpus",
+          "tier": 1,
+          "fact": "Discord's mascot; the name nods to the 1973 game Hunt the Wumpus.",
+          "aliases": ["Wumpus Beyond", "What's Up Wumpus"]
+        },
+        {
+          "name": "Clyde",
+          "aliases": ["Clyde bot"],
+          "tier": 1,
+          "fact": "The logo's name, also the system bot and the 2023 AI chatbot."
+        },
+        {
+          "name": "Nelly",
+          "aliases": ["Robo Nelly"],
+          "tier": 1,
+          "fact": "The robot hamster on Discord's 404 page."
+        },
+        {
+          "name": "Springle",
+          "tier": 6,
+          "fact": "An elf who was Discord's Partner mascot before he 'retired'."
+        },
+        {
+          "name": "Phibi",
+          "aliases": ["Phibi The Scholar"],
+          "tier": 2,
+          "fact": "A shy scholar with her own sticker pack; 'PhiBi' also appears in Discord's username blog example."
+        },
+        {
+          "name": "Mallow",
+          "aliases": ["Mallow The Rascal"],
+          "tier": 2,
+          "fact": "A squishy, quick-tempered rabbit."
+        },
+        {
+          "name": "Choco",
+          "aliases": ["Cheerful Choco"],
+          "tier": 4,
+          "fact": "Choco the Lovebird shares bird-sized feelings."
+        },
+        {
+          "name": "Leif",
+          "aliases": ["Lonely Leif"],
+          "tier": 4,
+          "fact": "An unlucky character who drifts through life."
+        },
+        {
+          "name": "Hammy",
+          "aliases": ["Hammy Ham"],
+          "tier": 4,
+          "fact": "A small hamster with a large personality."
+        },
+        {
+          "name": "Peach",
+          "aliases": ["Sassy Peach"],
+          "tier": 4,
+          "fact": "Expresses feelings in a cheeky way."
+        },
+        {
+          "name": "Chaos Cat",
+          "tier": 3,
+          "fact": "The sticker cat for frustration and revenge."
+        },
+        {
+          "name": "Doggo",
+          "aliases": ["Doggo Replies"],
+          "tier": 3,
+          "fact": "The reply-helper dog sticker character."
+        },
+        {
+          "name": "Smug Shiba",
+          "aliases": ["Shiba"],
+          "tier": 3,
+          "fact": "A smug dog with its own sticker pack."
+        },
+        {
+          "name": "Melty Chihuahua",
+          "aliases": ["Chihuahua"],
+          "tier": 4,
+          "fact": "A melting chihuahua sticker character."
+        },
+        {
+          "name": "Empathy Banana",
+          "aliases": ["Banana"],
+          "tier": 5,
+          "fact": "'Empathy banana is here to help you' - appears on failed searches."
+        },
+        {
+          "name": "Cap",
+          "aliases": ["Capernicus"],
+          "tier": 4,
+          "fact": "Short for Capernicus: a laid-back, suave cowboy from the Wumpus Wonderventures comic."
+        },
+        {
+          "name": "Locke",
+          "tier": 5,
+          "fact": "An elder wizard who asks Wumpus to store his time machine in Wumpus Wonderventures."
+        },
+        {
+          "name": "Graggle",
+          "tier": 4,
+          "fact": "One of Wumpus's friends; cooked Garlic Green Beans in the 2022 Snowsgiving tale."
+        },
+        {
+          "name": "Bread Dog",
+          "aliases": ["Breaddog"],
+          "tier": 4,
+          "fact": "A loaf-like dog who hosts Snowsgiving at the family home in the 2022 tale."
+        },
+        {
+          "name": "Mac",
+          "tier": 5,
+          "fact": "Made Mac n' Cheese Macaroons and rescued Bread Dog from the ice in the 2022 Snowsgiving tale."
+        },
+        {
+          "name": "The Dragon",
+          "aliases": ["Dragon"],
+          "tier": 5,
+          "fact": "Wrecks the Snowsgiving kitchen and carries Wumpus off, then joins the celebration."
+        },
+        {
+          "name": "Meemaw Frog",
+          "aliases": ["Meemaw"],
+          "tier": 6,
+          "fact": "Phibi's grandmother, whose Snowcream recipe the friends make."
+        },
+        {
+          "name": "Peepaw Frog",
+          "aliases": ["Peepaw"],
+          "tier": 5,
+          "fact": "Phibi's grandfather, owner of a Salted Fish recipe."
+        },
+        {
+          "name": "Ice Monster",
+          "tier": 6,
+          "fact": "A legend Mac brings up and Graggle blames for the ruined feast; it never shows up."
+        },
+        {
+          "name": "Buff Wumpus",
+          "tier": 5,
+          "fact": "A doodle by Wumpus's friends at the end of the Snowsgiving 2022 letter."
+        },
+        {
+          "name": "Blocky Wumpus",
+          "tier": 6,
+          "fact": "Another doodle from the P.S. of the Snowsgiving 2022 letter."
+        },
+        {
+          "name": "Baby Wumpus",
+          "tier": 5,
+          "fact": "A baby Wumpus in the Snowsgiving 2022 doodles, getting poked in the eye by Buff Wumpus."
+        },
+        {
+          "name": "Zombie Wumpus",
+          "aliases": ["Zombie plushie", "Zombified Wumpus"],
+          "tier": 5,
+          "fact": "Discord's Halloween 2023 banner showed Wumpus as a zombie."
+        },
+        {
+          "name": "Grass Toucher",
+          "tier": 5,
+          "fact": "The foliage-absorbing dragon players team up against in Last Meadow Online."
+        },
+        {
+          "name": "Wumpus & Co: Daily Routine",
+          "aliases": ["Wumpus and Co", "Daily Routine", "Wumpus & Co"],
+          "tier": 4,
+          "fact": "A first-party sticker pack of Wumpus and friends doing everyday chores."
+        }
+      ]
+    },
+    {
+      "id": "discord-theme",
+      "prompt": "Name a Discord theme or appearance setting",
+      "hint": "Free or Nitro looks, plus how the app is laid out",
+      "answers": [
+        {
+          "name": "Dark",
+          "aliases": ["Dark theme", "Dark mode"],
+          "tier": 1,
+          "fact": "One of four free themes after the 2025 redesign: Light, Ash, Dark and Onyx."
+        },
+        {
+          "name": "Light",
+          "aliases": ["Light theme", "Light mode"],
+          "tier": 1,
+          "fact": "Discord's original and only theme in 2015; dark came that August."
+        },
+        {
+          "name": "Ash",
+          "aliases": ["Ash theme"],
+          "tier": 1,
+          "fact": "A free grey theme added in the March 2025 desktop redesign."
+        },
+        {
+          "name": "Onyx",
+          "aliases": ["Onyx theme"],
+          "tier": 2,
+          "fact": "The free true-black theme for OLED screens."
+        },
+        {
+          "name": "Midnight",
+          "aliases": ["Midnight theme"],
+          "tier": 3,
+          "fact": "The mobile true-black theme, later renamed Onyx in the mobile refresh."
+        },
+        {
+          "name": "Mint Apple",
+          "aliases": ["MintApple"],
+          "tier": 3,
+          "fact": "One of the original Nitro color themes from 2023."
+        },
+        {
+          "name": "Citrus Sherbert",
+          "aliases": ["Citrus Sherbet"],
+          "tier": 3,
+          "fact": "Nitro theme - officially spelled 'Sherbert'."
+        },
+        {
+          "name": "Retro Raincloud",
+          "tier": 3,
+          "fact": "Nitro color theme from the 2023 launch."
+        },
+        {
+          "name": "Midnight Blurple",
+          "tier": 3,
+          "fact": "Nitro dark theme blending black and blurple."
+        },
+        {
+          "name": "Chroma Glow",
+          "tier": 3,
+          "fact": "Nitro neon gradient theme."
+        },
+        {
+          "name": "Crimson Moon",
+          "tier": 3,
+          "fact": "Nitro dark-red theme."
+        },
+        {
+          "name": "Hanami",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Sunrise",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Cotton Candy",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Lofi Vibes",
+          "aliases": ["LoFi Vibes"],
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Desert Khaki",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Sunset",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Forest",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Mars",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Under the Sea",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Retro Storm",
+          "tier": 4,
+          "fact": "One of five themes added in April 2023."
+        },
+        {
+          "name": "Strawberry Lemonade",
+          "tier": 4,
+          "fact": "Added in the April 2023 Nitro drop."
+        },
+        {
+          "name": "Aurora",
+          "tier": 4,
+          "fact": "Added in the April 2023 Nitro drop."
+        },
+        {
+          "name": "Sepia",
+          "tier": 4,
+          "fact": "Added in the April 2023 Nitro drop."
+        },
+        {
+          "name": "Neon Nights",
+          "tier": 4,
+          "fact": "Added in the April 2023 Nitro drop."
+        },
+        {
+          "name": "Blurple Twilight",
+          "tier": 4,
+          "fact": "Listed among the Nitro color themes in a theme-switcher script set."
+        },
+        {
+          "name": "Chat text size",
+          "aliases": [
+            "Text size",
+            "Font size",
+            "Chat font scaling",
+            "Font scaling",
+            "Text size in chat"
+          ],
+          "tier": 2,
+          "fact": "A slider that changes chat text size without zooming everything else."
+        },
+        {
+          "name": "Sync with computer",
+          "aliases": ["Sync with device", "System theme", "Auto theme"],
+          "tier": 2,
+          "fact": "Switches between Light and Dark to follow your computer."
+        },
+        {
+          "name": "Zoom level",
+          "aliases": ["Zoom", "App zoom"],
+          "tier": 2,
+          "fact": "Enlarges or shrinks the whole app; Ctrl/Cmd + and - change it fast."
+        },
+        {
+          "name": "Compact mode",
+          "aliases": ["Compact", "Message display", "Compact message display"],
+          "tier": 2,
+          "fact": "Removes avatars and puts messages on the same line as the name."
+        },
+        {
+          "name": "UI Density",
+          "aliases": ["Spacious", "Density"],
+          "tier": 3,
+          "fact": "Sets the app's spacing to Compact, Default or Spacious."
+        },
+        {
+          "name": "Saturation",
+          "aliases": ["Saturation slider", "Color saturation"],
+          "tier": 4,
+          "fact": "Lowers the intensity of interface colors like buttons and links."
+        },
+        {
+          "name": "Dark Sidebar",
+          "aliases": ["Dark sidebar with light theme"],
+          "tier": 4,
+          "fact": "An option that keeps the sidebar dark while using Light."
+        },
+        {
+          "name": "App icon",
+          "aliases": ["In-App Icon", "Custom app icon", "Nitro app icon"],
+          "tier": 3,
+          "fact": "Nitro lets you change Discord's app icon; there are about 23 choices."
+        },
+        {
+          "name": "Show embeds and link previews",
+          "aliases": ["Link previews", "Embeds"],
+          "tier": 4,
+          "fact": "Controls whether web links get a preview under the message."
+        },
+        {
+          "name": "Color Wave",
+          "tier": 5,
+          "fact": "One of the Nitro app icons."
+        },
+        {
+          "name": "Midnight Prism",
+          "tier": 5,
+          "fact": "One of the Nitro app icons."
+        },
+        {
+          "name": "In Rainbows",
+          "tier": 5,
+          "fact": "One of the Nitro app icons."
+        },
+        {
+          "name": "Role colors as a dot",
+          "aliases": ["Role dot", "Role color dot"],
+          "tier": 5,
+          "fact": "Shows a role's color as a small dot instead of coloring the whole name."
+        },
+        {
+          "name": "Always underline links",
+          "aliases": ["Underline links"],
+          "tier": 5,
+          "fact": "Underlines links so they stand out without relying on blue."
+        },
+        {
+          "name": "Show spoiler content",
+          "aliases": ["Spoiler setting"],
+          "tier": 5,
+          "fact": "Decides when spoilered media is revealed: on click, always, or in servers you moderate."
+        },
+        {
+          "name": "Alt Text button",
+          "aliases": ["Alt text"],
+          "tier": 5,
+          "fact": "Adds a button that shows an image's description."
+        },
+        {
+          "name": "Show user avatars",
+          "aliases": ["Avatars in compact mode"],
+          "tier": 5,
+          "fact": "Brings avatars back while Compact mode is on."
+        },
+        {
+          "name": "Space between message groups",
+          "aliases": ["Message group spacing"],
+          "tier": 5,
+          "fact": "A slider for the gap between posts from different people."
+        },
+        {
+          "name": "Display Name Styles",
+          "aliases": ["Display name fonts"],
+          "tier": 5,
+          "fact": "An Accessibility toggle that turns off other people's custom name fonts and colors."
+        },
+        {
+          "name": "Split View",
+          "aliases": ["Split view for threads"],
+          "tier": 6,
+          "fact": "Opens forum threads in a side panel."
+        },
+        {
+          "name": "High Dynamic Range",
+          "aliases": ["HDR"],
+          "tier": 6,
+          "fact": "Switches between full and standard range to tone down bright HDR media."
+        }
+      ]
+    },
+    {
+      "id": "brand-color",
+      "prompt": "Name a Discord color",
+      "hint": "Brand palette, or the named colors bot libraries ship",
+      "answers": [
+        {
+          "name": "Blurple",
+          "aliases": ["#5865F2", "5865F2", "Blue purple"],
+          "tier": 1,
+          "fact": "Discord's signature color, #5865F2 since the May 2021 rebrand."
+        },
+        {
+          "name": "OG Blurple",
+          "aliases": ["Old Blurple", "#7289DA", "7289DA", "Original Blurple"],
+          "tier": 3,
+          "fact": "The pre-2021 #7289DA - Discord's blog says it 'will forever be known as OG Blurple'."
+        },
+        {
+          "name": "Light Blurple",
+          "aliases": ["#E0E3FF"],
+          "tier": 5,
+          "fact": "#E0E3FF on Discord's brand page."
+        },
+        {
+          "name": "Green",
+          "aliases": ["#57F287"],
+          "tier": 2,
+          "fact": "Brand green is #57F287 - also the online-status vibe."
+        },
+        {
+          "name": "Yellow",
+          "aliases": ["#FEE75C"],
+          "tier": 2,
+          "fact": "Brand yellow is #FEE75C."
+        },
+        {
+          "name": "Fuchsia",
+          "aliases": ["#EB459E", "Pink"],
+          "tier": 3,
+          "fact": "Brand fuchsia is #EB459E."
+        },
+        {
+          "name": "Red",
+          "aliases": ["#ED4245"],
+          "tier": 2,
+          "fact": "Brand red is #ED4245."
+        },
+        {
+          "name": "White",
+          "aliases": ["#FFFFFF"],
+          "tier": 2,
+          "fact": "Part of the official 2021 palette."
+        },
+        {
+          "name": "Black",
+          "aliases": ["#000000"],
+          "tier": 2,
+          "fact": "Listed on the brand page as #000000."
+        },
+        {
+          "name": "Greyple",
+          "aliases": ["Grayple", "#99AAB5"],
+          "tier": 4,
+          "fact": "Discord's grey-purple, usually given as #99AAB5."
+        },
+        {
+          "name": "Not quite black",
+          "aliases": ["#23272A"],
+          "tier": 5,
+          "fact": "An official grey name, usually given as #23272A."
+        },
+        {
+          "name": "Dark, but not black",
+          "aliases": ["Dark but not black", "#2C2F33"],
+          "tier": 5,
+          "fact": "Another tongue-in-cheek official grey name."
+        },
+        {
+          "name": "Blue",
+          "aliases": ["Light blue", "#3498DB", "3498DB"],
+          "tier": 1,
+          "fact": "discord.js names #3498DB 'Blue' in its Colors list."
+        },
+        {
+          "name": "Purple",
+          "aliases": ["Violet", "#9B59B6", "9B59B6"],
+          "tier": 1,
+          "fact": "discord.js names #9B59B6 'Purple' in its Colors list."
+        },
+        {
+          "name": "Orange",
+          "aliases": ["#E67E22", "E67E22"],
+          "tier": 2,
+          "fact": "discord.js names #E67E22 'Orange' in its Colors list."
+        },
+        {
+          "name": "Gold",
+          "aliases": ["#F1C40F", "F1C40F"],
+          "tier": 3,
+          "fact": "discord.js names #F1C40F 'Gold' in its Colors list."
+        },
+        {
+          "name": "Aqua",
+          "aliases": ["Teal", "Turquoise", "#1ABC9C", "1ABC9C"],
+          "tier": 3,
+          "fact": "discord.js names #1ABC9C 'Aqua' in its Colors list."
+        },
+        {
+          "name": "Grey",
+          "aliases": ["Gray", "#95A5A6", "95A5A6"],
+          "tier": 3,
+          "fact": "discord.js names #95A5A6 'Grey' in its Colors list."
+        },
+        {
+          "name": "Navy",
+          "aliases": ["#34495E", "34495E"],
+          "tier": 4,
+          "fact": "discord.js names #34495E 'Navy' in its Colors list."
+        },
+        {
+          "name": "Light Grey",
+          "aliases": ["Light Gray", "LightGrey", "#BCC0C0", "BCC0C0"],
+          "tier": 4,
+          "fact": "discord.js names #BCC0C0 'LightGrey' in its Colors list."
+        },
+        {
+          "name": "Dark Blue",
+          "aliases": ["DarkBlue", "#206694", "206694"],
+          "tier": 4,
+          "fact": "discord.js names #206694 'DarkBlue' in its Colors list."
+        },
+        {
+          "name": "Dark Green",
+          "aliases": ["DarkGreen", "#1F8B4C", "1F8B4C"],
+          "tier": 4,
+          "fact": "discord.js names #1F8B4C 'DarkGreen' in its Colors list."
+        },
+        {
+          "name": "Dark Purple",
+          "aliases": ["DarkPurple", "#71368A", "71368A"],
+          "tier": 4,
+          "fact": "discord.js names #71368A 'DarkPurple' in its Colors list."
+        },
+        {
+          "name": "Dark Red",
+          "aliases": ["DarkRed", "#992D22", "992D22"],
+          "tier": 4,
+          "fact": "discord.js names #992D22 'DarkRed' in its Colors list."
+        },
+        {
+          "name": "Default",
+          "aliases": ["Default color", "No color"],
+          "tier": 4,
+          "fact": "discord.js calls 0x000000 'Default', the value that means a role has no color."
+        },
+        {
+          "name": "Luminous Vivid Pink",
+          "aliases": ["LuminousVividPink", "Vivid pink", "Hot pink", "#E91E63", "E91E63"],
+          "tier": 5,
+          "fact": "discord.js names #E91E63 'LuminousVividPink' in its Colors list."
+        },
+        {
+          "name": "Dark Aqua",
+          "aliases": ["DarkAqua", "Dark teal", "#11806A", "11806A"],
+          "tier": 5,
+          "fact": "discord.js names #11806A 'DarkAqua' in its Colors list."
+        },
+        {
+          "name": "Dark Gold",
+          "aliases": ["DarkGold", "#C27C0E", "C27C0E"],
+          "tier": 5,
+          "fact": "discord.js names #C27C0E 'DarkGold' in its Colors list."
+        },
+        {
+          "name": "Dark Orange",
+          "aliases": ["DarkOrange", "#A84300", "A84300"],
+          "tier": 5,
+          "fact": "discord.js names #A84300 'DarkOrange' in its Colors list."
+        },
+        {
+          "name": "Dark Grey",
+          "aliases": ["DarkGrey", "Dark Gray", "#979C9F", "979C9F"],
+          "tier": 5,
+          "fact": "discord.js names #979C9F 'DarkGrey' in its Colors list."
+        },
+        {
+          "name": "Darker Grey",
+          "aliases": ["DarkerGrey", "Darker Gray", "#7F8C8D", "7F8C8D"],
+          "tier": 6,
+          "fact": "discord.js names #7F8C8D 'DarkerGrey' in its Colors list."
+        },
+        {
+          "name": "Dark Navy",
+          "aliases": ["DarkNavy", "#2C3E50", "2C3E50"],
+          "tier": 5,
+          "fact": "discord.js names #2C3E50 'DarkNavy' in its Colors list."
+        },
+        {
+          "name": "Dark Vivid Pink",
+          "aliases": ["DarkVividPink", "#AD1457", "AD1457"],
+          "tier": 6,
+          "fact": "discord.js names #AD1457 'DarkVividPink' in its Colors list."
+        }
+      ]
+    },
+    {
+      "id": "discord-scam",
+      "prompt": "Name a Discord scam or hacking trick",
+      "hint": "Documented scams and the tricks behind them",
+      "answers": [
+        {
+          "name": "Free Nitro scam",
+          "aliases": [
+            "Fake Nitro",
+            "Free Nitro",
+            "Nitro giveaway scam",
+            "Steam Nitro scam",
+            "Fake Nitro gift"
+          ],
+          "tier": 1,
+          "fact": "Fake 'free Nitro' links - often posing as Steam gifts - lead to phishing pages that steal logins."
+        },
+        {
+          "name": "I accidentally reported you",
+          "aliases": ["Accidentally reported you", "Accidental report scam", "False report scam"],
+          "tier": 2,
+          "fact": "A hacked friend claims they reported you by mistake and sends you to a fake 'Discord employee'."
+        },
+        {
+          "name": "Fake Discord staff",
+          "aliases": ["Fake support", "Discord staff impersonation", "Fake moderator"],
+          "tier": 2,
+          "fact": "Impersonators of Discord support try to get your verification codes."
+        },
+        {
+          "name": "QR code scam",
+          "aliases": ["QR code login", "Quishing", "QR login scam"],
+          "tier": 2,
+          "fact": "Scanning a 'reward' QR code approves a login session the attacker controls - no password needed."
+        },
+        {
+          "name": "Token grabber",
+          "aliases": ["Token logger", "Token theft", "Token stealer"],
+          "tier": 2,
+          "fact": "Discord warns never to share or screenshare your authorization token."
+        },
+        {
+          "name": "Try my game",
+          "aliases": ["Fake game download", "Malicious game", "Game tester scam"],
+          "tier": 2,
+          "fact": "Friends or strangers send 'their game' or mods that are really password and token stealers."
+        },
+        {
+          "name": "Fake verification server",
+          "aliases": ["Fake verify", "ClickFix", "Fake verification bot"],
+          "tier": 3,
+          "fact": "Fake 'verify' channels push ClickFix-style commands that install malware."
+        },
+        {
+          "name": "Crypto scam",
+          "aliases": ["Crypto giveaway", "NFT scam", "Investment scam"],
+          "tier": 2,
+          "fact": "Fake giveaways and 'guaranteed return' trading groups demanding fees."
+        },
+        {
+          "name": "Lookalike link",
+          "aliases": [
+            "Fake domain",
+            "Typosquatting",
+            "dliscordnltro",
+            "Phishing link",
+            "Phishing site"
+          ],
+          "tier": 3,
+          "fact": "Discord's own example of a lookalike domain is 'dliscordnltro.com'."
+        },
+        {
+          "name": "Masked link",
+          "aliases": ["Link shortener", "Hidden link"],
+          "tier": 4,
+          "fact": "Shorteners and masked links hide where a link really goes."
+        },
+        {
+          "name": "Fake bot",
+          "aliases": ["Bot impersonation", "Webhook impersonation"],
+          "tier": 4,
+          "fact": "Copycat bots mimic popular ones to get dangerous server permissions."
+        },
+        {
+          "name": "Vanity URL hijacking",
+          "aliases": ["Vanity URL", "Invite hijacking"],
+          "tier": 5,
+          "fact": "When a server drops its custom invite, bad actors claim it to redirect visitors."
+        },
+        {
+          "name": "Rare badge targeting",
+          "aliases": ["Early Supporter scam", "Badge account theft"],
+          "tier": 5,
+          "fact": "Accounts with discontinued badges like Early Supporter are prized targets."
+        },
+        {
+          "name": "Infinity Kingdom invite",
+          "aliases": ["Infinity Kingdom"],
+          "tier": 6,
+          "fact": "Fake-profile strangers push you to download and pay inside the game Infinity Kingdom."
+        },
+        {
+          "name": "Phishing",
+          "aliases": ["Fake login page", "Phishing page", "Phishing email"],
+          "tier": 1,
+          "fact": "Fake login pages copy Discord's design to capture your username and password."
+        },
+        {
+          "name": "Account takeover",
+          "aliases": ["Hacked account", "Compromised account", "Account hijacking"],
+          "tier": 1,
+          "fact": "Hijackers change your login details, read your DMs and use your account to reach others."
+        },
+        {
+          "name": "Password theft",
+          "aliases": ["Asking for your password", "Password scam"],
+          "tier": 2,
+          "fact": "Anyone with your password gets your account and any site where you reused it."
+        },
+        {
+          "name": "Stranger DMs",
+          "aliases": ["Unsolicited DMs", "DM scam", "Random DMs"],
+          "tier": 2,
+          "fact": "Unknown members of big servers DM you; Discord lets you limit who can."
+        },
+        {
+          "name": "Steam scam",
+          "aliases": ["Fake Steam support", "Steam report scam", "Discord Steam scam"],
+          "tier": 2,
+          "fact": "Impersonators of Steam support claim a disputed purchase or report to steal logins and items."
+        },
+        {
+          "name": "Fake giveaway",
+          "aliases": ["Giveaway scam", "Celebrity giveaway", "Celebrity impersonation"],
+          "tier": 2,
+          "fact": "Fake giveaways use famous names, sometimes demanding a deposit to release the prize."
+        },
+        {
+          "name": "Art commission scam",
+          "aliases": ["Fake artist", "Commission scam"],
+          "tier": 3,
+          "fact": "A friendly 'artist' takes payment up front for a commission, then blocks you."
+        },
+        {
+          "name": "Social engineering",
+          "aliases": ["Manipulation"],
+          "tier": 3,
+          "fact": "Urgency and fake authority used to rush you into acting."
+        },
+        {
+          "name": "Infostealer",
+          "aliases": ["Info stealer", "Stealer malware", "Password stealer"],
+          "tier": 3,
+          "fact": "Malware that copies saved passwords and session tokens off your device."
+        },
+        {
+          "name": "Server takeover",
+          "aliases": ["Server hijack", "Server hijacking"],
+          "tier": 3,
+          "fact": "A hacked owner or mod account is used to wreck a server's layout, permissions or members."
+        },
+        {
+          "name": "Sextortion",
+          "tier": 3,
+          "fact": "Threats to release intimate material unless you pay."
+        },
+        {
+          "name": "Discounted Nitro",
+          "aliases": ["Cheap Nitro", "Unauthorized Nitro seller", "Nitro reseller"],
+          "tier": 3,
+          "fact": "Cheap Nitro codes sold outside official channels can be revoked and may come from stolen cards."
+        },
+        {
+          "name": "Refund scam",
+          "aliases": ["Overpayment scam", "Overpaid scam"],
+          "tier": 4,
+          "fact": "Someone claims they overpaid you and asks you to send the difference back."
+        },
+        {
+          "name": "NSFW server link",
+          "aliases": ["NSFW link", "Fake NSFW server"],
+          "tier": 4,
+          "fact": "A link to a supposed NSFW server leads to a verify button or QR code that takes your account."
+        },
+        {
+          "name": "Paid role scam",
+          "aliases": ["Fake VIP role", "Fake paid server", "VIP role scam"],
+          "tier": 4,
+          "fact": "Fake servers sell VIP roles or creator perks, then vanish or push bad links."
+        },
+        {
+          "name": "Wrong-person message",
+          "aliases": ["Wrong person", "Fake game invite", "Wrong number"],
+          "tier": 4,
+          "fact": "A 'mistaken' game invite turns into friendly chat that leads to fake login pages."
+        },
+        {
+          "name": "Wallet drainer",
+          "aliases": ["Crypto drainer", "Drainer"],
+          "tier": 5,
+          "fact": "Crypto scams on Discord push wallet drainers that empty connected wallets."
+        },
+        {
+          "name": "Pig butchering",
+          "aliases": ["Pig butchering scam"],
+          "tier": 5,
+          "fact": "A long trust-building relationship that ends with a push into a fake investment."
+        },
+        {
+          "name": "Fake special access",
+          "aliases": ["Special access program", "Run this program"],
+          "tier": 5,
+          "fact": "Impersonators offer 'special access' that requires running their software."
+        },
+        {
+          "name": "Excessive permissions",
+          "aliases": ["Permission abuse", "Dangerous permissions"],
+          "tier": 5,
+          "fact": "Mods, members or bots with permissions they don't need can be abused."
+        },
+        {
+          "name": "Webhook misuse",
+          "aliases": ["Webhook abuse"],
+          "tier": 5,
+          "fact": "Webhooks with high access can be exploited if nobody audits them."
+        }
+      ]
+    },
+    {
+      "id": "discord-meme",
+      "prompt": "Name a Discord meme or bit of Discord slang",
+      "hint": "Jokes and lingo you'll see in servers",
+      "answers": [
+        {
+          "name": "Discord mod",
+          "aliases": ["Discord mods", "Discord moderator"],
+          "tier": 1,
+          "fact": "The stereotype of the power-tripping moderator; Daily Dot puts peak popularity at Nov 2020."
+        },
+        {
+          "name": "Please keep memes out of #general",
+          "aliases": ["Keep memes out of general", "Memes out of general"],
+          "tier": 2,
+          "fact": "Traced by Know Your Meme to a June 22, 2020 tweet."
+        },
+        {
+          "name": "Light theme users",
+          "aliases": ["Light theme", "Light mode", "Light theme on Discord"],
+          "tier": 2,
+          "fact": "Running joke that light mode users are suspicious: 'are you kidding me, light theme on Discord?'"
+        },
+        {
+          "name": "Light mode flashbang",
+          "aliases": ["Flashbang"],
+          "tier": 3,
+          "fact": "Someone even asked Discord for a CS:GO flashbang sound when switching to light mode."
+        },
+        {
+          "name": "Ghost ping",
+          "aliases": ["Ghost pinging", "Ghostping"],
+          "tier": 2,
+          "fact": "Mentioning someone, then deleting the message so they get a ping with nothing there."
+        },
+        {
+          "name": "Discord Sings",
+          "aliases": ["Creeper Aw Man", "Creeper aw man game"],
+          "tier": 4,
+          "fact": "Members type a Minecraft parody's lyrics one by one, restarting on any mistake."
+        },
+        {
+          "name": "Hour of silence broken by Discord pings",
+          "aliases": ["Discord ping prank", "Discord pings video", "Fake Discord ping"],
+          "tier": 4,
+          "fact": "An April 10, 2018 YouTube video of an hour of silence with random Discord pings."
+        },
+        {
+          "name": "Discord packing",
+          "aliases": ["Packing"],
+          "tier": 4,
+          "fact": "Slang for roasting someone hard in voice chat."
+        },
+        {
+          "name": "Free Nitro",
+          "aliases": ["Free Nitro link", "Nitro scam"],
+          "tier": 2,
+          "fact": "'Free Nitro' links became a meme as shorthand for an obvious scam."
+        },
+        {
+          "name": "Wumpus has no friends",
+          "aliases": ["Wumpus no friends"],
+          "tier": 4,
+          "fact": "A loading line admits Wumpus 'was originally created as a character with no friends :('"
+        },
+        {
+          "name": "Billion-view loot box video",
+          "aliases": ["Loot box video", "Discord loot boxes"],
+          "tier": 4,
+          "fact": "The 2024 April Fools video hit over a billion YouTube views in a day by looping in-app; views were later reset."
+        },
+        {
+          "name": "We deleted Light Theme",
+          "aliases": ["Deleted light theme"],
+          "tier": 6,
+          "fact": "Discord's 2019 April Fools joke announced light theme was gone; it came back the next day."
+        },
+        {
+          "name": "Ping",
+          "aliases": ["Pinging", "Pinged"],
+          "tier": 1,
+          "fact": "To mention someone with @ so they get a notification."
+        },
+        {
+          "name": "DM",
+          "aliases": ["Direct message", "DMs", "Slide into DMs"],
+          "tier": 1,
+          "fact": "Short for direct message, a private one-on-one chat."
+        },
+        {
+          "name": "VC",
+          "aliases": ["Voice chat", "Hop in VC"],
+          "tier": 1,
+          "fact": "Short for voice chat."
+        },
+        {
+          "name": "GC",
+          "aliases": ["Group chat", "Group DM", "GDM"],
+          "tier": 2,
+          "fact": "Short for group chat; Discord calls them group DMs."
+        },
+        {
+          "name": "pfp",
+          "aliases": ["Profile picture"],
+          "tier": 2,
+          "fact": "Short for profile picture."
+        },
+        {
+          "name": "AFK",
+          "aliases": ["Away from keyboard"],
+          "tier": 2,
+          "fact": "Away from keyboard; servers can have an AFK voice channel."
+        },
+        {
+          "name": "Alt",
+          "aliases": ["Alt account", "Alternate account"],
+          "tier": 2,
+          "fact": "A second account."
+        },
+        {
+          "name": "Lurker",
+          "aliases": ["Lurking", "Lurk"],
+          "tier": 2,
+          "fact": "Someone who reads a community without posting."
+        },
+        {
+          "name": "GG",
+          "aliases": ["Good game"],
+          "tier": 2,
+          "fact": "Good game; also used to end an argument."
+        },
+        {
+          "name": "IRL",
+          "aliases": ["In real life"],
+          "tier": 3,
+          "fact": "In real life, as opposed to online."
+        },
+        {
+          "name": "NSFW",
+          "aliases": ["Not safe for work"],
+          "tier": 2,
+          "fact": "Not safe for work: content unsuitable for public places."
+        },
+        {
+          "name": "Nuke",
+          "aliases": ["Server nuke", "Nuked", "Nuking"],
+          "tier": 3,
+          "fact": "Wiktionary's definition names Discord: wrecking a server by mass-deleting channels and roles or mass-banning."
+        },
+        {
+          "name": "Discord kitten",
+          "aliases": ["Kitten", "Hey kitten", "Discord kittens"],
+          "tier": 2,
+          "fact": "Wiktionary: a Discord user who gets Nitro bought for them by another user."
+        },
+        {
+          "name": "Pog",
+          "aliases": ["Poggers", "PogChamp"],
+          "tier": 3,
+          "fact": "Slang for awesome or excellent."
+        },
+        {
+          "name": "Emote",
+          "aliases": ["Emotes"],
+          "tier": 2,
+          "fact": "A custom emoji-style graphic used to react or express something."
+        },
+        {
+          "name": "Touch grass",
+          "aliases": ["Go touch grass"],
+          "tier": 3,
+          "fact": "Telling someone to go outside and get off the internet."
+        },
+        {
+          "name": "Ratio",
+          "aliases": ["Ratioed", "L ratio"],
+          "tier": 3,
+          "fact": "A reply that gets more likes than the post it answers."
+        },
+        {
+          "name": "Skill issue",
+          "tier": 3,
+          "fact": "Blaming a lack of skill."
+        },
+        {
+          "name": "Chronically online",
+          "aliases": ["Terminally online"],
+          "tier": 4,
+          "fact": "Spending far too much time online."
+        },
+        {
+          "name": "Smurf",
+          "aliases": ["Smurf account", "Smurfing"],
+          "tier": 5,
+          "fact": "A new account an experienced player uses to face weaker opponents."
+        }
+      ]
+    },
+    {
+      "id": "markdown-format",
+      "prompt": "Name something you can type, format or send in a Discord message",
+      "hint": "Syntax, built-in slash commands, and things you add to it",
+      "answers": [
+        {
+          "name": "Bold",
+          "aliases": ["**bold**", "Bold text"],
+          "tier": 1,
+          "fact": "Wrap text in **double asterisks**."
+        },
+        {
+          "name": "Italics",
+          "aliases": ["Italic", "*italics*"],
+          "tier": 1,
+          "fact": "Wrap text in *single asterisks* (or underscores)."
+        },
+        {
+          "name": "Underline",
+          "aliases": ["__underline__", "Underlined"],
+          "tier": 2,
+          "fact": "Double underscores underline - unusual for Markdown."
+        },
+        {
+          "name": "Strikethrough",
+          "aliases": ["~~strike~~", "Strike"],
+          "tier": 2,
+          "fact": "Wrap text in ~~double tildes~~."
+        },
+        {
+          "name": "Spoiler",
+          "aliases": ["||spoiler||", "Spoiler tag"],
+          "tier": 1,
+          "fact": "Double pipes hide text; wrapping a link hides its embed too."
+        },
+        {
+          "name": "Headers",
+          "aliases": ["Header", "Heading", "# header"],
+          "tier": 2,
+          "fact": "#, ## and ### make three sizes of header - Discord stops at three."
+        },
+        {
+          "name": "Subtext",
+          "aliases": ["Tiny text", "Small text", "Subtitle text"],
+          "tier": 3,
+          "fact": "Start a line with -# for tiny grey subtext."
+        },
+        {
+          "name": "Masked link",
+          "aliases": ["Hyperlink", "[text](url)"],
+          "tier": 3,
+          "fact": "[words](URL) shows clickable words; Discord shows the real destination before opening."
+        },
+        {
+          "name": "Bulleted list",
+          "aliases": ["List", "Bullet points", "Lists", "Numbered list", "Nested list"],
+          "tier": 3,
+          "fact": "Lines starting with - become a list; - - nests them."
+        },
+        {
+          "name": "Code block",
+          "aliases": ["Codeblock", "Syntax highlighting", "Triple backticks"],
+          "tier": 2,
+          "fact": "Triple backticks make a code block; add a language name for syntax highlighting."
+        },
+        {
+          "name": "Inline code",
+          "aliases": ["Backticks", "Backtick"],
+          "tier": 3,
+          "fact": "Single backticks make inline code."
+        },
+        {
+          "name": "Block quote",
+          "aliases": ["Quote", "> quote", "Quotes"],
+          "tier": 3,
+          "fact": "Start a line with > for a quote, or >>> to quote everything after."
+        },
+        {
+          "name": "Timestamp",
+          "aliases": ["Dynamic timestamp", "Unix timestamp", "Timestamps"],
+          "tier": 3,
+          "fact": "<t:UNIX:style> shows a time in every reader's own time zone."
+        },
+        {
+          "name": "Emoji",
+          "aliases": ["Emojis", "Standard emoji", ":emoji:", "Emoticon"],
+          "tier": 1,
+          "fact": "Standard emoji are Unicode characters or :name:, drawn with Twemoji on desktop and Android."
+        },
+        {
+          "name": "User mention",
+          "aliases": ["@mention", "Mention", "@user", "Ping someone"],
+          "tier": 1,
+          "fact": "<@USER_ID> mentions a user and usually notifies them."
+        },
+        {
+          "name": "GIF",
+          "aliases": ["GIFs", "GIF picker"],
+          "tier": 1,
+          "fact": "Ctrl+G opens the GIF picker."
+        },
+        {
+          "name": "@everyone",
+          "aliases": ["everyone", "Everyone ping"],
+          "tier": 1,
+          "fact": "Pings the whole server; bots need the Mention Everyone permission."
+        },
+        {
+          "name": "Custom emoji",
+          "aliases": ["Server emoji", "<:name:id>"],
+          "tier": 2,
+          "fact": "Written as <:NAME:ID>."
+        },
+        {
+          "name": "Sticker",
+          "aliases": ["Stickers"],
+          "tier": 2,
+          "fact": "Ctrl+S opens the sticker picker."
+        },
+        {
+          "name": "Poll",
+          "aliases": ["Polls"],
+          "tier": 2,
+          "fact": "A message can carry a poll; the API's field is described as 'A poll!'."
+        },
+        {
+          "name": "Attachment",
+          "aliases": ["File", "Files", "Upload", "Image"],
+          "tier": 2,
+          "fact": "Any attached files not used in embeds or components."
+        },
+        {
+          "name": "Reply",
+          "aliases": ["Replies"],
+          "tier": 2,
+          "fact": "Pick a message with Tab and arrows, then press R to reply."
+        },
+        {
+          "name": "/shrug",
+          "aliases": ["shrug"],
+          "tier": 2,
+          "fact": "Appends ¯\\_(ツ)_/¯ to your message."
+        },
+        {
+          "name": "/tableflip",
+          "aliases": ["tableflip", "Table flip"],
+          "tier": 2,
+          "fact": "Adds a table-flipping emoticon; a loading tip says it will spice up your messages."
+        },
+        {
+          "name": "/tenor",
+          "aliases": ["tenor"],
+          "tier": 2,
+          "fact": "Searches Tenor for a GIF; a loading tip names it with /giphy."
+        },
+        {
+          "name": "/giphy",
+          "aliases": ["giphy"],
+          "tier": 2,
+          "fact": "Searches GIPHY for a GIF."
+        },
+        {
+          "name": "/nick",
+          "aliases": ["nick", "nickname"],
+          "tier": 2,
+          "fact": "Changes your nickname in the current server."
+        },
+        {
+          "name": "/tts",
+          "aliases": ["tts", "Text to speech"],
+          "tier": 2,
+          "fact": "Reads the message aloud to everyone viewing the channel."
+        },
+        {
+          "name": "@here",
+          "aliases": ["here", "Here ping"],
+          "tier": 2,
+          "fact": "Pings members who are online; it falls under the same rule as @everyone."
+        },
+        {
+          "name": "Channel mention",
+          "aliases": ["#channel", "Channel link"],
+          "tier": 2,
+          "fact": "<#CHANNEL_ID> links to a channel."
+        },
+        {
+          "name": "Animated emoji",
+          "aliases": ["Animated custom emoji", "<a:name:id>"],
+          "tier": 3,
+          "fact": "Written as <a:NAME:ID>."
+        },
+        {
+          "name": "Role mention",
+          "aliases": ["@role"],
+          "tier": 3,
+          "fact": "<@&ROLE_ID> mentions everyone with a role."
+        },
+        {
+          "name": "Voice message",
+          "aliases": ["Voice messages", "Voice note"],
+          "tier": 3,
+          "fact": "A message flag marks it as a voice message."
+        },
+        {
+          "name": "Forward",
+          "aliases": ["Forwarded message", "Forwarding"],
+          "tier": 3,
+          "fact": "Pick a message with Tab and arrows, then press F to forward it."
+        },
+        {
+          "name": "Link embed",
+          "aliases": ["Link preview", "Embed", "Embeds"],
+          "tier": 3,
+          "fact": "Web links get a preview under the message unless you turn it off."
+        },
+        {
+          "name": "/unflip",
+          "aliases": ["unflip"],
+          "tier": 2,
+          "fact": "Puts the flipped table back upright."
+        },
+        {
+          "name": "/me",
+          "aliases": ["me"],
+          "tier": 2,
+          "fact": "Sends your message in italics, IRC-style."
+        },
+        {
+          "name": "Relative timestamp",
+          "aliases": ["Relative time", "Time ago", "Countdown"],
+          "tier": 4,
+          "fact": "Style R shows something like '4 years ago'."
+        },
+        {
+          "name": "Slash command mention",
+          "aliases": ["Command mention", "Clickable command"],
+          "tier": 4,
+          "fact": "</NAME:COMMAND_ID> shows a slash command you can click."
+        },
+        {
+          "name": "Suppressed embeds",
+          "aliases": ["Suppress embeds", "Hide embeds", "No embed"],
+          "tier": 4,
+          "fact": "A message flag that stops embeds from showing."
+        },
+        {
+          "name": "Short time",
+          "aliases": ["Short time timestamp"],
+          "tier": 5,
+          "fact": "Timestamp style t, like 16:20."
+        },
+        {
+          "name": "Short date",
+          "aliases": ["Short date timestamp"],
+          "tier": 5,
+          "fact": "Timestamp style d, like 20/04/2021."
+        },
+        {
+          "name": "Long date",
+          "aliases": ["Long date timestamp"],
+          "tier": 5,
+          "fact": "Timestamp style D, like April 20, 2021."
+        },
+        {
+          "name": "Full date",
+          "aliases": ["Full date timestamp", "Full date short time"],
+          "tier": 5,
+          "fact": "Timestamp style F adds the weekday."
+        },
+        {
+          "name": "Browse Channels link",
+          "aliases": ["<id:browse>", "Browse channels"],
+          "tier": 5,
+          "fact": "<id:browse> links to the Browse Channels tab."
+        },
+        {
+          "name": "Server Guide link",
+          "aliases": ["<id:guide>", "Server guide"],
+          "tier": 5,
+          "fact": "<id:guide> links to the Server Guide."
+        },
+        {
+          "name": "Linked Roles link",
+          "aliases": ["<id:linked-roles>", "Linked roles"],
+          "tier": 5,
+          "fact": "<id:linked-roles> opens the Linked Roles page."
+        },
+        {
+          "name": "Medium time",
+          "aliases": ["Medium time timestamp", "Time with seconds"],
+          "tier": 6,
+          "fact": "Timestamp style T, like 16:20:30."
+        },
+        {
+          "name": "Channels & Roles link",
+          "aliases": ["<id:customize>", "Customize link"],
+          "tier": 6,
+          "fact": "<id:customize> opens the onboarding questions."
+        },
+        {
+          "name": "Email link",
+          "aliases": ["Email address", "mailto", "Email"],
+          "tier": 6,
+          "fact": "<USERNAME@DOMAIN> becomes an email link."
+        },
+        {
+          "name": "Phone number link",
+          "aliases": ["Phone number", "tel link", "Phone link"],
+          "tier": 6,
+          "fact": "<+PHONE_NUMBER> becomes a phone link."
+        }
+      ]
+    },
+    {
+      "id": "profile-badge",
+      "prompt": "Name a Discord badge or tag",
+      "hint": "On profiles, next to names, and evolving levels",
+      "answers": [
+        {
+          "name": "Nitro",
+          "aliases": ["Nitro badge"],
+          "tier": 1,
+          "fact": "Held by Nitro, Nitro Classic and Nitro Basic subscribers; it evolves with time subscribed."
+        },
+        {
+          "name": "Server Booster",
+          "aliases": ["Booster", "Boost badge", "Server Boost"],
+          "tier": 1,
+          "fact": "Pink badge that evolves with an unbroken boosting streak."
+        },
+        {
+          "name": "Discord Staff",
+          "aliases": ["Staff", "Employee"],
+          "tier": 2,
+          "fact": "The first user flag (1<<0): Discord Employee."
+        },
+        {
+          "name": "Partnered Server Owner",
+          "aliases": ["Partner"],
+          "tier": 3,
+          "fact": "For owners of partnered servers; now legacy."
+        },
+        {
+          "name": "HypeSquad Events",
+          "aliases": ["HypeSquad"],
+          "tier": 3,
+          "fact": "For members of the HypeSquad events program."
+        },
+        {
+          "name": "HypeSquad Bravery",
+          "aliases": ["Bravery"],
+          "tier": 2,
+          "fact": "House 1 of the HypeSquad quiz."
+        },
+        {
+          "name": "HypeSquad Brilliance",
+          "aliases": ["Brilliance"],
+          "tier": 2,
+          "fact": "House 2 of the HypeSquad quiz."
+        },
+        {
+          "name": "HypeSquad Balance",
+          "aliases": ["Balance"],
+          "tier": 2,
+          "fact": "House 3 of the HypeSquad quiz."
+        },
+        {
+          "name": "Bug Hunter",
+          "aliases": ["Bug Hunter Level 1"],
+          "tier": 3,
+          "fact": "For active members of the Discord Testers community."
+        },
+        {
+          "name": "Golden Bug Hunter",
+          "aliases": ["Bug Hunter Level 2", "Gold Bug Hunter"],
+          "tier": 4,
+          "fact": "The higher tier for the most active bug hunters."
+        },
+        {
+          "name": "Early Supporter",
+          "tier": 3,
+          "fact": "For people who paid for Nitro before October 10, 2018."
+        },
+        {
+          "name": "Early Verified Bot Developer",
+          "aliases": ["Verified Bot Developer", "Verified Developer"],
+          "tier": 4,
+          "fact": "For devs whose bots were verified before August 19, 2020."
+        },
+        {
+          "name": "Moderator Programs Alumni",
+          "aliases": ["Certified Moderator", "Moderator Alumni"],
+          "tier": 4,
+          "fact": "Closed after December 1, 2022."
+        },
+        {
+          "name": "Active Developer",
+          "tier": 3,
+          "fact": "For owners of an app that ran a command recently."
+        },
+        {
+          "name": "Legacy Username",
+          "aliases": ["Originally known as"],
+          "tier": 3,
+          "fact": "Shows the old name#discriminator from before the 2023 username change."
+        },
+        {
+          "name": "Quest",
+          "aliases": ["Quests", "Quest badge", "Completed a Quest"],
+          "tier": 2,
+          "fact": "Added when you complete a Quest."
+        },
+        {
+          "name": "Orbs",
+          "aliases": ["Orbs badge", "Orbs Apprentice"],
+          "tier": 3,
+          "fact": "The only badge you buy outright, in the Orbs Shop."
+        },
+        {
+          "name": "Account Age",
+          "tier": 3,
+          "fact": "Appears at one year and evolves as the account ages.",
+          "aliases": [
+            "Account Age Seed",
+            "Account Age Sprout",
+            "Account Age Bud",
+            "Account Age Sapling",
+            "Account Age Blossom",
+            "Account Age Redwood",
+            "Account Age Sequoia",
+            "Account Age Bristlecone",
+            "Account Age Stromatolite",
+            "Account Age Primordial"
+          ]
+        },
+        {
+          "name": "Game Time",
+          "tier": 4,
+          "fact": "Tracks total game time the desktop app detects.",
+          "aliases": [
+            "Game Time Casual",
+            "Game Time Recreational",
+            "Game Time Dedicated",
+            "Game Time Committed",
+            "Game Time Serious",
+            "Game Time Devoted",
+            "Game Time Seasoned",
+            "Game Time Ironclad",
+            "Game Time Unshakeable",
+            "Game Time Eternal"
+          ]
+        },
+        {
+          "name": "Game Variety",
+          "tier": 4,
+          "fact": "Counts how many different games you've played.",
+          "aliases": [
+            "Game Variety Sampler",
+            "Game Variety Dabbler",
+            "Game Variety Enthusiast",
+            "Game Variety Ranger",
+            "Game Variety Explorer",
+            "Game Variety Adventurer",
+            "Game Variety Voyager",
+            "Game Variety Maverick",
+            "Game Variety Polymath",
+            "Game Variety Universalist"
+          ]
+        },
+        {
+          "name": "Streaming",
+          "aliases": [
+            "Streaming badge",
+            "Streaming Newcomer",
+            "Streaming Fledgling",
+            "Streaming Breakout",
+            "Streaming Standout",
+            "Streaming Trendsetter",
+            "Streaming Headliner",
+            "Streaming Star",
+            "Streaming Sensation",
+            "Streaming Visionary",
+            "Streaming Phenomenon"
+          ],
+          "tier": 4,
+          "fact": "Earned by screen-sharing on desktop with at least one other person."
+        },
+        {
+          "name": "Gifting",
+          "aliases": [
+            "Gifting badge",
+            "Gifting Patron",
+            "Gifting Champion",
+            "Gifting Luminary",
+            "Gifting Icon",
+            "Gifting Hero",
+            "Gifting Legend"
+          ],
+          "tier": 4,
+          "fact": "Evolves as you send more Nitro or Shop gifts."
+        },
+        {
+          "name": "Last Meadow Online",
+          "aliases": ["Last Meadow"],
+          "tier": 5,
+          "fact": "Limited badge for playing the April 2026 game before April 7."
+        },
+        {
+          "name": "APP tag",
+          "aliases": ["APP", "App tag", "BOT", "Apps"],
+          "tier": 1,
+          "fact": "The tag next to app accounts; it was renamed from BOT to APP in April 2024."
+        },
+        {
+          "name": "Server Owner crown",
+          "aliases": ["Crown", "Owner crown", "Server owner"],
+          "tier": 1,
+          "fact": "A crown next to the name of a server's owner."
+        },
+        {
+          "name": "Verified app",
+          "aliases": ["Verified bot", "Verified checkmark", "Checkmark"],
+          "tier": 2,
+          "fact": "The checkmark on verified apps; user flag VERIFIED_BOT."
+        },
+        {
+          "name": "Original Poster",
+          "aliases": ["OP", "Original post"],
+          "tier": 3,
+          "fact": "Given to whoever started a forum post."
+        },
+        {
+          "name": "Verified server",
+          "aliases": ["Verified"],
+          "tier": 3,
+          "fact": "A badge on verified servers."
+        },
+        {
+          "name": "Partnered server",
+          "aliases": ["Partner server"],
+          "tier": 3,
+          "fact": "A badge on partnered servers."
+        },
+        {
+          "name": "Supports Commands",
+          "aliases": ["Slash commands badge"],
+          "tier": 4,
+          "fact": "For apps that use application commands."
+        },
+        {
+          "name": "I'm new here, say hi!",
+          "aliases": ["New member", "New here", "Say hi"],
+          "tier": 3,
+          "fact": "Shown next to new members of a community server."
+        },
+        {
+          "name": "System tag",
+          "aliases": ["System", "Official", "Official tag"],
+          "tier": 4,
+          "fact": "Reserved for Discord's own system and AutoMod messages."
+        },
+        {
+          "name": "Uses AutoMod",
+          "aliases": ["AutoMod badge"],
+          "tier": 6,
+          "fact": "For apps with 100 active AutoMod rules."
+        },
+        {
+          "name": "A clown, for a limited time",
+          "aliases": ["Clown", "Clown badge", "Lootbox clown"],
+          "tier": 4,
+          "fact": "For unlocking every reward in the 2024 April Fools loot boxes."
+        },
+        {
+          "name": "AI tag",
+          "aliases": ["AI"],
+          "tier": 6,
+          "fact": "Was only on the Clyde AI bot."
+        },
+        {
+          "name": "Spammer",
+          "aliases": ["Likely spammer", "Spammer flag"],
+          "tier": 5,
+          "fact": "A public user flag that marks an account as a spammer and collapses its messages."
+        },
+        {
+          "name": "Premium App",
+          "aliases": ["This server has premium", "Premium bot"],
+          "tier": 5,
+          "fact": "For apps a server bought premium for through Discord."
+        },
+        {
+          "name": "Bronze",
+          "aliases": ["Bronze Nitro", "Nitro Bronze"],
+          "tier": 3,
+          "fact": "The evolving Nitro badge turns Bronze after 1 month of Nitro."
+        },
+        {
+          "name": "Silver",
+          "aliases": ["Silver Nitro", "Nitro Silver"],
+          "tier": 3,
+          "fact": "The evolving Nitro badge turns Silver after 3 months of Nitro."
+        },
+        {
+          "name": "Gold",
+          "aliases": ["Gold Nitro", "Nitro Gold"],
+          "tier": 3,
+          "fact": "The evolving Nitro badge turns Gold after 6 months of Nitro."
+        },
+        {
+          "name": "Platinum",
+          "aliases": ["Platinum Nitro", "Nitro Platinum"],
+          "tier": 4,
+          "fact": "The evolving Nitro badge turns Platinum after 12 months of Nitro."
+        },
+        {
+          "name": "Diamond",
+          "aliases": ["Diamond Nitro", "Nitro Diamond"],
+          "tier": 4,
+          "fact": "The evolving Nitro badge turns Diamond after 2 years of Nitro."
+        },
+        {
+          "name": "Emerald",
+          "aliases": ["Emerald Nitro", "Nitro Emerald"],
+          "tier": 5,
+          "fact": "The evolving Nitro badge turns Emerald after 3 years of Nitro."
+        },
+        {
+          "name": "Ruby",
+          "aliases": ["Ruby Nitro", "Nitro Ruby"],
+          "tier": 5,
+          "fact": "The evolving Nitro badge turns Ruby after 5 years of Nitro."
+        },
+        {
+          "name": "Opal",
+          "aliases": ["Opal Nitro", "Nitro Opal"],
+          "tier": 5,
+          "fact": "The evolving Nitro badge turns Opal after 6+ years of Nitro."
+        }
+      ]
+    }
+  ]
+}

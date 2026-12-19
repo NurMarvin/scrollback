@@ -1,0 +1,3989 @@
+{
+  "pack": "Bots & API",
+  "prompts": [
+    {
+      "id": "api-library",
+      "prompt": "Name a library for making Discord bots",
+      "hint": "Any language; frameworks and interaction helpers count too",
+      "answers": [
+        {
+          "name": "discord.js",
+          "aliases": ["djs"],
+          "tier": 1,
+          "fact": "JavaScript/TypeScript library, GitHub repo created August 10, 2015; the most-starred Discord library (~26.8k stars)."
+        },
+        {
+          "name": "discord.py",
+          "aliases": ["dpy"],
+          "tier": 1,
+          "fact": "Python library by Rapptz (Danny), 2015. In 2021 he announced he was stepping down over the message content intent; work later resumed."
+        },
+        {
+          "name": "JDA",
+          "aliases": ["Java Discord API"],
+          "tier": 1,
+          "fact": "Java Discord API, repo created December 2015 by DV8FromTheWorld; now lives at discord-jda/JDA."
+        },
+        {
+          "name": "Discord.Net",
+          "aliases": ["dnet"],
+          "tier": 2,
+          "fact": "Unofficial .NET wrapper; its GitHub repo was created August 4, 2015, days before discord.js."
+        },
+        {
+          "name": "DiscordGo",
+          "tier": 2,
+          "fact": "Go bindings for Discord by bwmarrin, repo created November 1, 2015; listed on Discord's Community Resources page."
+        },
+        {
+          "name": "Serenity",
+          "aliases": ["serenity-rs"],
+          "tier": 2,
+          "fact": "Rust library for the Discord API, repo created November 2016; the official list's only Rust entry."
+        },
+        {
+          "name": "Pycord",
+          "tier": 2,
+          "fact": "One of three discord.py forks whose GitHub repos were all created on the same day: August 28, 2021."
+        },
+        {
+          "name": "nextcord",
+          "tier": 2,
+          "fact": "Python wrapper \"forked from discord.py\", repo created August 28, 2021, the same day as Pycord and disnake."
+        },
+        {
+          "name": "disnake",
+          "tier": 3,
+          "fact": "Python fork of discord.py created August 28, 2021; listed on Discord's official Community Resources page."
+        },
+        {
+          "name": "hikari",
+          "tier": 3,
+          "fact": "Python/asyncio wrapper \"built on good intentions\"; repo created August 2020."
+        },
+        {
+          "name": "interactions.py",
+          "aliases": ["discord-py-interactions"],
+          "tier": 3,
+          "fact": "Python bot framework (repo since December 2020); listed on Discord's Community Resources page."
+        },
+        {
+          "name": "DSharpPlus",
+          "tier": 2,
+          "fact": "C# library for Discord bots, repo created September 2016; on Discord's official library list."
+        },
+        {
+          "name": "D++",
+          "aliases": ["D Plus Plus", "DPlusPlus", "DPP"],
+          "tier": 2,
+          "fact": "D++: lightweight C++ library by brainboxdotcc, repo created March 2021; official list's C++ entry."
+        },
+        {
+          "name": "Discord4J",
+          "aliases": ["D4J"],
+          "tier": 2,
+          "fact": "Reactive Java library, repo created November 7, 2015."
+        },
+        {
+          "name": "Javacord",
+          "tier": 3,
+          "fact": "Multithreaded Java library, repo created December 31, 2015."
+        },
+        {
+          "name": "Eris",
+          "tier": 2,
+          "fact": "Node.js library by abalabahaha (2016), who also made a popular permissions calculator at discordapi.com."
+        },
+        {
+          "name": "discordrb",
+          "tier": 3,
+          "fact": "Ruby library; the official list points to the shardlab/discordrb fork (2020)."
+        },
+        {
+          "name": "DiscordPHP",
+          "tier": 3,
+          "fact": "PHP library, repo created August 12, 2015; the official list's only PHP entry."
+        },
+        {
+          "name": "Discordia",
+          "tier": 3,
+          "fact": "Lua library by SinisterRectus that runs on the Luvit runtime (2016)."
+        },
+        {
+          "name": "Oceanic",
+          "aliases": ["OceanicJS", "oceanic.js"],
+          "tier": 4,
+          "fact": "Node.js library started August 2022, the newest JavaScript entry on Discord's official list."
+        },
+        {
+          "name": "Concord",
+          "tier": 4,
+          "fact": "Discord API wrapper written in C by Cogmasters (2022); the official list's only C library."
+        },
+        {
+          "name": "Kord",
+          "tier": 3,
+          "fact": "Idiomatic Kotlin wrapper for the Discord API, repo created August 2019."
+        },
+        {
+          "name": "Twilight",
+          "aliases": ["twilight-rs"],
+          "tier": 3,
+          "fact": "Rust \"ecosystem of libraries\" for the Discord API, repo created September 1, 2019."
+        },
+        {
+          "name": "Discordeno",
+          "tier": 3,
+          "fact": "TypeScript library for Node and Deno, repo created February 2020."
+        },
+        {
+          "name": "Arikawa",
+          "tier": 4,
+          "fact": "Go library and framework by diamondburned, repo created January 2, 2020."
+        },
+        {
+          "name": "disgo",
+          "tier": 4,
+          "fact": "Modular Go Discord API wrapper from disgoorg, repo created March 2021."
+        },
+        {
+          "name": "Nostrum",
+          "tier": 4,
+          "fact": "Elixir Discord library, repo created August 2016, fittingly since Discord itself runs on Elixir."
+        },
+        {
+          "name": "nyxx",
+          "tier": 4,
+          "fact": "Dart wrapper for the Discord API (2018); Discord's docs list nyxx_interactions as an interactions helper."
+        },
+        {
+          "name": "NetCord",
+          "tier": 4,
+          "fact": "Modern C# library with Native AOT support, repo created November 2021."
+        },
+        {
+          "name": "Remora.Discord",
+          "aliases": ["Remora"],
+          "tier": 4,
+          "fact": "Data-oriented C# library focused on high-performance concurrency, repo created May 2020."
+        },
+        {
+          "name": "discljord",
+          "tier": 5,
+          "fact": "Clojure wrapper with full API coverage \"except voice\"; on Discord's official library list."
+        },
+        {
+          "name": "sleepy-discord",
+          "aliases": ["sleepy"],
+          "tier": 4,
+          "fact": "C++ library by yourWaifu, repo created August 2016."
+        },
+        {
+          "name": "DisCatSharp",
+          "tier": 4,
+          "fact": "C# library by Aiko IT Systems that focuses on supporting the newest Discord features; repo from June 2021."
+        },
+        {
+          "name": "Harmony",
+          "tier": 4,
+          "fact": "Easy-to-use Discord API library for Deno, repo created October 2020."
+        },
+        {
+          "name": "Detritus",
+          "aliases": ["detritusjs"],
+          "tier": 4,
+          "fact": "TypeScript Node.js library covering both REST and Gateway, repo created February 2018."
+        },
+        {
+          "name": "Dysnomia",
+          "tier": 5,
+          "fact": "Fork of Eris focused on keeping up with the latest Discord API changes (2022)."
+        },
+        {
+          "name": "Disgord",
+          "tier": 4,
+          "fact": "Go module for Discord's bot interface (2017); the repo is now archived."
+        },
+        {
+          "name": "discord-haskell",
+          "tier": 5,
+          "fact": "Haskell library for writing Discord bots, repo created June 2018."
+        },
+        {
+          "name": "Calamity",
+          "tier": 5,
+          "fact": "Haskell library for writing Discord bots by simmsb, repo created November 2018."
+        },
+        {
+          "name": "Discord.jl",
+          "tier": 5,
+          "fact": "The Julia Discord API wrapper, repo created October 2018."
+        },
+        {
+          "name": "Dimscord",
+          "tier": 5,
+          "fact": "Discord bot and REST library for Nim, repo created April 2020."
+        },
+        {
+          "name": "disml",
+          "tier": 6,
+          "fact": "Pure OCaml bindings to the Discord API; the GitHub repo is a mirror of a GitLab project (2018)."
+        },
+        {
+          "name": "AckCord",
+          "tier": 5,
+          "fact": "Discord library for Scala built on Akka, repo created March 2017."
+        },
+        {
+          "name": "Alchemy",
+          "tier": 5,
+          "fact": "Elixir Discord library from 2017, now archived."
+        },
+        {
+          "name": "Coxir",
+          "tier": 5,
+          "fact": "Modern Elixir wrapper for Discord, repo created December 2017."
+        },
+        {
+          "name": "Sword",
+          "tier": 4,
+          "fact": "Discord library for Swift by Azoy (December 2016), archived; Swiftcord is its maintained fork."
+        },
+        {
+          "name": "Swiftcord",
+          "tier": 5,
+          "fact": "Swift wrapper for Discord's API, a maintained fork of Azoy's Sword (2022)."
+        },
+        {
+          "name": "DiscordBM",
+          "tier": 5,
+          "fact": "Multiplatform Swift Discord library, mainly for bots, repo created September 2022."
+        },
+        {
+          "name": "discordcr",
+          "tier": 5,
+          "fact": "Minimalist Discord library for Crystal, repo created September 2016 and now archived."
+        },
+        {
+          "name": "discord.io",
+          "tier": 4,
+          "fact": "Small single-file library for Node.js or the browser; its repo, created July 30, 2015, predates discord.js and discord.py."
+        },
+        {
+          "name": "Discordie",
+          "tier": 4,
+          "fact": "\"Predictable JavaScript abstractions for Discord API\", repo created October 2015."
+        },
+        {
+          "name": "discord-rs",
+          "tier": 5,
+          "fact": "Early Rust library for the Discord API by SpaceManiac, repo created November 2015."
+        },
+        {
+          "name": "aegis.cpp",
+          "aliases": ["aegis"],
+          "tier": 5,
+          "fact": "C++ library for the Discord API, repo created September 2017 and now archived."
+        },
+        {
+          "name": "catnip",
+          "tier": 5,
+          "fact": "Reactive, fully async JVM wrapper built on RxJava 3; repo now archived."
+        },
+        {
+          "name": "Seyfert",
+          "tier": 4,
+          "fact": "TypeScript framework for Discord bots with typed commands and a configurable cache (2022)."
+        },
+        {
+          "name": "RestCord",
+          "tier": 5,
+          "fact": "PHP client for the Discord REST API, repo created January 2017."
+        },
+        {
+          "name": "Commando",
+          "aliases": ["discord.js-commando"],
+          "tier": 3,
+          "fact": "The \"official command framework for discord.js\" (2016), now archived."
+        },
+        {
+          "name": "Poise",
+          "tier": 3,
+          "fact": "Command framework for Serenity with features like edit tracking, repo created March 2021."
+        },
+        {
+          "name": "Lightbulb",
+          "aliases": ["hikari-lightbulb"],
+          "tier": 4,
+          "fact": "Command handler for the Python library hikari, repo created November 2020."
+        },
+        {
+          "name": "Tanjun",
+          "tier": 5,
+          "fact": "Flexible command framework that extends hikari, repo created November 2020."
+        },
+        {
+          "name": "Songbird",
+          "tier": 3,
+          "fact": "Async Rust library for the Discord voice API, from the serenity-rs organization."
+        },
+        {
+          "name": "discord-interactions-js",
+          "aliases": ["discord-interactions"],
+          "tier": 3,
+          "fact": "Discord's own JS/Node helpers for verifying and handling Interactions webhooks."
+        },
+        {
+          "name": "slash-create",
+          "tier": 4,
+          "fact": "Snazzah's creator and handler for slash commands; listed on Discord's Community Resources page."
+        },
+        {
+          "name": "discord-api-types",
+          "tier": 3,
+          "fact": "Up-to-date typings for the Discord API, versioned by API version; listed under \"API Types\" in Discord's docs."
+        },
+        {
+          "name": "dasgo",
+          "tier": 6,
+          "fact": "Go type definitions for the Discord API by switchupcb; listed under \"API Types\" in Discord's docs."
+        },
+        {
+          "name": "tempest",
+          "tier": 5,
+          "fact": "Go library for HTTP-based interactions, listed in the Interactions section of Discord's Community Resources page."
+        },
+        {
+          "name": "dispike",
+          "tier": 5,
+          "fact": "Python library for interactions over webhooks, listed on Discord's Community Resources page."
+        },
+        {
+          "name": "ring-discord-auth",
+          "tier": 6,
+          "fact": "Clojure library for verifying Discord interaction requests, listed on Discord's Community Resources page."
+        },
+        {
+          "name": "nyxx_interactions",
+          "tier": 5,
+          "fact": "Dart interactions package for nyxx, listed on Discord's Community Resources page."
+        },
+        {
+          "name": "discord-slash-commands",
+          "tier": 5,
+          "fact": "JavaScript slash-command helper by MeguminSama with a Deno fork; listed on Discord's Community Resources page."
+        },
+        {
+          "name": "discord-interactions-python",
+          "tier": 4,
+          "fact": "Discord's own Python helpers for building Interactions (December 2020)."
+        },
+        {
+          "name": "discord-interactions-php",
+          "tier": 5,
+          "fact": "Discord's own PHP utilities for Interaction webhooks."
+        },
+        {
+          "name": "discord-interactions.py",
+          "tier": 5,
+          "fact": "LiBa001's Python interactions library, listed on Discord's Community Resources page; not Discord's own discord-interactions-python."
+        },
+        {
+          "name": "caddy-discord-interactions-verifier",
+          "tier": 6,
+          "fact": "A plugin for the Caddy web server that verifies Discord interaction signatures; listed on Community Resources."
+        },
+        {
+          "name": "DSharpPlus.Http.AspNetCore",
+          "tier": 5,
+          "fact": "DSharpPlus package for receiving HTTP interactions in ASP.NET Core; listed on Community Resources."
+        },
+        {
+          "name": "flask-discord-interactions",
+          "tier": 5,
+          "fact": "Python library that handles Discord interactions in Flask; listed on Discord's Community Resources page."
+        }
+      ]
+    },
+    {
+      "id": "library-language",
+      "prompt": "Name a programming language you can write a Discord bot in",
+      "answers": [
+        {
+          "name": "Python",
+          "tier": 1,
+          "fact": "discord.py, Pycord, nextcord, disnake, hikari and interactions.py are all on Discord's official library list."
+        },
+        {
+          "name": "JavaScript",
+          "aliases": ["JS", "Node.js", "Node"],
+          "tier": 1,
+          "fact": "discord.js, Eris and Oceanic are the JavaScript entries on Discord's official list."
+        },
+        {
+          "name": "TypeScript",
+          "aliases": ["TS"],
+          "tier": 1,
+          "fact": "Discordeno, Harmony and Seyfert are written in TypeScript; discord.js itself is now mostly TypeScript too."
+        },
+        {
+          "name": "Java",
+          "tier": 1,
+          "fact": "JDA and Discord4J are the official list's Java entries; Javacord is another."
+        },
+        {
+          "name": "C#",
+          "aliases": ["dotnet", "Visual C Sharp", "C Sharp"],
+          "tier": 2,
+          "fact": "Discord.Net and DSharpPlus are on the official list; Remora, NetCord and DisCatSharp are also C#."
+        },
+        {
+          "name": "Go",
+          "aliases": ["Golang"],
+          "tier": 2,
+          "fact": "DiscordGo is the official list's Go entry; Arikawa and disgo are others."
+        },
+        {
+          "name": "Rust",
+          "tier": 2,
+          "fact": "Serenity is the official list's Rust entry; Twilight is another."
+        },
+        {
+          "name": "C++",
+          "aliases": ["CPP", "C Plus Plus"],
+          "tier": 2,
+          "fact": "D++ (DPP) is the official list's C++ library; sleepy-discord is another."
+        },
+        {
+          "name": "PHP",
+          "tier": 3,
+          "fact": "DiscordPHP is the only PHP library on Discord's official list."
+        },
+        {
+          "name": "Ruby",
+          "tier": 3,
+          "fact": "discordrb is the only Ruby library on Discord's official list."
+        },
+        {
+          "name": "Kotlin",
+          "tier": 2,
+          "fact": "Kord is an idiomatic Kotlin wrapper for the Discord API."
+        },
+        {
+          "name": "Lua",
+          "aliases": ["Luvit"],
+          "tier": 3,
+          "fact": "Discordia, on the official list, runs on the Luvit runtime."
+        },
+        {
+          "name": "C",
+          "aliases": ["ANSI C"],
+          "tier": 3,
+          "fact": "Concord, by Cogmasters, is the official list's only C library."
+        },
+        {
+          "name": "Dart",
+          "tier": 3,
+          "fact": "nyxx wraps the Discord API for Dart; Discord's docs list nyxx_interactions."
+        },
+        {
+          "name": "Elixir",
+          "tier": 3,
+          "fact": "Nostrum and Coxir are Elixir libraries, the language Discord's own servers run on."
+        },
+        {
+          "name": "Clojure",
+          "tier": 4,
+          "fact": "discljord is on Discord's official library list; ring-discord-auth handles interactions."
+        },
+        {
+          "name": "Haskell",
+          "tier": 4,
+          "fact": "discord-haskell and Calamity are Haskell Discord libraries."
+        },
+        {
+          "name": "Swift",
+          "tier": 3,
+          "fact": "Sword, Swiftcord and DiscordBM are Swift Discord libraries."
+        },
+        {
+          "name": "Scala",
+          "tier": 4,
+          "fact": "AckCord is a Discord library for Scala built on Akka."
+        },
+        {
+          "name": "Julia",
+          "tier": 4,
+          "fact": "Discord.jl is \"the Julia Discord API wrapper\"."
+        },
+        {
+          "name": "Nim",
+          "tier": 4,
+          "fact": "Dimscord is a Discord bot and REST library for Nim."
+        },
+        {
+          "name": "Crystal",
+          "tier": 4,
+          "fact": "discordcr is a minimalist (now archived) Discord library for Crystal."
+        },
+        {
+          "name": "OCaml",
+          "tier": 5,
+          "fact": "disml provides pure OCaml bindings to the Discord API."
+        },
+        {
+          "name": "Common Lisp",
+          "aliases": ["Lisp"],
+          "tier": 5,
+          "fact": "lispcord is \"a client library for the discordapp bot api\" in Common Lisp (2017)."
+        },
+        {
+          "name": "Racket",
+          "tier": 5,
+          "fact": "racket-cord is \"a discord library for racket\", repo created October 2017."
+        },
+        {
+          "name": "Perl",
+          "tier": 4,
+          "fact": "Mojo-Discord is a set of Perl modules for Discord text chat bots (2016)."
+        },
+        {
+          "name": "Gleam",
+          "tier": 5,
+          "fact": "discord_gleam is \"a library to create discord bots in gleam\" (2024)."
+        },
+        {
+          "name": "D",
+          "aliases": ["Dlang"],
+          "tier": 5,
+          "fact": "dscord is a Discord library for D (2016), now archived."
+        },
+        {
+          "name": "V",
+          "aliases": ["Vlang"],
+          "tier": 5,
+          "fact": "discord.v is a Discord API library written in V (2023)."
+        },
+        {
+          "name": "Tcl",
+          "tier": 6,
+          "fact": "discord.tcl is a Discord API library written in Tcl (2016)."
+        },
+        {
+          "name": "Zig",
+          "tier": 4,
+          "fact": "zigcord is \"a discord library in zig\" (2020)."
+        },
+        {
+          "name": "R",
+          "tier": 5,
+          "fact": "discordR is a Discord API wrapper in R (2021)."
+        },
+        {
+          "name": "F#",
+          "aliases": ["F Sharp", "FSharp"],
+          "tier": 4,
+          "fact": "BrokenDiscord is a Discord library written in F# (2018)."
+        },
+        {
+          "name": "Erlang",
+          "tier": 4,
+          "fact": "eda is a Discord bot API implementation in Erlang (2017)."
+        }
+      ],
+      "hint": "It needs at least one Discord library, even a tiny one"
+    },
+    {
+      "id": "famous-bot",
+      "prompt": "Name a famous Discord bot",
+      "hint": "Any well-known bot, past or present",
+      "answers": [
+        {
+          "name": "MEE6",
+          "tier": 1,
+          "fact": "Built by Brendan Rius and Anis Belkacem and bootstrapped in France; it says it runs in 22M+ servers."
+        },
+        {
+          "name": "Dyno",
+          "aliases": ["Dyno Bot"],
+          "tier": 1,
+          "fact": "Modular moderation and automod bot run from a web dashboard at dyno.gg; on top.gg since 2016."
+        },
+        {
+          "name": "Carl-bot",
+          "aliases": ["Carl"],
+          "tier": 1,
+          "fact": "Best known for reaction roles (up to 250); about #3 on advaith1's bot ranking with ~12M servers."
+        },
+        {
+          "name": "Dank Memer",
+          "aliases": ["pls"],
+          "tier": 1,
+          "fact": "Melmsie made it in 2017 while learning JavaScript; famous for its \"pls\" currency commands."
+        },
+        {
+          "name": "Midjourney Bot",
+          "aliases": ["Midjourney", "MJ"],
+          "tier": 1,
+          "fact": "AI image bot run entirely through Discord; open beta July 12, 2022. Its server is Discord's largest."
+        },
+        {
+          "name": "Rythm",
+          "aliases": ["Rhythm", "Rythm Bot"],
+          "tier": 1,
+          "fact": "Music bot by Yoav Zimet (2016); shut down September 15, 2021 after a YouTube cease-and-desist."
+        },
+        {
+          "name": "Groovy",
+          "aliases": ["Groovy Bot"],
+          "tier": 1,
+          "fact": "Music bot by Nik Ammerlaan; shut down August 30, 2021 after a YouTube cease-and-desist."
+        },
+        {
+          "name": "Clyde",
+          "aliases": ["AI Clyde"],
+          "tier": 2,
+          "fact": "Discord's own OpenAI-powered chatbot experiment in 2023, switched off on December 1, 2023."
+        },
+        {
+          "name": "Mudae",
+          "tier": 2,
+          "fact": "Waifu/husbando gacha bot: roll with $waifu or $husbando, then claim a character by reacting in time."
+        },
+        {
+          "name": "Pokécord",
+          "tier": 2,
+          "fact": "Pokémon-catching bot by \"Miles\" in about 1.3M servers; its creator shut it down in 2020, citing stress."
+        },
+        {
+          "name": "Pokétwo",
+          "aliases": ["P2"],
+          "tier": 2,
+          "fact": "Open-source Pokémon-catching bot created in 2020 to replace the defunct Pokécord."
+        },
+        {
+          "name": "Hydra",
+          "aliases": ["Hydra Bot"],
+          "tier": 2,
+          "fact": "Music bot that dropped YouTube support in September 2021, right after the Groovy and Rythm takedowns."
+        },
+        {
+          "name": "Ticket Tool",
+          "tier": 2,
+          "fact": "Support-ticket bot started in 2019; claims 4.6M+ servers and 435M+ tickets."
+        },
+        {
+          "name": "Wick",
+          "aliases": ["Wick Bot"],
+          "tier": 2,
+          "fact": "Anti-nuke security bot that strips power from rogue admins who mass-delete channels or mass-ban."
+        },
+        {
+          "name": "Disboard",
+          "tier": 1,
+          "fact": "Server-listing bot: /bump your server to the top of disboard.org every 2 hours."
+        },
+        {
+          "name": "OwO Bot",
+          "aliases": ["OwO"],
+          "tier": 2,
+          "fact": "\"owo hunt\" catches animals for your zoo; its currency is called \"cowoncy\"."
+        },
+        {
+          "name": "UnbelievaBoat",
+          "tier": 2,
+          "fact": "Customizable per-server economy bot, in ~2.6M servers according to top.gg."
+        },
+        {
+          "name": "Karuta",
+          "tier": 2,
+          "fact": "Anime card-collecting bot: k!drop drops 3 cards, with 160,000+ characters to collect."
+        },
+        {
+          "name": "Bloxlink",
+          "tier": 2,
+          "fact": "Links Roblox accounts to Discord accounts and binds Roblox groups to roles."
+        },
+        {
+          "name": "ProBot",
+          "tier": 2,
+          "fact": "Welcome images, logs and moderation; about #6 on advaith1's ranking with ~10M servers."
+        },
+        {
+          "name": "GiveawayBot",
+          "tier": 2,
+          "fact": "Open-source Java giveaway bot by jagrosh (Apache 2.0)."
+        },
+        {
+          "name": "Jockie Music",
+          "aliases": ["Jockie"],
+          "tier": 2,
+          "fact": "Comes as several instances (Jockie Music 1–4) so one server can play music in several voice channels."
+        },
+        {
+          "name": "FredBoat",
+          "tier": 2,
+          "fact": "Open-source Java (JDA) music bot created by Frederikam."
+        },
+        {
+          "name": "Vexera",
+          "tier": 3,
+          "fact": "Ended its music feature after a YouTube notice on July 4, 2023; it had been in 3M+ servers."
+        },
+        {
+          "name": "Tatsu",
+          "aliases": ["Tatsumaki"],
+          "tier": 2,
+          "fact": "Social and leveling bot; its listing still links tatsumaki.xyz from its old name, Tatsumaki."
+        },
+        {
+          "name": "Arcane",
+          "tier": 2,
+          "fact": "All-in-one leveling bot with XP levels, role rewards and member counters."
+        },
+        {
+          "name": "YAGPDB",
+          "aliases": ["Yet Another General Purpose Discord Bot"],
+          "tier": 3,
+          "fact": "Stands for \"Yet Another General Purpose Discord Bot\"; open-source Go by jonas747."
+        },
+        {
+          "name": "Tupperbox",
+          "aliases": ["Tupper"],
+          "tier": 2,
+          "fact": "Uses webhooks to post as characters called \"tuppers\"; popular for roleplay."
+        },
+        {
+          "name": "PluralKit",
+          "aliases": ["PK"],
+          "tier": 2,
+          "fact": "Open-source webhook proxy bot for plural systems, originally by xSke."
+        },
+        {
+          "name": "NadekoBot",
+          "aliases": ["Nadeko"],
+          "tier": 3,
+          "fact": "Open-source C#/.NET multipurpose bot by Kwoth, MIT licensed."
+        },
+        {
+          "name": "Craig",
+          "aliases": ["Craig Bot"],
+          "tier": 3,
+          "fact": "Multi-track voice recorder: one audio track per speaker, recordings up to 6 hours."
+        },
+        {
+          "name": "Xenon",
+          "tier": 3,
+          "fact": "Server backup and clone bot that also offers community-made server templates."
+        },
+        {
+          "name": "RoVer",
+          "tier": 3,
+          "fact": "Roblox verification bot by evaera; the old V1 registry was later deprecated."
+        },
+        {
+          "name": "Sofi",
+          "tier": 3,
+          "fact": "Card-collecting bot with 50,000+ cards (anime, K-pop, games); its server is \"Sofi Café\"."
+        },
+        {
+          "name": "Loritta",
+          "aliases": ["Lori"],
+          "tier": 3,
+          "fact": "Kotlin (JDA) multipurpose bot by MrPowerGamerBR, AGPL-3.0, in ~3.6M servers."
+        },
+        {
+          "name": "Truth or Dare",
+          "aliases": ["Truth or Dare Bot", "TOD"],
+          "tier": 3,
+          "fact": "Party bot whose top.gg page claims 1,000,000 servers; also does Would You Rather."
+        },
+        {
+          "name": "EPIC RPG",
+          "aliases": ["Epic RPG Bot"],
+          "tier": 3,
+          "fact": "Text RPG driven by \"rpg hunt\" and \"rpg adventure\"; about 608K servers."
+        },
+        {
+          "name": "Double Counter",
+          "tier": 3,
+          "fact": "Verification bot that blocks alt accounts by shared IP/device and blocks VPN users."
+        },
+        {
+          "name": "Make it a Quote",
+          "aliases": ["MIAQ"],
+          "tier": 3,
+          "fact": "Mention it in a reply and it turns that message into a quote image."
+        },
+        {
+          "name": "Nekotina",
+          "tier": 3,
+          "fact": "About #15 on advaith1's ranking with ~4M servers; built on the Eris library."
+        },
+        {
+          "name": "ServerStats",
+          "tier": 3,
+          "fact": "Member-count channel bot, about #20 on advaith1's ranking at ~3.5M servers."
+        },
+        {
+          "name": "Airhorn Solutions",
+          "aliases": ["Airhorn Bot", "airhornbot", "Airhorn"],
+          "tier": 4,
+          "fact": "Discord's own open-source example bot that blasts airhorns into voice; repo created March 2016."
+        },
+        {
+          "name": "Statbot",
+          "tier": 3,
+          "fact": "Analytics bot: message and voice stats by channel, member and hour."
+        },
+        {
+          "name": "Zira",
+          "tier": 4,
+          "fact": "Reaction-role bot to self-assign roles via reactions, buttons or menus."
+        },
+        {
+          "name": "Sesh",
+          "tier": 4,
+          "fact": "Calendar and event bot with RSVPs, reminders, time zones and Google Calendar sync."
+        },
+        {
+          "name": "Apollo",
+          "tier": 3,
+          "fact": "Event scheduling and signup bot driven by /event."
+        },
+        {
+          "name": "IdleRPG",
+          "tier": 5,
+          "fact": "Open-source Python (discord.py) fantasy RPG bot by Gelbpunkt."
+        },
+        {
+          "name": "Mantaro",
+          "tier": 4,
+          "fact": "Multipurpose Java (JDA) bot, GPL-3.0; its repo is now archived."
+        },
+        {
+          "name": "Ayana",
+          "tier": 4,
+          "fact": "Multipurpose anime \"waifu\" bot with an idle game, music and moderation."
+        },
+        {
+          "name": "Pancake",
+          "tier": 3,
+          "fact": "Multipurpose bot, about #17 on advaith1's ranking at ~3.7M servers."
+        },
+        {
+          "name": "Koya",
+          "tier": 3,
+          "fact": "About #21 on advaith1's ranking at ~3.4M servers."
+        },
+        {
+          "name": "Mimu",
+          "tier": 3,
+          "fact": "About #23 on advaith1's ranking at ~3M servers."
+        },
+        {
+          "name": "Octave",
+          "aliases": ["Gnar", "GnarBot"],
+          "tier": 5,
+          "fact": "Music bot formerly called Gnar; the Dank Memer team took it over in 2020."
+        },
+        {
+          "name": "R. Danny",
+          "aliases": ["RoboDanny", "Robo Danny"],
+          "tier": 5,
+          "fact": "The discord.py author's own bot \"for servers that I like\", open source since 2015."
+        },
+        {
+          "name": "Pronoun Picker",
+          "aliases": ["Pronoun Bot"],
+          "tier": 6,
+          "fact": "An official Discord-made bot: \"I'm the official Pronoun Picker bot for Discord!\" (2024)."
+        },
+        {
+          "name": "Red",
+          "aliases": ["Red-DiscordBot", "Red Bot"],
+          "tier": 3,
+          "fact": "Red-DiscordBot: a self-hosted Python bot extended with \"cogs\", repo created January 2016."
+        },
+        {
+          "name": "Modmail",
+          "aliases": ["Mod Mail"],
+          "tier": 3,
+          "fact": "Works as a shared inbox between staff and members, like Reddit's modmail (2017)."
+        },
+        {
+          "name": "JMusicBot",
+          "aliases": ["JMusic"],
+          "tier": 4,
+          "fact": "jagrosh's self-hosted Java music bot, ~5.8k GitHub stars."
+        },
+        {
+          "name": "Vortex",
+          "tier": 4,
+          "fact": "Open-source Java moderation bot by jagrosh (2016)."
+        },
+        {
+          "name": "Zeppelin",
+          "tier": 4,
+          "fact": "TypeScript moderation bot designed for large servers (2018)."
+        },
+        {
+          "name": "Bastion",
+          "tier": 5,
+          "fact": "Open-source TypeScript multipurpose bot, repo created February 2017."
+        }
+      ]
+    },
+    {
+      "id": "gateway-event",
+      "prompt": "Name a Discord Gateway event, opcode or intent",
+      "hint": "What Discord pushes to a bot, what a bot sends back, or the flags it subscribes with",
+      "answers": [
+        {
+          "name": "Hello",
+          "tier": 2,
+          "fact": "Defines the heartbeat interval. Sent by Discord as HELLO."
+        },
+        {
+          "name": "Ready",
+          "tier": 1,
+          "fact": "Contains the initial state information. Sent by Discord as READY."
+        },
+        {
+          "name": "Resumed",
+          "tier": 3,
+          "fact": "Response to Resume. Sent by Discord as RESUMED."
+        },
+        {
+          "name": "Reconnect",
+          "tier": 2,
+          "fact": "Server is going away, client should reconnect to gateway and resume. Sent by Discord as RECONNECT."
+        },
+        {
+          "name": "Rate Limited",
+          "tier": 5,
+          "fact": "Application was rate limited for a gateway opcode. Sent by Discord as RATE_LIMITED."
+        },
+        {
+          "name": "Invalid Session",
+          "tier": 2,
+          "fact": "Failure response to Identify or Resume or invalid active session. Sent by Discord as INVALID_SESSION."
+        },
+        {
+          "name": "Application Command Permissions Update",
+          "tier": 5,
+          "fact": "Application command permission was updated. Sent by Discord as APPLICATION_COMMAND_PERMISSIONS_UPDATE."
+        },
+        {
+          "name": "Auto Moderation Rule Create",
+          "tier": 4,
+          "fact": "Auto Moderation rule was created. Sent by Discord as AUTO_MODERATION_RULE_CREATE."
+        },
+        {
+          "name": "Auto Moderation Rule Update",
+          "tier": 4,
+          "fact": "Auto Moderation rule was updated. Sent by Discord as AUTO_MODERATION_RULE_UPDATE."
+        },
+        {
+          "name": "Auto Moderation Rule Delete",
+          "tier": 4,
+          "fact": "Auto Moderation rule was deleted. Sent by Discord as AUTO_MODERATION_RULE_DELETE."
+        },
+        {
+          "name": "Auto Moderation Action Execution",
+          "tier": 3,
+          "fact": "Auto Moderation rule was triggered and an action was executed (e.g. a message was blocked). Sent by Discord as AUTO_MODERATION_ACTION_EXECUTION."
+        },
+        {
+          "name": "Channel Create",
+          "tier": 2,
+          "fact": "New guild channel created. Sent by Discord as CHANNEL_CREATE."
+        },
+        {
+          "name": "Channel Update",
+          "tier": 3,
+          "fact": "Channel was updated. Sent by Discord as CHANNEL_UPDATE."
+        },
+        {
+          "name": "Channel Delete",
+          "tier": 3,
+          "fact": "Channel was deleted. Sent by Discord as CHANNEL_DELETE."
+        },
+        {
+          "name": "Channel Info",
+          "tier": 5,
+          "fact": "Response to Request Channel Info. Sent by Discord as CHANNEL_INFO."
+        },
+        {
+          "name": "Channel Pins Update",
+          "tier": 4,
+          "fact": "Message was pinned or unpinned. Sent by Discord as CHANNEL_PINS_UPDATE."
+        },
+        {
+          "name": "Thread Create",
+          "tier": 3,
+          "fact": "Thread created, also sent when being added to a private thread. Sent by Discord as THREAD_CREATE."
+        },
+        {
+          "name": "Thread Update",
+          "tier": 4,
+          "fact": "Thread was updated. Sent by Discord as THREAD_UPDATE."
+        },
+        {
+          "name": "Thread Delete",
+          "tier": 4,
+          "fact": "Thread was deleted. Sent by Discord as THREAD_DELETE."
+        },
+        {
+          "name": "Thread List Sync",
+          "tier": 5,
+          "fact": "Sent when gaining access to a channel, contains all active threads in that channel. Sent by Discord as THREAD_LIST_SYNC."
+        },
+        {
+          "name": "Thread Member Update",
+          "tier": 5,
+          "fact": "Thread member for the current user was updated. Sent by Discord as THREAD_MEMBER_UPDATE."
+        },
+        {
+          "name": "Thread Members Update",
+          "tier": 5,
+          "fact": "Some user(s) were added to or removed from a thread. Sent by Discord as THREAD_MEMBERS_UPDATE."
+        },
+        {
+          "name": "Entitlement Create",
+          "tier": 4,
+          "fact": "Entitlement was created. Sent by Discord as ENTITLEMENT_CREATE."
+        },
+        {
+          "name": "Entitlement Update",
+          "tier": 4,
+          "fact": "Entitlement was updated or renewed. Sent by Discord as ENTITLEMENT_UPDATE."
+        },
+        {
+          "name": "Entitlement Delete",
+          "tier": 4,
+          "fact": "Entitlement was deleted. Sent by Discord as ENTITLEMENT_DELETE."
+        },
+        {
+          "name": "Guild Create",
+          "tier": 2,
+          "fact": "Lazy-load for unavailable guild, guild became available, or user joined a new guild. Sent by Discord as GUILD_CREATE."
+        },
+        {
+          "name": "Guild Update",
+          "tier": 3,
+          "fact": "Guild was updated. Sent by Discord as GUILD_UPDATE."
+        },
+        {
+          "name": "Guild Delete",
+          "tier": 2,
+          "fact": "Guild became unavailable, or user left/was removed from a guild. Sent by Discord as GUILD_DELETE."
+        },
+        {
+          "name": "Guild Audit Log Entry Create",
+          "tier": 5,
+          "fact": "A guild audit log entry was created. Sent by Discord as GUILD_AUDIT_LOG_ENTRY_CREATE."
+        },
+        {
+          "name": "Guild Ban Add",
+          "tier": 3,
+          "fact": "User was banned from a guild. Sent by Discord as GUILD_BAN_ADD."
+        },
+        {
+          "name": "Guild Ban Remove",
+          "tier": 3,
+          "fact": "User was unbanned from a guild. Sent by Discord as GUILD_BAN_REMOVE."
+        },
+        {
+          "name": "Guild Emojis Update",
+          "tier": 3,
+          "fact": "Guild emojis were updated. Sent by Discord as GUILD_EMOJIS_UPDATE."
+        },
+        {
+          "name": "Guild Stickers Update",
+          "tier": 4,
+          "fact": "Guild stickers were updated. Sent by Discord as GUILD_STICKERS_UPDATE."
+        },
+        {
+          "name": "Guild Integrations Update",
+          "tier": 4,
+          "fact": "Guild integration was updated. Sent by Discord as GUILD_INTEGRATIONS_UPDATE."
+        },
+        {
+          "name": "Guild Member Add",
+          "tier": 1,
+          "fact": "New user joined a guild. Sent by Discord as GUILD_MEMBER_ADD."
+        },
+        {
+          "name": "Guild Member Remove",
+          "tier": 2,
+          "fact": "User was removed from a guild. Sent by Discord as GUILD_MEMBER_REMOVE."
+        },
+        {
+          "name": "Guild Member Update",
+          "tier": 3,
+          "fact": "Guild member was updated. Sent by Discord as GUILD_MEMBER_UPDATE."
+        },
+        {
+          "name": "Guild Members Chunk",
+          "tier": 3,
+          "fact": "Response to Request Guild Members. Sent by Discord as GUILD_MEMBERS_CHUNK."
+        },
+        {
+          "name": "Guild Role Create",
+          "tier": 3,
+          "fact": "Guild role was created. Sent by Discord as GUILD_ROLE_CREATE."
+        },
+        {
+          "name": "Guild Role Update",
+          "tier": 3,
+          "fact": "Guild role was updated. Sent by Discord as GUILD_ROLE_UPDATE."
+        },
+        {
+          "name": "Guild Role Delete",
+          "tier": 3,
+          "fact": "Guild role was deleted. Sent by Discord as GUILD_ROLE_DELETE."
+        },
+        {
+          "name": "Guild Scheduled Event Create",
+          "tier": 4,
+          "fact": "Guild scheduled event was created. Sent by Discord as GUILD_SCHEDULED_EVENT_CREATE."
+        },
+        {
+          "name": "Guild Scheduled Event Update",
+          "tier": 4,
+          "fact": "Guild scheduled event was updated. Sent by Discord as GUILD_SCHEDULED_EVENT_UPDATE."
+        },
+        {
+          "name": "Guild Scheduled Event Delete",
+          "tier": 4,
+          "fact": "Guild scheduled event was deleted. Sent by Discord as GUILD_SCHEDULED_EVENT_DELETE."
+        },
+        {
+          "name": "Guild Scheduled Event User Add",
+          "tier": 4,
+          "fact": "User subscribed to a guild scheduled event. Sent by Discord as GUILD_SCHEDULED_EVENT_USER_ADD."
+        },
+        {
+          "name": "Guild Scheduled Event User Remove",
+          "tier": 4,
+          "fact": "User unsubscribed from a guild scheduled event. Sent by Discord as GUILD_SCHEDULED_EVENT_USER_REMOVE."
+        },
+        {
+          "name": "Guild Soundboard Sound Create",
+          "tier": 4,
+          "fact": "Guild soundboard sound was created. Sent by Discord as GUILD_SOUNDBOARD_SOUND_CREATE."
+        },
+        {
+          "name": "Guild Soundboard Sound Update",
+          "tier": 4,
+          "fact": "Guild soundboard sound was updated. Sent by Discord as GUILD_SOUNDBOARD_SOUND_UPDATE."
+        },
+        {
+          "name": "Guild Soundboard Sound Delete",
+          "tier": 4,
+          "fact": "Guild soundboard sound was deleted. Sent by Discord as GUILD_SOUNDBOARD_SOUND_DELETE."
+        },
+        {
+          "name": "Guild Soundboard Sounds Update",
+          "tier": 4,
+          "fact": "Guild soundboard sounds were updated. Sent by Discord as GUILD_SOUNDBOARD_SOUNDS_UPDATE."
+        },
+        {
+          "name": "Soundboard Sounds",
+          "tier": 5,
+          "fact": "Response to Request Soundboard Sounds. Sent by Discord as SOUNDBOARD_SOUNDS."
+        },
+        {
+          "name": "Integration Create",
+          "tier": 4,
+          "fact": "Guild integration was created. Sent by Discord as INTEGRATION_CREATE."
+        },
+        {
+          "name": "Integration Update",
+          "tier": 4,
+          "fact": "Guild integration was updated. Sent by Discord as INTEGRATION_UPDATE."
+        },
+        {
+          "name": "Integration Delete",
+          "tier": 4,
+          "fact": "Guild integration was deleted. Sent by Discord as INTEGRATION_DELETE."
+        },
+        {
+          "name": "Interaction Create",
+          "tier": 1,
+          "fact": "User used an interaction, such as an Application Command. Sent by Discord as INTERACTION_CREATE."
+        },
+        {
+          "name": "Invite Create",
+          "tier": 3,
+          "fact": "Invite to a channel was created. Sent by Discord as INVITE_CREATE."
+        },
+        {
+          "name": "Invite Delete",
+          "tier": 4,
+          "fact": "Invite to a channel was deleted. Sent by Discord as INVITE_DELETE."
+        },
+        {
+          "name": "Message Create",
+          "tier": 1,
+          "fact": "Message was created. Sent by Discord as MESSAGE_CREATE."
+        },
+        {
+          "name": "Message Update",
+          "tier": 2,
+          "fact": "Message was edited. Sent by Discord as MESSAGE_UPDATE."
+        },
+        {
+          "name": "Message Delete",
+          "tier": 2,
+          "fact": "Message was deleted. Sent by Discord as MESSAGE_DELETE."
+        },
+        {
+          "name": "Message Delete Bulk",
+          "tier": 3,
+          "fact": "Multiple messages were deleted at once. Sent by Discord as MESSAGE_DELETE_BULK."
+        },
+        {
+          "name": "Message Reaction Add",
+          "tier": 2,
+          "fact": "User reacted to a message. Sent by Discord as MESSAGE_REACTION_ADD."
+        },
+        {
+          "name": "Message Reaction Remove",
+          "tier": 3,
+          "fact": "User removed a reaction from a message. Sent by Discord as MESSAGE_REACTION_REMOVE."
+        },
+        {
+          "name": "Message Reaction Remove All",
+          "tier": 4,
+          "fact": "All reactions were explicitly removed from a message. Sent by Discord as MESSAGE_REACTION_REMOVE_ALL."
+        },
+        {
+          "name": "Message Reaction Remove Emoji",
+          "tier": 5,
+          "fact": "All reactions for a given emoji were explicitly removed from a message. Sent by Discord as MESSAGE_REACTION_REMOVE_EMOJI."
+        },
+        {
+          "name": "Presence Update",
+          "tier": 2,
+          "fact": "User was updated. Sent by Discord as PRESENCE_UPDATE."
+        },
+        {
+          "name": "Stage Instance Create",
+          "tier": 4,
+          "fact": "Stage instance was created. Sent by Discord as STAGE_INSTANCE_CREATE."
+        },
+        {
+          "name": "Stage Instance Update",
+          "tier": 4,
+          "fact": "Stage instance was updated. Sent by Discord as STAGE_INSTANCE_UPDATE."
+        },
+        {
+          "name": "Stage Instance Delete",
+          "tier": 4,
+          "fact": "Stage instance was deleted or closed. Sent by Discord as STAGE_INSTANCE_DELETE."
+        },
+        {
+          "name": "Subscription Create",
+          "tier": 4,
+          "fact": "Premium App Subscription was created. Sent by Discord as SUBSCRIPTION_CREATE."
+        },
+        {
+          "name": "Subscription Update",
+          "tier": 4,
+          "fact": "Premium App Subscription was updated. Sent by Discord as SUBSCRIPTION_UPDATE."
+        },
+        {
+          "name": "Subscription Delete",
+          "tier": 4,
+          "fact": "Premium App Subscription was deleted. Sent by Discord as SUBSCRIPTION_DELETE."
+        },
+        {
+          "name": "Typing Start",
+          "tier": 2,
+          "fact": "User started typing in a channel. Sent by Discord as TYPING_START."
+        },
+        {
+          "name": "User Update",
+          "tier": 3,
+          "fact": "Properties about the user changed. Sent by Discord as USER_UPDATE."
+        },
+        {
+          "name": "Voice Channel Effect Send",
+          "tier": 5,
+          "fact": "Someone sent an effect in a voice channel the current user is connected to. Sent by Discord as VOICE_CHANNEL_EFFECT_SEND."
+        },
+        {
+          "name": "Voice Channel Start Time Update",
+          "tier": 5,
+          "fact": "Voice channel start time was updated. Sent by Discord as VOICE_CHANNEL_START_TIME_UPDATE."
+        },
+        {
+          "name": "Voice Channel Status Update",
+          "tier": 4,
+          "fact": "Voice channel status was updated. Sent by Discord as VOICE_CHANNEL_STATUS_UPDATE."
+        },
+        {
+          "name": "Voice State Update",
+          "tier": 2,
+          "fact": "Someone joined, left, or moved a voice channel. Sent by Discord as VOICE_STATE_UPDATE."
+        },
+        {
+          "name": "Voice Server Update",
+          "tier": 3,
+          "fact": "Guild's voice server was updated. Sent by Discord as VOICE_SERVER_UPDATE."
+        },
+        {
+          "name": "Webhooks Update",
+          "tier": 4,
+          "fact": "Guild channel webhook was created, update, or deleted. Sent by Discord as WEBHOOKS_UPDATE."
+        },
+        {
+          "name": "Message Poll Vote Add",
+          "tier": 4,
+          "fact": "User voted on a poll. Sent by Discord as MESSAGE_POLL_VOTE_ADD."
+        },
+        {
+          "name": "Message Poll Vote Remove",
+          "tier": 4,
+          "fact": "User removed a vote on a poll. Sent by Discord as MESSAGE_POLL_VOTE_REMOVE."
+        },
+        {
+          "name": "Identify",
+          "tier": 1,
+          "fact": "Send event (opcode 2) that starts the initial handshake with the gateway."
+        },
+        {
+          "name": "Resume",
+          "tier": 2,
+          "fact": "Send event (opcode 6) to resume a dropped gateway connection."
+        },
+        {
+          "name": "Heartbeat",
+          "tier": 1,
+          "fact": "Send event (opcode 1) that keeps the connection alive at the heartbeat_interval from Hello."
+        },
+        {
+          "name": "Request Guild Members",
+          "tier": 3,
+          "fact": "Send event (opcode 8) that asks for members of a guild; answered with Guild Members Chunk."
+        },
+        {
+          "name": "Request Soundboard Sounds",
+          "tier": 5,
+          "fact": "Send event (opcode 31) that asks for soundboard sounds in a set of guilds."
+        },
+        {
+          "name": "Request Channel Info",
+          "tier": 5,
+          "fact": "Send event (opcode 43) that asks for ephemeral channel data in a guild."
+        },
+        {
+          "name": "Update Voice State",
+          "tier": 3,
+          "fact": "Send event (opcode 4) to join, move or leave a voice channel."
+        },
+        {
+          "name": "Update Presence",
+          "tier": 3,
+          "fact": "Send event (opcode 3) that updates an app's presence.",
+          "aliases": ["Status Update"]
+        },
+        {
+          "name": "Dispatch",
+          "tier": 2,
+          "fact": "Opcode 0: an event was dispatched. Every MESSAGE_CREATE and friend arrives under op 0."
+        },
+        {
+          "name": "Heartbeat ACK",
+          "aliases": ["Heartbeat Acknowledge", "Heartbeat Acknowledgement"],
+          "tier": 2,
+          "fact": "Opcode 11: Discord acknowledges a received heartbeat."
+        },
+        {
+          "name": "GUILDS",
+          "tier": 1,
+          "fact": "1 << 0. Covers guild, role, channel and thread create/update/delete events."
+        },
+        {
+          "name": "GUILD_MEMBERS",
+          "tier": 1,
+          "fact": "1 << 1. Privileged: needed for member add/update/remove events."
+        },
+        {
+          "name": "GUILD_MODERATION",
+          "aliases": ["GUILD_BANS"],
+          "tier": 3,
+          "fact": "1 << 2. Ban and audit-log events. Its old name was GUILD_BANS."
+        },
+        {
+          "name": "GUILD_EXPRESSIONS",
+          "aliases": ["GUILD_EMOJIS_AND_STICKERS", "GUILD_EMOJIS"],
+          "tier": 3,
+          "fact": "1 << 3. Emoji, sticker and soundboard updates. It used to be called GUILD_EMOJIS_AND_STICKERS."
+        },
+        {
+          "name": "GUILD_INTEGRATIONS",
+          "tier": 4,
+          "fact": "1 << 4. Guild and integration create/update/delete events."
+        },
+        {
+          "name": "GUILD_WEBHOOKS",
+          "tier": 4,
+          "fact": "1 << 5. Delivers WEBHOOKS_UPDATE."
+        },
+        {
+          "name": "GUILD_INVITES",
+          "tier": 3,
+          "fact": "1 << 6. Delivers INVITE_CREATE and INVITE_DELETE."
+        },
+        {
+          "name": "GUILD_VOICE_STATES",
+          "tier": 2,
+          "fact": "1 << 7. Delivers VOICE_STATE_UPDATE and voice channel effects."
+        },
+        {
+          "name": "GUILD_PRESENCES",
+          "tier": 2,
+          "fact": "1 << 8. Privileged: delivers PRESENCE_UPDATE."
+        },
+        {
+          "name": "GUILD_MESSAGES",
+          "tier": 1,
+          "fact": "1 << 9. Message create/update/delete in guilds."
+        },
+        {
+          "name": "GUILD_MESSAGE_REACTIONS",
+          "tier": 2,
+          "fact": "1 << 10. Reaction add/remove events in guilds."
+        },
+        {
+          "name": "GUILD_MESSAGE_TYPING",
+          "tier": 3,
+          "fact": "1 << 11. Delivers TYPING_START in guilds."
+        },
+        {
+          "name": "DIRECT_MESSAGES",
+          "tier": 2,
+          "fact": "1 << 12. Message events in DMs."
+        },
+        {
+          "name": "DIRECT_MESSAGE_REACTIONS",
+          "tier": 3,
+          "fact": "1 << 13. Reaction events in DMs."
+        },
+        {
+          "name": "DIRECT_MESSAGE_TYPING",
+          "tier": 4,
+          "fact": "1 << 14. Typing events in DMs."
+        },
+        {
+          "name": "MESSAGE_CONTENT",
+          "tier": 1,
+          "fact": "1 << 15. Privileged since September 1, 2022 for verified apps; without it, content fields come back empty."
+        },
+        {
+          "name": "GUILD_SCHEDULED_EVENTS",
+          "tier": 4,
+          "fact": "1 << 16. Scheduled event create/update/delete and user add/remove."
+        },
+        {
+          "name": "AUTO_MODERATION_CONFIGURATION",
+          "tier": 5,
+          "fact": "1 << 20. AutoMod rule create/update/delete. The official docs skip bits 17–19 before it."
+        },
+        {
+          "name": "AUTO_MODERATION_EXECUTION",
+          "tier": 5,
+          "fact": "1 << 21. Delivers AUTO_MODERATION_ACTION_EXECUTION."
+        },
+        {
+          "name": "GUILD_MESSAGE_POLLS",
+          "tier": 5,
+          "fact": "1 << 24. Poll vote add/remove in guilds; the official docs skip bits 22–23 before it."
+        },
+        {
+          "name": "DIRECT_MESSAGE_POLLS",
+          "tier": 5,
+          "fact": "1 << 25. Poll vote add/remove in DMs, the highest intent bit in Discord's official docs."
+        },
+        {
+          "name": "GUILD_EMBEDDED_ACTIVITIES",
+          "tier": 5,
+          "fact": "Intent 1 << 17, missing from the official docs. Delivers EMBEDDED_ACTIVITY_UPDATE_V2 for activities in guilds."
+        },
+        {
+          "name": "PRIVATE_CHANNELS",
+          "tier": 5,
+          "fact": "Intent 1 << 18, missing from the official docs. DM and group DM channel and recipient events; bots can't use it."
+        },
+        {
+          "name": "CALLS",
+          "tier": 5,
+          "fact": "Intent 1 << 19, missing from the official docs. Call create/update/delete and audio settings events; bots can't use it, OAuth2 contexts only."
+        },
+        {
+          "name": "USER_RELATIONSHIPS",
+          "tier": 5,
+          "fact": "Intent 1 << 22, missing from the official docs. Relationship and game relationship events; bots can't use it."
+        },
+        {
+          "name": "USER_PRESENCE",
+          "tier": 5,
+          "fact": "Intent 1 << 23, missing from the official docs. Delivers PRESENCE_UPDATE; bots can't use it."
+        },
+        {
+          "name": "DIRECT_EMBEDDED_ACTIVITIES",
+          "tier": 5,
+          "fact": "Intent 1 << 26, missing from the official docs. Also delivers EMBEDDED_ACTIVITY_UPDATE_V2, for direct activities."
+        },
+        {
+          "name": "LOBBIES",
+          "tier": 5,
+          "fact": "Intent 1 << 27, missing from the official docs. Lobby, lobby member, lobby message and lobby voice events; OAuth2 contexts only."
+        },
+        {
+          "name": "LOBBY_DELETE",
+          "tier": 5,
+          "fact": "Intent 1 << 28, missing from the official docs. Its only event is LOBBY_DELETE; OAuth2 contexts only."
+        },
+        {
+          "name": "QoS Heartbeat",
+          "tier": 4,
+          "fact": "Send event: Maintain an active Gateway connection with QoS metrics."
+        },
+        {
+          "name": "Update Time Spent Session ID",
+          "tier": 5,
+          "fact": "Send event: Track the time spent in the current session."
+        },
+        {
+          "name": "Ping Voice Server",
+          "tier": 5,
+          "fact": "Send event: Ping the Discord voice servers.",
+          "aliases": ["Voice Server Ping"]
+        },
+        {
+          "name": "Create Stream",
+          "tier": 4,
+          "fact": "Send event: Create a stream for the client (Go Live)."
+        },
+        {
+          "name": "Watch Stream",
+          "tier": 4,
+          "fact": "Send event: Watch a user's stream.",
+          "aliases": ["Stream Watch"]
+        },
+        {
+          "name": "Set Stream Paused",
+          "tier": 5,
+          "fact": "Send event: Pause/resume a client stream.",
+          "aliases": ["Stream Set Paused"]
+        },
+        {
+          "name": "Delete Stream",
+          "tier": 5,
+          "fact": "Send event: End a client stream."
+        },
+        {
+          "name": "Ping Stream Server",
+          "tier": 5,
+          "fact": "Send event: Ping a user's stream voice server.",
+          "aliases": ["Stream Ping"]
+        },
+        {
+          "name": "Update Lobby Voice States",
+          "tier": 5,
+          "fact": "Send event: Update voice states for multiple lobbies.",
+          "aliases": ["Lobby Voice States"]
+        },
+        {
+          "name": "Ping Lobby Voice Server",
+          "tier": 5,
+          "fact": "Send event: Ping a lobby's voice server.",
+          "aliases": ["Lobby Voice Server Ping"]
+        },
+        {
+          "name": "Request Call Connect",
+          "tier": 5,
+          "fact": "Send event: Request a private channels's pre-existing call information.",
+          "aliases": ["Call Connect"]
+        },
+        {
+          "name": "Update Guild Subscriptions",
+          "tier": 4,
+          "fact": "Send event: Update subscriptions for a guild.",
+          "aliases": ["Guild Subscriptions"]
+        },
+        {
+          "name": "Request Forum Unreads",
+          "tier": 5,
+          "fact": "Send event: Request thread-only channel unread counts."
+        },
+        {
+          "name": "Remote Command",
+          "tier": 4,
+          "fact": "Send event: Send a message to another Gateway session."
+        },
+        {
+          "name": "Get Deleted Entity IDs Not Matching Hash",
+          "tier": 5,
+          "fact": "Send event: Request deleted entity IDs not matching a given hash for a guild.",
+          "aliases": ["Request Deleted Entity IDs"]
+        },
+        {
+          "name": "Create Speed Test",
+          "tier": 5,
+          "fact": "Send event: Create or update an RTC speed test for the client."
+        },
+        {
+          "name": "Delete Speed Test",
+          "tier": 5,
+          "fact": "Send event: Delete the client's RTC speed test."
+        },
+        {
+          "name": "Request Last Messages",
+          "tier": 5,
+          "fact": "Send event: Request last messages for a guild's channels."
+        },
+        {
+          "name": "Search Recent Members",
+          "tier": 5,
+          "fact": "Send event: Request recently-joined members for a guild."
+        },
+        {
+          "name": "Resync Guild Channels",
+          "tier": 5,
+          "fact": "Send event: Requests channel(s) for a guild.",
+          "aliases": ["Guild Channels Resync"]
+        },
+        {
+          "name": "Request Channel Statuses",
+          "tier": 5,
+          "fact": "Send event: Request voice channel statuses for a guild."
+        },
+        {
+          "name": "Request Channel Member Count",
+          "tier": 5,
+          "fact": "Send event: Request the number of members that can view a channel."
+        },
+        {
+          "name": "Ready Supplemental",
+          "tier": 4,
+          "fact": "Dispatch event: Supplemental information for the initial state, not critical to beginning use of the platform."
+        },
+        {
+          "name": "Activity Invite Create",
+          "tier": 5,
+          "fact": "Dispatch event: Activity invite was created."
+        },
+        {
+          "name": "Auth Session Change",
+          "tier": 5,
+          "fact": "Dispatch event: Current session's associated auth session ID changed."
+        },
+        {
+          "name": "Authenticator Create",
+          "tier": 5,
+          "fact": "Dispatch event: WebAuthn authenticator was created."
+        },
+        {
+          "name": "Authenticator Update",
+          "tier": 5,
+          "fact": "Dispatch event: WebAuthn authenticator was updated."
+        },
+        {
+          "name": "Authenticator Delete",
+          "tier": 5,
+          "fact": "Dispatch event: WebAuthn authenticator was deleted."
+        },
+        {
+          "name": "Auto Moderation Mention Raid Detection",
+          "tier": 5,
+          "fact": "Dispatch event: AutoMod mention raid incident was detected."
+        },
+        {
+          "name": "Billing Popup Bridge Callback",
+          "tier": 6,
+          "fact": "Dispatch event: Billing popup bridge callback was received."
+        },
+        {
+          "name": "Call Create",
+          "tier": 4,
+          "fact": "Dispatch event: Private channel call was created."
+        },
+        {
+          "name": "Call Update",
+          "tier": 5,
+          "fact": "Dispatch event: Private channel call was updated."
+        },
+        {
+          "name": "Call Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Private channel call was deleted."
+        },
+        {
+          "name": "Channel Sync",
+          "tier": 5,
+          "fact": "Dispatch event: Response to Resync Guild Channels."
+        },
+        {
+          "name": "Channel Update Partial",
+          "tier": 5,
+          "fact": "Dispatch event: Channel was partially updated."
+        },
+        {
+          "name": "Channel Statuses",
+          "tier": 5,
+          "fact": "Dispatch event: Response to Request Channel Statuses."
+        },
+        {
+          "name": "Channel Member Count Update",
+          "tier": 5,
+          "fact": "Dispatch event: Response to Request Channel Member Count."
+        },
+        {
+          "name": "Channel Unread Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild channel unread state was updated."
+        },
+        {
+          "name": "Channel Pins Ack",
+          "tier": 5,
+          "fact": "Dispatch event: Channel pins read state was updated."
+        },
+        {
+          "name": "Channel Recipient Add",
+          "tier": 4,
+          "fact": "Dispatch event: User joined a group DM channel."
+        },
+        {
+          "name": "Channel Recipient Remove",
+          "tier": 5,
+          "fact": "Dispatch event: User was removed from a group DM channel."
+        },
+        {
+          "name": "Console Command Update",
+          "tier": 5,
+          "fact": "Dispatch event: Console command was updated."
+        },
+        {
+          "name": "Conversation Summary Update",
+          "tier": 5,
+          "fact": "Dispatch event: Conversation summaries were updated for a text channel."
+        },
+        {
+          "name": "Creator Monetization Restrictions Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild creator monetization restrictions were updated."
+        },
+        {
+          "name": "Deleted Entity IDs",
+          "tier": 5,
+          "fact": "Dispatch event: Response to Get Deleted Entity IDs Not Matching Hash."
+        },
+        {
+          "name": "DM Settings Upsell Show",
+          "tier": 6,
+          "fact": "Dispatch event: DM privacy settings upsell modal was triggered."
+        },
+        {
+          "name": "Embedded Activity Update V2",
+          "tier": 5,
+          "fact": "Dispatch event: Embedded activity was created, updated, or deleted."
+        },
+        {
+          "name": "Experiment Session Override Create",
+          "tier": 5,
+          "fact": "Dispatch event: Apex experiment override was created."
+        },
+        {
+          "name": "Experiment Session Override Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Apex experiment override was deleted."
+        },
+        {
+          "name": "Friend Suggestion Create",
+          "tier": 5,
+          "fact": "Dispatch event: Friend suggestion was created."
+        },
+        {
+          "name": "Friend Suggestion Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Friend suggestion was deleted."
+        },
+        {
+          "name": "Game Server Create",
+          "tier": 5,
+          "fact": "Dispatch event: Guild game server was created."
+        },
+        {
+          "name": "Game Server Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild game server was updated."
+        },
+        {
+          "name": "Game Server Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Guild game server was deleted."
+        },
+        {
+          "name": "Gift Code Create",
+          "tier": 5,
+          "fact": "Dispatch event: Gift code was created."
+        },
+        {
+          "name": "Gift Code Update",
+          "tier": 5,
+          "fact": "Dispatch event: Gift code was updated."
+        },
+        {
+          "name": "Guild Application Command Index Update",
+          "tier": 5,
+          "fact": "Dispatch event: Application command index was updated for a guild."
+        },
+        {
+          "name": "Guild Applied Boosts Update",
+          "tier": 5,
+          "fact": "Dispatch event: Premium guild subscription was created or updated."
+        },
+        {
+          "name": "Guild Bulk Ban Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild finished processing a bulk-ban operation performed by the user."
+        },
+        {
+          "name": "Guild Directory Entry Create",
+          "tier": 5,
+          "fact": "Dispatch event: Guild directory entry was created."
+        },
+        {
+          "name": "Guild Directory Entry Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild directory entry was updated."
+        },
+        {
+          "name": "Guild Directory Entry Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Guild directory entry was deleted."
+        },
+        {
+          "name": "Guild Feature Ack",
+          "tier": 5,
+          "fact": "Dispatch event: Guild feature read state was updated."
+        },
+        {
+          "name": "Guild Join Request Create",
+          "tier": 5,
+          "fact": "Dispatch event: Guild join request was created."
+        },
+        {
+          "name": "Guild Join Request Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild join request was updated."
+        },
+        {
+          "name": "Guild Join Request Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Guild join request was deleted."
+        },
+        {
+          "name": "Guild Official Game Applications Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild game applications were updated."
+        },
+        {
+          "name": "Guild Powerup Entitlements Create",
+          "tier": 5,
+          "fact": "Dispatch event: Guild powerups were added."
+        },
+        {
+          "name": "Guild Powerup Entitlements Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Guild powerups were removed."
+        },
+        {
+          "name": "Guild Scheduled Event Exception Create",
+          "tier": 5,
+          "fact": "Dispatch event: Guild scheduled event exception was created."
+        },
+        {
+          "name": "Guild Scheduled Event Exception Update",
+          "tier": 5,
+          "fact": "Dispatch event: Guild scheduled event exception was updated."
+        },
+        {
+          "name": "Guild Scheduled Event Exception Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Guild scheduled event exception was deleted."
+        },
+        {
+          "name": "Guild Scheduled Event Exceptions Delete",
+          "tier": 5,
+          "fact": "Dispatch event: All guild scheduled event exceptions were deleted."
+        },
+        {
+          "name": "Interaction Failure",
+          "tier": 5,
+          "fact": "Dispatch event: Interaction failed."
+        },
+        {
+          "name": "Interaction Success",
+          "tier": 5,
+          "fact": "Dispatch event: Interaction succeeded."
+        },
+        {
+          "name": "Application Command Autocomplete Response",
+          "tier": 5,
+          "fact": "Dispatch event: Application responded to autocomplete interaction."
+        },
+        {
+          "name": "Interaction Modal Create",
+          "tier": 5,
+          "fact": "Dispatch event: Application responded with a modal."
+        },
+        {
+          "name": "Interaction IFrame Modal Create",
+          "tier": 5,
+          "fact": "Dispatch event: Application responded with an iframe modal."
+        },
+        {
+          "name": "Social Layer SKU Purchase Eligibility Response",
+          "tier": 5,
+          "fact": "Dispatch event: Application responded to social layer SKU purchase eligibility interaction."
+        },
+        {
+          "name": "Message Ack",
+          "tier": 4,
+          "fact": "Dispatch event: Channel read state was updated."
+        },
+        {
+          "name": "Message Reaction Add Many",
+          "tier": 5,
+          "fact": "Dispatch event: Many users reacted to a message."
+        },
+        {
+          "name": "Reaction Notification Sent",
+          "tier": 5,
+          "fact": "Dispatch event: User reacted to a message authored by the current user."
+        },
+        {
+          "name": "Recent Mention Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Recent message that mentioned the current user was acknowledged."
+        },
+        {
+          "name": "Last Messages",
+          "tier": 5,
+          "fact": "Dispatch event: Response to Request Last Messages."
+        },
+        {
+          "name": "Notification Center Item Create",
+          "tier": 5,
+          "fact": "Dispatch event: Notification center item was created."
+        },
+        {
+          "name": "Notification Center Item Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Notification center item was deleted."
+        },
+        {
+          "name": "Notification Center Items Ack",
+          "tier": 5,
+          "fact": "Dispatch event: Notification center item was acknowledged."
+        },
+        {
+          "name": "Notification Center Item Completed",
+          "tier": 5,
+          "fact": "Dispatch event: Notification center item of a certain action type was completed."
+        },
+        {
+          "name": "Notification Settings Update",
+          "tier": 5,
+          "fact": "Dispatch event: User notification settings were updated."
+        },
+        {
+          "name": "OAuth2 Token Create",
+          "tier": 5,
+          "fact": "Dispatch event: OAuth2 authorization was created."
+        },
+        {
+          "name": "OAuth2 Token Delete",
+          "tier": 5,
+          "fact": "Dispatch event: OAuth2 authorization was deleted."
+        },
+        {
+          "name": "OAuth2 Token Revoke",
+          "tier": 5,
+          "fact": "Dispatch event: OAuth2 token was revoked."
+        },
+        {
+          "name": "Payment Update",
+          "tier": 5,
+          "fact": "Dispatch event: User had a payment updated."
+        },
+        {
+          "name": "Quests User Status Update",
+          "tier": 5,
+          "fact": "Dispatch event: User status in a quest was updated."
+        },
+        {
+          "name": "Quests User Completion Update",
+          "tier": 5,
+          "fact": "Dispatch event: User quest completion eligibility was updated."
+        },
+        {
+          "name": "Relationship Add",
+          "tier": 4,
+          "fact": "Dispatch event: User had a relationship added."
+        },
+        {
+          "name": "Relationship Update",
+          "tier": 5,
+          "fact": "Dispatch event: User had a relationship updated."
+        },
+        {
+          "name": "Relationship Remove",
+          "tier": 4,
+          "fact": "Dispatch event: User had a relationship removed."
+        },
+        {
+          "name": "Game Invite Create",
+          "tier": 5,
+          "fact": "Dispatch event: User had a game invite received."
+        },
+        {
+          "name": "Game Invite Delete",
+          "tier": 5,
+          "fact": "Dispatch event: User had a game invite deleted."
+        },
+        {
+          "name": "Game Invite Delete Many",
+          "tier": 5,
+          "fact": "Dispatch event: User had some game invites deleted."
+        },
+        {
+          "name": "Game Relationship Add",
+          "tier": 5,
+          "fact": "Dispatch event: User had a game relationship added."
+        },
+        {
+          "name": "Game Relationship Remove",
+          "tier": 5,
+          "fact": "Dispatch event: User had a game relationship removed."
+        },
+        {
+          "name": "Lobby Create",
+          "tier": 5,
+          "fact": "Dispatch event: Lobby was created."
+        },
+        {
+          "name": "Lobby Update",
+          "tier": 5,
+          "fact": "Dispatch event: Lobby was updated."
+        },
+        {
+          "name": "Lobby Member Add",
+          "tier": 5,
+          "fact": "Dispatch event: User was added to a lobby."
+        },
+        {
+          "name": "Lobby Member Update",
+          "tier": 5,
+          "fact": "Dispatch event: Lobby member was updated."
+        },
+        {
+          "name": "Lobby Member Remove",
+          "tier": 5,
+          "fact": "Dispatch event: User was removed from a lobby."
+        },
+        {
+          "name": "Lobby Message Create",
+          "tier": 5,
+          "fact": "Dispatch event: Message was created in a lobby."
+        },
+        {
+          "name": "Lobby Message Update",
+          "tier": 5,
+          "fact": "Dispatch event: Message was updated in a lobby."
+        },
+        {
+          "name": "Lobby Message Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Message was deleted in a lobby."
+        },
+        {
+          "name": "Lobby Voice State Update",
+          "tier": 5,
+          "fact": "Dispatch event: User joined, left, or moved lobbies."
+        },
+        {
+          "name": "Lobby Voice Server Update",
+          "tier": 5,
+          "fact": "Dispatch event: Lobby voice connection server was updated."
+        },
+        {
+          "name": "Passive Update V1",
+          "tier": 6,
+          "fact": "Dispatch event: Guild channel unreads and voice state were updated."
+        },
+        {
+          "name": "Passive Update V2",
+          "tier": 5,
+          "fact": "Dispatch event: Guild channel unreads and voice state were updated."
+        },
+        {
+          "name": "Saved Message Create",
+          "tier": 5,
+          "fact": "Dispatch event: Message was bookmarked."
+        },
+        {
+          "name": "Saved Message Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Bookmarked message was deleted."
+        },
+        {
+          "name": "Sessions Replace",
+          "tier": 4,
+          "fact": "Dispatch event: User session list was updated."
+        },
+        {
+          "name": "Stream Create",
+          "tier": 5,
+          "fact": "Dispatch event: Stream was created."
+        },
+        {
+          "name": "Stream Server Update",
+          "tier": 5,
+          "fact": "Dispatch event: Stream server was updated."
+        },
+        {
+          "name": "Stream Update",
+          "tier": 5,
+          "fact": "Dispatch event: Stream was updated."
+        },
+        {
+          "name": "Stream Delete",
+          "tier": 5,
+          "fact": "Dispatch event: Stream was deleted."
+        },
+        {
+          "name": "Speed Test Create",
+          "tier": 5,
+          "fact": "Dispatch event: RTC speed test was created."
+        },
+        {
+          "name": "Speed Test Server Update",
+          "tier": 5,
+          "fact": "Dispatch event: RTC speed test server was updated."
+        },
+        {
+          "name": "Speed Test Update",
+          "tier": 5,
+          "fact": "Dispatch event: RTC speed test was updated."
+        },
+        {
+          "name": "Speed Test Delete",
+          "tier": 5,
+          "fact": "Dispatch event: RTC speed test was deleted."
+        },
+        {
+          "name": "User Application Update",
+          "tier": 5,
+          "fact": "Dispatch event: User installed an application or an application was updated."
+        },
+        {
+          "name": "User Application Remove",
+          "tier": 5,
+          "fact": "Dispatch event: User uninstalled an application."
+        },
+        {
+          "name": "User Application Identity Update",
+          "tier": 5,
+          "fact": "Dispatch event: Application identity is updated for the current user."
+        },
+        {
+          "name": "User Application Identity Remove",
+          "tier": 5,
+          "fact": "Dispatch event: Application identity is removed for the current user."
+        },
+        {
+          "name": "User Connections Update",
+          "tier": 5,
+          "fact": "Dispatch event: User connection was created, updated, or deleted."
+        },
+        {
+          "name": "User Guild Settings Update",
+          "tier": 5,
+          "fact": "Dispatch event: User guild settings were updated."
+        },
+        {
+          "name": "User Merge Operation Completed",
+          "tier": 5,
+          "fact": "Dispatch event: User has been merged with a provisional account."
+        },
+        {
+          "name": "User Non Channel Ack",
+          "tier": 5,
+          "fact": "Dispatch event: User feature read state was updated."
+        },
+        {
+          "name": "User Note Update",
+          "tier": 5,
+          "fact": "Dispatch event: User note was updated."
+        },
+        {
+          "name": "User Payment Browser Checkout Done",
+          "tier": 5,
+          "fact": "Dispatch event: User finished checking out a purchase in-browser."
+        },
+        {
+          "name": "User Payment Client Add",
+          "tier": 5,
+          "fact": "Dispatch event: User had a payment client authorized."
+        },
+        {
+          "name": "User Payment Sources Update",
+          "tier": 5,
+          "fact": "Dispatch event: User payment sources were updated."
+        },
+        {
+          "name": "User Subscriptions Update",
+          "tier": 5,
+          "fact": "Dispatch event: User subscriptions were updated."
+        },
+        {
+          "name": "User Premium Guild Subscription Slot Create",
+          "tier": 5,
+          "fact": "Dispatch event: User premium guild subscription slot was created."
+        },
+        {
+          "name": "User Premium Guild Subscription Slot Update",
+          "tier": 5,
+          "fact": "Dispatch event: User premium guild subscription slot was updated."
+        },
+        {
+          "name": "User Premium Guild Subscription Slot Delete",
+          "tier": 5,
+          "fact": "Dispatch event: User premium guild subscription slot was deleted."
+        },
+        {
+          "name": "User Required Action Update",
+          "tier": 5,
+          "fact": "Dispatch event: User's required action was updated."
+        },
+        {
+          "name": "User Settings Update",
+          "tier": 4,
+          "fact": "Dispatch event: User settings were updated."
+        },
+        {
+          "name": "Audio Settings Update",
+          "tier": 5,
+          "fact": "Dispatch event: Audio settings were updated."
+        },
+        {
+          "name": "Virtual Currency Balance Update",
+          "tier": 5,
+          "fact": "Dispatch event: User's Orbs balance was updated."
+        },
+        {
+          "name": "Guild Sync",
+          "tier": 6,
+          "fact": "Gateway opcode 12: once requested all members and presences for guilds; now removed."
+        },
+        {
+          "name": "Lobby Connect",
+          "tier": 5,
+          "fact": "Gateway opcode 15: once joined a lobby; now removed."
+        },
+        {
+          "name": "Lobby Disconnect",
+          "tier": 5,
+          "fact": "Gateway opcode 16: once left a lobby; now removed."
+        },
+        {
+          "name": "LFG Subscriptions",
+          "tier": 6,
+          "fact": "Gateway opcode 23: once updated subscriptions for an LFG lobby; now removed."
+        },
+        {
+          "name": "Request Guild Application Commands",
+          "tier": 5,
+          "fact": "Gateway opcode 24: once requested a guild's application commands; now removed."
+        },
+        {
+          "name": "Embedded Activity Create",
+          "tier": 5,
+          "fact": "Gateway opcode 25: once launched an activity in a voice channel or call; now removed."
+        },
+        {
+          "name": "Embedded Activity Delete",
+          "tier": 5,
+          "fact": "Gateway opcode 26: once stopped an activity; now removed."
+        },
+        {
+          "name": "Embedded Activity Update",
+          "tier": 5,
+          "fact": "Gateway opcode 27: once updated an activity; now removed."
+        },
+        {
+          "name": "Guild Subscriptions Bulk",
+          "tier": 4,
+          "fact": "Gateway opcode 37: updates subscriptions for several guilds at once."
+        }
+      ]
+    },
+    {
+      "id": "component-type",
+      "prompt": "Name an entry in one of the Discord API's type lists",
+      "hint": "Kinds of chat spaces, message and modal parts, or slash command inputs",
+      "answers": [
+        {
+          "name": "GUILD_TEXT",
+          "aliases": ["Text Channel", "Text"],
+          "tier": 1,
+          "fact": "Type 0: a text channel in a server."
+        },
+        {
+          "name": "DM",
+          "aliases": ["Direct Message"],
+          "tier": 1,
+          "fact": "Type 1: a direct message between users."
+        },
+        {
+          "name": "GUILD_VOICE",
+          "aliases": ["Voice Channel", "Voice"],
+          "tier": 1,
+          "fact": "Type 2: a voice channel in a server."
+        },
+        {
+          "name": "GROUP_DM",
+          "aliases": ["Group Direct Message", "Group"],
+          "tier": 2,
+          "fact": "Type 3: a direct message between several users."
+        },
+        {
+          "name": "GUILD_CATEGORY",
+          "aliases": ["Category"],
+          "tier": 2,
+          "fact": "Type 4: an organizational category holding up to 50 channels."
+        },
+        {
+          "name": "GUILD_ANNOUNCEMENT",
+          "aliases": ["GUILD_NEWS", "Announcement Channel", "News Channel", "Announcement", "News"],
+          "tier": 2,
+          "fact": "Type 5: a channel others can follow and crosspost into their own server; once called GUILD_NEWS."
+        },
+        {
+          "name": "ANNOUNCEMENT_THREAD",
+          "aliases": ["News Thread", "GUILD_NEWS_THREAD"],
+          "tier": 4,
+          "fact": "Type 10: a temporary sub-channel inside an announcement channel. Types 6–9 are skipped."
+        },
+        {
+          "name": "PUBLIC_THREAD",
+          "aliases": ["Thread"],
+          "tier": 2,
+          "fact": "Type 11: a thread in a text or forum channel."
+        },
+        {
+          "name": "PRIVATE_THREAD",
+          "tier": 3,
+          "fact": "Type 12: a thread visible only to people invited or with MANAGE_THREADS."
+        },
+        {
+          "name": "GUILD_STAGE_VOICE",
+          "aliases": ["Stage", "Stage Channel"],
+          "tier": 3,
+          "fact": "Type 13: a voice channel for hosting events with an audience."
+        },
+        {
+          "name": "GUILD_DIRECTORY",
+          "aliases": ["Directory"],
+          "tier": 4,
+          "fact": "Type 14: the channel inside a Student Hub that lists servers."
+        },
+        {
+          "name": "GUILD_FORUM",
+          "aliases": ["Forum", "Forum Channel"],
+          "tier": 2,
+          "fact": "Type 15: a channel that can only contain threads; forums launched in 2022."
+        },
+        {
+          "name": "GUILD_MEDIA",
+          "aliases": ["Media Channel", "Media"],
+          "tier": 4,
+          "fact": "Type 16: like a forum but for media posts, added in 2023."
+        },
+        {
+          "name": "Action Row",
+          "aliases": ["Row"],
+          "tier": 2,
+          "fact": "Type 1. Layout container that holds a row of interactive components."
+        },
+        {
+          "name": "Button",
+          "tier": 1,
+          "fact": "Type 2. The first message component, shipped May 26, 2021 along with Action Rows."
+        },
+        {
+          "name": "String Select",
+          "aliases": ["Select Menu", "Dropdown", "String Select Menu"],
+          "tier": 2,
+          "fact": "Type 3. Select menu of text options; it was just \"Select Menu\" until more select types arrived in October 2022."
+        },
+        {
+          "name": "Text Input",
+          "aliases": ["Text Box", "Textbox"],
+          "tier": 2,
+          "fact": "Type 4. Text field for modals, which arrived in February 2022."
+        },
+        {
+          "name": "User Select",
+          "aliases": ["User Select Menu"],
+          "tier": 3,
+          "fact": "Type 5. Select menu for users, one of the selects added October 13, 2022."
+        },
+        {
+          "name": "Role Select",
+          "aliases": ["Role Select Menu"],
+          "tier": 3,
+          "fact": "Type 6. Select menu for roles, added October 13, 2022."
+        },
+        {
+          "name": "Mentionable Select",
+          "aliases": ["Mentionable Select Menu"],
+          "tier": 3,
+          "fact": "Type 7. Select menu for users and roles together."
+        },
+        {
+          "name": "Channel Select",
+          "aliases": ["Channel Select Menu"],
+          "tier": 3,
+          "fact": "Type 8. Select menu for channels, added October 13, 2022."
+        },
+        {
+          "name": "Section",
+          "tier": 3,
+          "fact": "Type 9. Components V2 (April 2025): text next to an accessory such as a thumbnail or button."
+        },
+        {
+          "name": "Text Display",
+          "tier": 3,
+          "fact": "Type 10. Components V2: Markdown text as a component, usable in messages and modals."
+        },
+        {
+          "name": "Thumbnail",
+          "tier": 3,
+          "fact": "Type 11. Components V2: a small image used as a Section accessory."
+        },
+        {
+          "name": "Media Gallery",
+          "aliases": ["Gallery"],
+          "tier": 3,
+          "fact": "Type 12. Components V2: displays images and other media in a grid."
+        },
+        {
+          "name": "File",
+          "tier": 4,
+          "fact": "Type 13. Components V2: displays an attached file."
+        },
+        {
+          "name": "Separator",
+          "aliases": ["Divider"],
+          "tier": 3,
+          "fact": "Type 14. Components V2: adds vertical padding, with an optional divider line."
+        },
+        {
+          "name": "Container",
+          "tier": 3,
+          "fact": "Type 17. Components V2: visually groups components, like an embed with an accent color. Type numbers skip 15 and 16."
+        },
+        {
+          "name": "Label",
+          "tier": 4,
+          "fact": "Type 18. Modal-only layout that adds a label and description to a component (August 2025)."
+        },
+        {
+          "name": "File Upload",
+          "tier": 4,
+          "fact": "Type 19. Lets users upload files in modals (October 2025)."
+        },
+        {
+          "name": "Radio Group",
+          "aliases": ["Radio", "Radio Button"],
+          "tier": 4,
+          "fact": "Type 21. Single-choice set of options in modals, added February 12, 2026."
+        },
+        {
+          "name": "Checkbox Group",
+          "tier": 4,
+          "fact": "Type 22. Multi-select group of checkboxes in modals, added February 2026."
+        },
+        {
+          "name": "Checkbox",
+          "tier": 4,
+          "fact": "Type 23. A single yes/no checkbox in a modal, added February 2026."
+        },
+        {
+          "name": "Collapsible",
+          "tier": 5,
+          "fact": "Type 24. Expandable group of components in messages, added December 17, 2026."
+        },
+        {
+          "name": "Overflow Menu",
+          "aliases": ["Overflow"],
+          "tier": 5,
+          "fact": "Type 25. Menu of extra actions in a message, added December 17, 2026."
+        },
+        {
+          "name": "Menu Action Item",
+          "tier": 5,
+          "fact": "Type 26. An action item inside an Overflow Menu (December 2026)."
+        },
+        {
+          "name": "Color Picker",
+          "aliases": ["Colour Picker"],
+          "tier": 5,
+          "fact": "Type 28. Color selection input in modals, added December 17, 2026."
+        },
+        {
+          "name": "SUB_COMMAND",
+          "tier": 2,
+          "fact": "Option type 1. A nested command under a top-level slash command."
+        },
+        {
+          "name": "SUB_COMMAND_GROUP",
+          "tier": 3,
+          "fact": "Option type 2. Groups subcommands, e.g. /permissions user get."
+        },
+        {
+          "name": "STRING",
+          "tier": 1,
+          "fact": "Option type 3. The most common option type: free text."
+        },
+        {
+          "name": "INTEGER",
+          "aliases": ["Int"],
+          "tier": 2,
+          "fact": "Option type 4. Any integer between -2^53+1 and 2^53-1, so it fits a JavaScript number."
+        },
+        {
+          "name": "BOOLEAN",
+          "aliases": ["Bool"],
+          "tier": 2,
+          "fact": "Option type 5. A true/false choice."
+        },
+        {
+          "name": "USER",
+          "aliases": ["Member"],
+          "tier": 2,
+          "fact": "Option type 6. Pick a user."
+        },
+        {
+          "name": "CHANNEL",
+          "tier": 2,
+          "fact": "Option type 7. Includes all channel types plus categories."
+        },
+        {
+          "name": "ROLE",
+          "tier": 2,
+          "fact": "Option type 8. Pick a role."
+        },
+        {
+          "name": "MENTIONABLE",
+          "tier": 3,
+          "fact": "Option type 9. Includes users and roles."
+        },
+        {
+          "name": "NUMBER",
+          "aliases": ["Double", "Float"],
+          "tier": 3,
+          "fact": "Option type 10. Any double between -2^53 and 2^53."
+        },
+        {
+          "name": "ATTACHMENT",
+          "tier": 3,
+          "fact": "Option type 11. Lets users upload a file; added February 8, 2022 together with modals."
+        },
+        {
+          "name": "GUILD_STORE",
+          "aliases": ["Store Channel"],
+          "tier": 4,
+          "fact": "Type 6: a channel where developers can showcase their SKUs."
+        },
+        {
+          "name": "GUILD_LFG",
+          "tier": 5,
+          "fact": "Type 7, now removed: a channel where users could match up for games."
+        },
+        {
+          "name": "LFG_GROUP_DM",
+          "tier": 6,
+          "fact": "Type 8, now removed: a group DM for a group formed in an LFG channel."
+        },
+        {
+          "name": "THREAD_ALPHA",
+          "tier": 6,
+          "fact": "Type 9, now removed: the first try at threads, never widely used."
+        },
+        {
+          "name": "LOBBY",
+          "aliases": ["Lobby Channel"],
+          "tier": 5,
+          "fact": "Type 17: a game lobby channel."
+        },
+        {
+          "name": "EPHEMERAL_DM",
+          "tier": 5,
+          "fact": "Type 18: a private channel created by the Social SDK."
+        },
+        {
+          "name": "Content Inventory Entry",
+          "tier": 5,
+          "fact": "Type 16: shows an activity feed entry; bots can't use it."
+        },
+        {
+          "name": "Checkpoint Card",
+          "tier": 5,
+          "fact": "Type 20: shows a summary of the user's checkpoint; bots can't use it."
+        }
+      ]
+    },
+    {
+      "id": "permission-flag",
+      "prompt": "Name a Discord permission flag",
+      "hint": "As written in the API's permission bitfield; spaces instead of underscores are fine",
+      "answers": [
+        {
+          "name": "CREATE_INSTANT_INVITE",
+          "aliases": ["Create Invite"],
+          "tier": 3,
+          "fact": "1 << 0. Allows creation of instant invites."
+        },
+        {
+          "name": "KICK_MEMBERS",
+          "tier": 1,
+          "fact": "1 << 1. Allows kicking members."
+        },
+        {
+          "name": "BAN_MEMBERS",
+          "tier": 1,
+          "fact": "1 << 2. Allows banning members."
+        },
+        {
+          "name": "ADMINISTRATOR",
+          "tier": 1,
+          "fact": "1 << 3. Allows all permissions and bypasses channel overwrites."
+        },
+        {
+          "name": "MANAGE_CHANNELS",
+          "tier": 1,
+          "fact": "1 << 4. Allows management and editing of channels."
+        },
+        {
+          "name": "MANAGE_GUILD",
+          "aliases": ["Manage Server"],
+          "tier": 2,
+          "fact": "1 << 5. Allows management and editing of the guild."
+        },
+        {
+          "name": "ADD_REACTIONS",
+          "tier": 2,
+          "fact": "1 << 6. Allows for adding new reactions to messages. This permission does not apply to reacting with an existing reaction on a message."
+        },
+        {
+          "name": "VIEW_AUDIT_LOG",
+          "tier": 2,
+          "fact": "1 << 7. Allows for viewing of audit logs."
+        },
+        {
+          "name": "PRIORITY_SPEAKER",
+          "tier": 3,
+          "fact": "1 << 8. Allows for using priority speaker in a voice channel."
+        },
+        {
+          "name": "STREAM",
+          "aliases": ["Video", "Go Live"],
+          "tier": 3,
+          "fact": "1 << 9. Allows the user to go live."
+        },
+        {
+          "name": "VIEW_CHANNEL",
+          "aliases": ["View Channels"],
+          "tier": 2,
+          "fact": "1 << 10. Allows guild members to view a channel, which includes reading messages in text channels and joining voice channels."
+        },
+        {
+          "name": "SEND_MESSAGES",
+          "tier": 1,
+          "fact": "1 << 11. Allows for sending messages in a channel and creating threads in a forum (does not allow sending messages in threads)."
+        },
+        {
+          "name": "SEND_TTS_MESSAGES",
+          "aliases": ["Send Text-to-Speech Messages"],
+          "tier": 3,
+          "fact": "1 << 12. Allows for sending of `/tts` messages."
+        },
+        {
+          "name": "MANAGE_MESSAGES",
+          "tier": 1,
+          "fact": "1 << 13. Allows for deletion of other users messages."
+        },
+        {
+          "name": "EMBED_LINKS",
+          "tier": 2,
+          "fact": "1 << 14. Links sent by users with this permission will be auto-embedded."
+        },
+        {
+          "name": "ATTACH_FILES",
+          "tier": 2,
+          "fact": "1 << 15. Allows for uploading images and files."
+        },
+        {
+          "name": "READ_MESSAGE_HISTORY",
+          "aliases": ["Read History"],
+          "tier": 2,
+          "fact": "1 << 16. Allows for reading of message history."
+        },
+        {
+          "name": "MENTION_EVERYONE",
+          "tier": 2,
+          "fact": "1 << 17. Allows for using the `@everyone` tag to notify all users in a channel, and the `@here` tag to notify all online users in a channel."
+        },
+        {
+          "name": "USE_EXTERNAL_EMOJIS",
+          "aliases": ["Use External Emoji"],
+          "tier": 3,
+          "fact": "1 << 18. Allows the usage of custom emojis from other servers."
+        },
+        {
+          "name": "VIEW_GUILD_INSIGHTS",
+          "aliases": ["View Server Insights"],
+          "tier": 4,
+          "fact": "1 << 19. Allows for viewing guild insights."
+        },
+        {
+          "name": "CONNECT",
+          "tier": 2,
+          "fact": "1 << 20. Allows for joining of a voice channel."
+        },
+        {
+          "name": "SPEAK",
+          "tier": 2,
+          "fact": "1 << 21. Allows for speaking in a voice channel."
+        },
+        {
+          "name": "MUTE_MEMBERS",
+          "tier": 2,
+          "fact": "1 << 22. Allows for muting members in a voice channel."
+        },
+        {
+          "name": "DEAFEN_MEMBERS",
+          "tier": 2,
+          "fact": "1 << 23. Allows for deafening of members in a voice channel."
+        },
+        {
+          "name": "MOVE_MEMBERS",
+          "tier": 2,
+          "fact": "1 << 24. Allows for moving of members between voice channels."
+        },
+        {
+          "name": "USE_VAD",
+          "aliases": ["Use Voice Activity"],
+          "tier": 3,
+          "fact": "1 << 25. Allows voice activity detection instead of push-to-talk."
+        },
+        {
+          "name": "CHANGE_NICKNAME",
+          "tier": 3,
+          "fact": "1 << 26. Allows for modification of own nickname."
+        },
+        {
+          "name": "MANAGE_NICKNAMES",
+          "tier": 2,
+          "fact": "1 << 27. Allows for modification of other users nicknames."
+        },
+        {
+          "name": "MANAGE_ROLES",
+          "tier": 1,
+          "fact": "1 << 28. Allows management and editing of roles.",
+          "aliases": ["Manage Permissions"]
+        },
+        {
+          "name": "MANAGE_WEBHOOKS",
+          "tier": 2,
+          "fact": "1 << 29. Allows management and editing of webhooks."
+        },
+        {
+          "name": "MANAGE_GUILD_EXPRESSIONS",
+          "aliases": ["MANAGE_EMOJIS_AND_STICKERS", "Manage Expressions"],
+          "tier": 3,
+          "fact": "1 << 30. Old name MANAGE_EMOJIS_AND_STICKERS; now covers soundboard sounds too."
+        },
+        {
+          "name": "USE_APPLICATION_COMMANDS",
+          "aliases": ["Use Slash Commands", "Use App Commands"],
+          "tier": 2,
+          "fact": "1 << 31. Allows members to use application commands, including slash commands and context menu commands."
+        },
+        {
+          "name": "REQUEST_TO_SPEAK",
+          "tier": 4,
+          "fact": "1 << 32. Allows for requesting to speak in stage channels."
+        },
+        {
+          "name": "MANAGE_EVENTS",
+          "tier": 3,
+          "fact": "1 << 33. Allows for editing and deleting scheduled events created by all users."
+        },
+        {
+          "name": "MANAGE_THREADS",
+          "tier": 3,
+          "fact": "1 << 34. Allows for deleting and archiving threads, and viewing all private threads."
+        },
+        {
+          "name": "CREATE_PUBLIC_THREADS",
+          "tier": 3,
+          "fact": "1 << 35. Allows for creating public and announcement threads."
+        },
+        {
+          "name": "CREATE_PRIVATE_THREADS",
+          "tier": 3,
+          "fact": "1 << 36. Allows for creating private threads."
+        },
+        {
+          "name": "USE_EXTERNAL_STICKERS",
+          "aliases": ["Use External Sticker"],
+          "tier": 3,
+          "fact": "1 << 37. Allows the usage of custom stickers from other servers."
+        },
+        {
+          "name": "SEND_MESSAGES_IN_THREADS",
+          "tier": 3,
+          "fact": "1 << 38. Allows for sending messages in threads."
+        },
+        {
+          "name": "USE_EMBEDDED_ACTIVITIES",
+          "aliases": ["Use Activities"],
+          "tier": 4,
+          "fact": "1 << 39. Allows for using Activities (applications with the `EMBEDDED` flag)."
+        },
+        {
+          "name": "MODERATE_MEMBERS",
+          "aliases": ["Timeout Members"],
+          "tier": 2,
+          "fact": "1 << 40. Allows timing out members so they cannot send or react to messages."
+        },
+        {
+          "name": "VIEW_CREATOR_MONETIZATION_ANALYTICS",
+          "aliases": ["View Server Subscription Insights"],
+          "tier": 5,
+          "fact": "1 << 41. Lets you view role subscription insights."
+        },
+        {
+          "name": "USE_SOUNDBOARD",
+          "tier": 3,
+          "fact": "1 << 42. Allows for using soundboard in a voice channel."
+        },
+        {
+          "name": "CREATE_GUILD_EXPRESSIONS",
+          "aliases": ["Create Expressions"],
+          "tier": 4,
+          "fact": "1 << 43. Created July 2023; bots need it to create emoji and stickers from February 23, 2026."
+        },
+        {
+          "name": "CREATE_EVENTS",
+          "tier": 4,
+          "fact": "1 << 44. Allows for creating scheduled events, and editing and deleting those created by the current user."
+        },
+        {
+          "name": "USE_EXTERNAL_SOUNDS",
+          "tier": 4,
+          "fact": "1 << 45. Allows the usage of custom soundboard sounds from other servers."
+        },
+        {
+          "name": "SEND_VOICE_MESSAGES",
+          "tier": 3,
+          "fact": "1 << 46. Allows sending voice messages."
+        },
+        {
+          "name": "SET_VOICE_CHANNEL_STATUS",
+          "tier": 4,
+          "fact": "1 << 48. Allows setting voice channel status."
+        },
+        {
+          "name": "SEND_POLLS",
+          "tier": 3,
+          "fact": "1 << 49. Allows sending polls."
+        },
+        {
+          "name": "USE_EXTERNAL_APPS",
+          "tier": 4,
+          "fact": "1 << 50. Allows user-installed apps to send public responses. When disabled, users will still be allowed to use their apps but the responses will be ephemeral."
+        },
+        {
+          "name": "PIN_MESSAGES",
+          "tier": 3,
+          "fact": "1 << 51. Split from MANAGE_MESSAGES on August 20, 2025; required to pin from February 23, 2026."
+        },
+        {
+          "name": "BYPASS_SLOWMODE",
+          "tier": 4,
+          "fact": "1 << 52. Split from MANAGE_MESSAGES, MANAGE_CHANNEL and MANAGE_THREADS in November 2025; enforced February 23, 2026."
+        },
+        {
+          "name": "MANAGE_OFFICIAL_MESSAGES",
+          "tier": 6,
+          "fact": "1 << 53. Lets members mark messages as official in verified guilds; not in Discord's official docs."
+        },
+        {
+          "name": "USE_CLYDE_AI",
+          "tier": 6,
+          "fact": "1 << 47. Let members talk to the Clyde AI integration; the bit is now retired."
+        }
+      ]
+    },
+    {
+      "id": "oauth2-scope",
+      "prompt": "Name a Discord OAuth2 scope",
+      "hint": "The strings an app lists when it asks a user to authorize it",
+      "answers": [
+        {
+          "name": "identify",
+          "tier": 1,
+          "fact": "Allows /users/@me without the email field, the basic scope for logging in with Discord."
+        },
+        {
+          "name": "email",
+          "tier": 2,
+          "fact": "Makes /users/@me return an email."
+        },
+        {
+          "name": "guilds",
+          "tier": 1,
+          "fact": "Allows /users/@me/guilds to return basic info about the user's guilds."
+        },
+        {
+          "name": "bot",
+          "tier": 1,
+          "fact": "Puts an OAuth2 bot in the user's selected guild."
+        },
+        {
+          "name": "applications.commands",
+          "tier": 1,
+          "fact": "Lets an app add commands to a guild; included by default with the bot scope."
+        },
+        {
+          "name": "guilds.join",
+          "tier": 2,
+          "fact": "Lets the app add the user to a guild, as long as the bot is already in it."
+        },
+        {
+          "name": "connections",
+          "tier": 2,
+          "fact": "Allows /users/@me/connections to return linked third-party accounts."
+        },
+        {
+          "name": "guilds.members.read",
+          "tier": 2,
+          "fact": "Lets the app read the user's member info in a guild."
+        },
+        {
+          "name": "webhook.incoming",
+          "tier": 3,
+          "fact": "Returns a webhook in the OAuth token response."
+        },
+        {
+          "name": "gdm.join",
+          "tier": 3,
+          "fact": "Lets the app join users to a group DM."
+        },
+        {
+          "name": "rpc",
+          "tier": 3,
+          "fact": "Controls a user's local Discord client over local RPC; approval required."
+        },
+        {
+          "name": "rpc.notifications.read",
+          "tier": 4,
+          "fact": "Receive notifications pushed to the user over local RPC."
+        },
+        {
+          "name": "rpc.voice.read",
+          "tier": 4,
+          "fact": "Read a user's voice settings over local RPC."
+        },
+        {
+          "name": "rpc.voice.write",
+          "tier": 4,
+          "fact": "Update a user's voice settings over local RPC."
+        },
+        {
+          "name": "rpc.activities.write",
+          "tier": 4,
+          "fact": "Update a user's activity over local RPC."
+        },
+        {
+          "name": "messages.read",
+          "tier": 3,
+          "fact": "Local RPC: read messages from all client channels (not just ones the app created)."
+        },
+        {
+          "name": "role_connections.write",
+          "tier": 3,
+          "fact": "Updates a user's connection metadata for Linked Roles; not allowed with the Implicit grant."
+        },
+        {
+          "name": "activities.read",
+          "tier": 4,
+          "fact": "Fetch a user's \"Now Playing/Recently Played\" list; not currently available for apps."
+        },
+        {
+          "name": "activities.write",
+          "tier": 4,
+          "fact": "Update a user's activity; not currently available for apps."
+        },
+        {
+          "name": "applications.builds.read",
+          "tier": 4,
+          "fact": "Read build data for a user's applications."
+        },
+        {
+          "name": "applications.builds.upload",
+          "tier": 4,
+          "fact": "Upload builds for a user's applications; approved partners only."
+        },
+        {
+          "name": "applications.commands.update",
+          "tier": 3,
+          "fact": "Lets the app update its commands with a Bearer token (client credentials grant)."
+        },
+        {
+          "name": "applications.commands.permissions.update",
+          "tier": 4,
+          "fact": "Lets the app update permissions for its commands in a guild the user can manage."
+        },
+        {
+          "name": "applications.entitlements",
+          "tier": 4,
+          "fact": "Read entitlements for a user's applications."
+        },
+        {
+          "name": "applications.store.update",
+          "tier": 4,
+          "fact": "Read and update store data (SKUs, store listings, achievements) for a user's applications."
+        },
+        {
+          "name": "dm_channels.read",
+          "tier": 4,
+          "fact": "See info about the user's DMs and group DMs; approval required."
+        },
+        {
+          "name": "identify.premium",
+          "tier": 4,
+          "fact": "Approved partners only; since May 2026 premium_type returns 0 without it."
+        },
+        {
+          "name": "relationships.read",
+          "tier": 4,
+          "fact": "Access a user's friends list, pending requests and blocks; approval required."
+        },
+        {
+          "name": "voice",
+          "tier": 4,
+          "fact": "Connect to voice on the user's behalf; approval required."
+        },
+        {
+          "name": "sdk.social_layer",
+          "tier": 4,
+          "fact": "Discord Social SDK scope; since November 2026, game friends carry over only if a friend authorized it."
+        },
+        {
+          "name": "sdk.social_layer_presence",
+          "tier": 4,
+          "fact": "Discord Social SDK scope, the presence variant of sdk.social_layer."
+        },
+        {
+          "name": "openid",
+          "tier": 3,
+          "fact": "One of the two default scopes the Social SDK asks for, next to sdk.social_layer_presence."
+        },
+        {
+          "name": "account.global_name.update",
+          "tier": 5,
+          "fact": "Lets an app update the user's global display name; not public."
+        },
+        {
+          "name": "activities.invites.write",
+          "tier": 5,
+          "fact": "Lets an app send activity invites; part of the Social SDK presence bundle."
+        },
+        {
+          "name": "application_identities.write",
+          "tier": 5,
+          "fact": "Lets an app manage application identities; part of the Social SDK presence bundle."
+        },
+        {
+          "name": "dm_channels.messages.read",
+          "tier": 5,
+          "fact": "Lets an app read messages in the user's DMs and group DMs; not public."
+        },
+        {
+          "name": "dm_channels.messages.write",
+          "tier": 5,
+          "fact": "Lets an app send messages to the user's DMs; not public."
+        },
+        {
+          "name": "gateway.connect",
+          "tier": 5,
+          "fact": "Lets an app connect to the Gateway on the user's behalf; needs identify too."
+        },
+        {
+          "name": "guilds.channels.read",
+          "tier": 5,
+          "fact": "Lets an app read the channels in the user's guilds; not public."
+        },
+        {
+          "name": "lobbies.write",
+          "tier": 5,
+          "fact": "Lets an app manage lobbies; included in sdk.social_layer."
+        },
+        {
+          "name": "payment_sources.country_code",
+          "tier": 6,
+          "fact": "Lets an app read the user's country code; not public."
+        },
+        {
+          "name": "presences.read",
+          "tier": 5,
+          "fact": "Lets an app read user presence; not public."
+        },
+        {
+          "name": "presences.write",
+          "tier": 5,
+          "fact": "Lets an app update user presence; not public."
+        },
+        {
+          "name": "relationships.write",
+          "tier": 5,
+          "fact": "Lets an app manage the user's relationships; part of the Social SDK presence bundle."
+        },
+        {
+          "name": "rpc.api",
+          "tier": 6,
+          "fact": "Once let an app call the REST API on the user's behalf over RPC; now removed."
+        },
+        {
+          "name": "rpc.screenshare.read",
+          "tier": 5,
+          "fact": "Over RPC, read the user's screenshare status."
+        },
+        {
+          "name": "rpc.screenshare.write",
+          "tier": 5,
+          "fact": "Over RPC, update the user's screenshare settings."
+        },
+        {
+          "name": "rpc.video.read",
+          "tier": 5,
+          "fact": "Over RPC, read the user's video status."
+        },
+        {
+          "name": "rpc.video.write",
+          "tier": 5,
+          "fact": "Over RPC, update the user's video settings."
+        }
+      ]
+    },
+    {
+      "id": "engineering-tech",
+      "prompt": "Name a language, framework or technology Discord's engineering blog says it uses",
+      "hint": "Languages, frameworks, databases, infrastructure",
+      "answers": [
+        {
+          "name": "Elixir",
+          "tier": 1,
+          "fact": "Runs Discord's real-time systems; one Elixir process per guild routes its events (Maxjourney post, 2023)."
+        },
+        {
+          "name": "Erlang",
+          "aliases": ["BEAM", "Erlang VM", "Erlang/OTP", "OTP"],
+          "tier": 2,
+          "fact": "Elixir runs on the BEAM; the 2017 \"5,000,000 concurrent users\" post leans on ETS and Erlang ports."
+        },
+        {
+          "name": "Rust",
+          "tier": 1,
+          "fact": "Replaced Go in the Read States service in May 2019, ending GC spikes about every 2 minutes."
+        },
+        {
+          "name": "Go",
+          "aliases": ["Golang"],
+          "tier": 2,
+          "fact": "Ran the Read States service until the Rust rewrite; Media Proxy for images is also written in Go."
+        },
+        {
+          "name": "Python",
+          "tier": 2,
+          "fact": "Discord's API is a Python monolith covering everything \"from sending messages to managing Nitro subscriptions\"."
+        },
+        {
+          "name": "C++",
+          "aliases": ["CPP"],
+          "tier": 2,
+          "fact": "Discord's custom media engine and voice SFU were written in C++ (2018 voice post)."
+        },
+        {
+          "name": "React",
+          "aliases": ["React.js", "ReactJS"],
+          "tier": 1,
+          "fact": "Discord blogged about migrating a large codebase to React 16 and hunting a React memory leak."
+        },
+        {
+          "name": "React Native",
+          "tier": 2,
+          "fact": "Powers the mobile apps; Discord wrote \"Using React Native: One Year Later\" and \"Why Discord is Sticking with React Native\"."
+        },
+        {
+          "name": "Electron",
+          "tier": 1,
+          "fact": "The desktop app is a browser-like Electron app; Discord moved millions of Windows users to 64-bit Electron in 2024."
+        },
+        {
+          "name": "WebRTC",
+          "tier": 2,
+          "fact": "Voice and video run on WebRTC; ~2.6M concurrent voice users on 850+ voice servers in 2018."
+        },
+        {
+          "name": "Opus",
+          "tier": 3,
+          "fact": "Discord voice audio is Opus: two channels (stereo) at a 48 kHz sample rate."
+        },
+        {
+          "name": "Hermes",
+          "aliases": ["Static Hermes"],
+          "tier": 4,
+          "fact": "React Native's JavaScript engine, part of Discord's 2025 push for a faster mobile app."
+        },
+        {
+          "name": "Tokio",
+          "tier": 3,
+          "fact": "Rust async runtime used by the message data services, the search router and the new Rust voice SFU."
+        },
+        {
+          "name": "gRPC",
+          "tier": 3,
+          "fact": "Discord's Rust data services that sit in front of ScyllaDB expose gRPC endpoints."
+        },
+        {
+          "name": "Rustler",
+          "aliases": ["NIF", "Rust NIF"],
+          "tier": 5,
+          "fact": "Used to expose a Rust SortedSet to Elixir as a NIF for the member list (2019)."
+        },
+        {
+          "name": "GenStage",
+          "tier": 5,
+          "fact": "Elixir library Discord used to absorb push-notification bursts of over a million per minute."
+        },
+        {
+          "name": "Kubernetes",
+          "aliases": ["K8s"],
+          "tier": 3,
+          "fact": "Runs Discord's Elasticsearch clusters (via the ECK operator) and its Dagster data orchestration."
+        },
+        {
+          "name": "Google Cloud",
+          "aliases": ["GCP", "Google Cloud Platform"],
+          "tier": 2,
+          "fact": "Hosts Discord's Gateway and Guilds services (2018 voice post); Pub/Sub now feeds search indexing."
+        },
+        {
+          "name": "Cloudflare",
+          "tier": 2,
+          "fact": "Since 2025 Discord has moved voice to Cloudflare's edge; over 80% of voice and video traffic runs there."
+        },
+        {
+          "name": "Zstandard",
+          "aliases": ["zstd"],
+          "tier": 4,
+          "fact": "Replaced zlib for gateway compression in 2024, part of a ~40% drop in websocket bandwidth."
+        },
+        {
+          "name": "zlib",
+          "tier": 4,
+          "fact": "The gateway's compression from late 2017 until Zstandard took over."
+        },
+        {
+          "name": "OpenCV",
+          "tier": 4,
+          "fact": "Lilliput, Discord's Go image resizer, is a Cgo wrapper on top of OpenCV."
+        },
+        {
+          "name": "libjpeg-turbo",
+          "tier": 5,
+          "fact": "Lilliput uses it for JPEG compression and decompression."
+        },
+        {
+          "name": "Pillow-SIMD",
+          "aliases": ["Pillow"],
+          "tier": 5,
+          "fact": "The old Python Image Proxy resized images with pillow-simd before the Go rewrite."
+        },
+        {
+          "name": "FFmpeg",
+          "aliases": ["libavcodec"],
+          "tier": 3,
+          "fact": "Media Proxy uses libavcodec to pull the first frame out of MP4 and WebM videos."
+        },
+        {
+          "name": "etcd",
+          "tier": 4,
+          "fact": "Service discovery for voice servers in 2018; Osprey hot-loads its rules through etcd."
+        },
+        {
+          "name": "Salsa20",
+          "tier": 6,
+          "fact": "Native clients once encrypted voice with Salsa20 instead of DTLS/SRTP (2018 post)."
+        },
+        {
+          "name": "Messaging Layer Security",
+          "aliases": ["MLS"],
+          "tier": 5,
+          "fact": "RFC 9420 group key exchange behind DAVE, Discord's end-to-end encryption for voice and video (2024)."
+        },
+        {
+          "name": "Dagster",
+          "tier": 5,
+          "fact": "Replaced Discord's in-house orchestrator \"Derived\" and its Airflow jobs (2024 post)."
+        },
+        {
+          "name": "dbt",
+          "tier": 5,
+          "fact": "Used for SQL templating and data tests; Discord built a custom setup to process petabytes."
+        },
+        {
+          "name": "Apache Airflow",
+          "aliases": ["Airflow"],
+          "tier": 4,
+          "fact": "Discord's Airflow jobs were migrated to Dagster."
+        },
+        {
+          "name": "Apache Spark",
+          "aliases": ["Spark"],
+          "tier": 4,
+          "fact": "ScyllaDB's Spark migrator was estimated at 3 months, so Discord wrote a Rust migrator that took 9 days."
+        },
+        {
+          "name": "pytest",
+          "tier": 4,
+          "fact": "Discord built a \"pytest daemon\" that made local test runs 10x faster (2023)."
+        },
+        {
+          "name": "WebAuthn",
+          "aliases": ["Passkeys"],
+          "tier": 4,
+          "fact": "Discord modernized multi-factor authentication with WebAuthn."
+        },
+        {
+          "name": "YubiKey",
+          "aliases": ["Yubikeys"],
+          "tier": 4,
+          "fact": "Discord rolled out YubiKeys to every employee."
+        },
+        {
+          "name": "WebP",
+          "tier": 3,
+          "fact": "Discord added WebP (and AVIF) support across its media pipeline."
+        },
+        {
+          "name": "AVIF",
+          "tier": 4,
+          "fact": "Supported alongside WebP; the CDN started serving AVIF in December 2026."
+        },
+        {
+          "name": "SML",
+          "aliases": ["Some Made-up Language"],
+          "tier": 6,
+          "fact": "Osprey, Discord's open-sourced safety rules engine (2026), uses \"SML: Some Made-up Language\", based on Python syntax."
+        },
+        {
+          "name": "eBPF",
+          "tier": 5,
+          "fact": "Cloudflare's eBPF network probe helped debug Discord voice after the move to the edge."
+        },
+        {
+          "name": "Cassandra",
+          "aliases": ["Apache Cassandra"],
+          "tier": 2,
+          "fact": "Held messages on 12 nodes in 2017; by early 2022, 177 Cassandra nodes stored trillions of messages."
+        },
+        {
+          "name": "ScyllaDB",
+          "aliases": ["Scylla"],
+          "tier": 2,
+          "fact": "Took over messages in May 2022: 72 nodes replaced 177 Cassandra nodes; p99 reads fell to 15 ms."
+        },
+        {
+          "name": "MongoDB",
+          "aliases": ["Mongo"],
+          "tier": 3,
+          "fact": "Discord's original message storage before Cassandra."
+        },
+        {
+          "name": "Elasticsearch",
+          "aliases": ["Elastic"],
+          "tier": 2,
+          "fact": "Powers message search: 40 clusters with thousands of indices by 2025."
+        },
+        {
+          "name": "Redis",
+          "tier": 2,
+          "fact": "Was the original search indexing queue, later replaced by Google Cloud Pub/Sub."
+        },
+        {
+          "name": "Google Cloud Pub/Sub",
+          "aliases": ["Pub/Sub", "PubSub"],
+          "tier": 4,
+          "fact": "Replaced Redis as the search indexing queue (2025 post)."
+        },
+        {
+          "name": "Lucene",
+          "aliases": ["Apache Lucene"],
+          "tier": 4,
+          "fact": "Elasticsearch's index library; its ~2 billion docs per index limit shaped Discord's sharding."
+        },
+        {
+          "name": "BigQuery",
+          "tier": 4,
+          "fact": "Discord's data warehouse in its Dagster + dbt pipeline."
+        },
+        {
+          "name": "SQLite",
+          "tier": 3,
+          "fact": "The Rust migrator kept local checkpoints in SQLite while moving trillions of messages to ScyllaDB."
+        },
+        {
+          "name": "Valkey",
+          "aliases": ["Memorystore"],
+          "tier": 5,
+          "fact": "Runs on GCP Memorystore for voice host discovery after the move to Cloudflare's edge."
+        },
+        {
+          "name": "ETS",
+          "aliases": ["Erlang Term Storage"],
+          "tier": 4,
+          "fact": "In-memory Erlang tables holding member lists so worker processes can read them (Maxjourney)."
+        },
+        {
+          "name": "Apache Druid",
+          "aliases": ["Druid"],
+          "tier": 5,
+          "fact": "Osprey sends its output to Druid to power the investigation UI."
+        }
+      ]
+    },
+    {
+      "id": "discord-domain",
+      "prompt": "Name a domain owned or used by Discord",
+      "hint": "Subdomains count too",
+      "answers": [
+        {
+          "name": "discord.com",
+          "tier": 1,
+          "fact": "The main site and API host: https://discord.com/api is the documented base URL."
+        },
+        {
+          "name": "discord.gg",
+          "tier": 1,
+          "fact": "Invite shortlinks, and the gateway lives at gateway.discord.gg."
+        },
+        {
+          "name": "gateway.discord.gg",
+          "tier": 3,
+          "fact": "The Gateway websocket host your bot connects to."
+        },
+        {
+          "name": "dl-game-sdk.discordapp.net",
+          "tier": 5,
+          "fact": "Download host for the GameSDK, as linked from the Game SDK docs."
+        },
+        {
+          "name": "creator-support.discord.com",
+          "tier": 4,
+          "fact": "Help Center for creators, linked from the developer docs change log."
+        },
+        {
+          "name": "discordapp.com",
+          "tier": 1,
+          "fact": "The original domain; since October 2023 API calls to it get an extra global rate limit."
+        },
+        {
+          "name": "cdn.discordapp.com",
+          "tier": 1,
+          "fact": "The image base URL for avatars, icons, emoji and attachments."
+        },
+        {
+          "name": "media.discordapp.net",
+          "tier": 2,
+          "fact": "The media proxy; sticker GIFs are served from media.discordapp.net/stickers."
+        },
+        {
+          "name": "discordapp.net",
+          "tier": 3,
+          "fact": "Media proxy and client download domain."
+        },
+        {
+          "name": "discordstatus.com",
+          "tier": 2,
+          "fact": "Discord's status page."
+        },
+        {
+          "name": "discord.new",
+          "tier": 3,
+          "fact": "Server template shortlinks; the bare domain goes to discord.com/guilds/create."
+        },
+        {
+          "name": "discord.gift",
+          "tier": 2,
+          "fact": "Nitro gift shortlinks."
+        },
+        {
+          "name": "discord.gifts",
+          "tier": 4,
+          "fact": "A second gift shortlink domain that redirects to discord.gift."
+        },
+        {
+          "name": "dis.gd",
+          "tier": 3,
+          "fact": "Discord's marketing URL shortener."
+        },
+        {
+          "name": "discord.media",
+          "tier": 4,
+          "fact": "Voice servers, e.g. hostnames like sweetwater-12345.discord.media in the docs."
+        },
+        {
+          "name": "discordsays.com",
+          "tier": 4,
+          "fact": "Hosts Activities: each app gets its own <app_id>.discordsays.com proxy."
+        },
+        {
+          "name": "discord.dev",
+          "tier": 3,
+          "fact": "Developer shortlinks; the bare domain redirects to the developer docs."
+        },
+        {
+          "name": "discord.co",
+          "tier": 4,
+          "fact": "Admin panel and internal tools; the bare domain redirects to discord.com."
+        },
+        {
+          "name": "discord.design",
+          "tier": 5,
+          "fact": "Shortlink to Discord's Dribbble profile."
+        },
+        {
+          "name": "discord.store",
+          "tier": 4,
+          "fact": "Discord's merch store."
+        },
+        {
+          "name": "discordmerch.com",
+          "tier": 4,
+          "fact": "Another merch store domain."
+        },
+        {
+          "name": "discordquests.com",
+          "tier": 4,
+          "fact": "Shortlinks for Discord Quests."
+        },
+        {
+          "name": "discordsez.com",
+          "tier": 5,
+          "fact": "Staging host for voice channel Activities (\"says\" vs \"sez\")."
+        },
+        {
+          "name": "support.discord.com",
+          "tier": 2,
+          "fact": "The Help Center."
+        },
+        {
+          "name": "support-dev.discord.com",
+          "tier": 4,
+          "fact": "The developer Help Center, home of articles like the Active Developer Badge FAQ."
+        },
+        {
+          "name": "docs.discord.com",
+          "tier": 4,
+          "fact": "Home of the developer documentation, which redirects to docs.discord.com/developers/intro."
+        },
+        {
+          "name": "airhorn.solutions",
+          "tier": 4,
+          "fact": "Home of Airhorn Solutions, Discord's open-source example bot."
+        },
+        {
+          "name": "airhornbot.com",
+          "tier": 5,
+          "fact": "Redirects to airhorn.solutions."
+        },
+        {
+          "name": "bigbeans.solutions",
+          "tier": 5,
+          "fact": "From Discord's April Fools 2017 joke; it still redirects to the Nitro page."
+        },
+        {
+          "name": "daveprotocol.com",
+          "tier": 5,
+          "fact": "Site for DAVE, Discord's audio and video end-to-end encryption protocol."
+        },
+        {
+          "name": "watchanimeattheoffice.com",
+          "tier": 6,
+          "fact": "A HypeSquad form placeholder meme domain that redirects to discordapp.com."
+        },
+        {
+          "name": "i.dis.gd",
+          "tier": 5,
+          "fact": "Discord's internal URL shortener, next to the public dis.gd."
+        },
+        {
+          "name": "discord.tools",
+          "tier": 5,
+          "fact": "A domain for Discord's internal tools."
+        },
+        {
+          "name": "discordactivities.com",
+          "aliases": ["discord-activities.com"],
+          "tier": 5,
+          "fact": "Used for voice channel Activity data; discord-activities.com is an Activity API host."
+        },
+        {
+          "name": "discordpartygames.com",
+          "tier": 5,
+          "fact": "Voice channel Activity API host."
+        },
+        {
+          "name": "discordvibeapps.com",
+          "tier": 6,
+          "fact": "Listed as an internal tool domain."
+        },
+        {
+          "name": "vibeyard.tools",
+          "tier": 6,
+          "fact": "Another internal tool domain."
+        },
+        {
+          "name": "discordapp.io",
+          "tier": 5,
+          "fact": "Owned by Discord but listed as unused."
+        },
+        {
+          "name": "discordcdn.com",
+          "tier": 5,
+          "fact": "Owned by Discord but listed as unused; the real CDN is cdn.discordapp.com."
+        }
+      ]
+    },
+    {
+      "id": "dev-platform",
+      "prompt": "Name something on Discord's platform for people who make apps",
+      "hint": "Products, programs, SDKs, badges and API features for building on Discord",
+      "answers": [
+        {
+          "name": "Slash Commands",
+          "aliases": ["Application Commands"],
+          "tier": 1,
+          "fact": "Launched December 15, 2020 alongside Interactions."
+        },
+        {
+          "name": "Developer Portal",
+          "aliases": ["Discord Developer Portal"],
+          "tier": 1,
+          "fact": "Where you create apps and bots at discord.com/developers."
+        },
+        {
+          "name": "Rich Presence",
+          "tier": 2,
+          "fact": "Launched November 9, 2017: richer \"Playing\" status with images and party info."
+        },
+        {
+          "name": "Verified Bot",
+          "aliases": ["Verified App", "Bot Verification"],
+          "tier": 2,
+          "fact": "Verified apps must be approved for privileged intents like Message Content (from September 2022)."
+        },
+        {
+          "name": "Activities",
+          "aliases": ["Discord Activities"],
+          "tier": 2,
+          "fact": "Apps that run inside voice calls; general availability September 26, 2024."
+        },
+        {
+          "name": "Active Developer Badge",
+          "aliases": ["Active Developer"],
+          "tier": 2,
+          "fact": "Now decommissioned: Discord said it caused heavy support load with little benefit to developers."
+        },
+        {
+          "name": "Early Verified Bot Developer Badge",
+          "aliases": ["Early Verified Bot Developer", "Verified Bot Developer"],
+          "tier": 3,
+          "fact": "In August 2020 Discord stopped granting the Verified Bot Developer badge; earlier holders kept an \"Early\" version."
+        },
+        {
+          "name": "App Directory",
+          "tier": 3,
+          "fact": "Launched October 28, 2022, making community apps discoverable inside Discord for the first time."
+        },
+        {
+          "name": "Premium App Subscriptions",
+          "aliases": ["Premium Apps", "App Subscriptions"],
+          "tier": 3,
+          "fact": "Let developers charge for apps inside Discord; available in the US from September 26, 2023."
+        },
+        {
+          "name": "Embedded App SDK",
+          "tier": 3,
+          "fact": "SDK for Activities; developer preview March 18, 2024."
+        },
+        {
+          "name": "GameSDK",
+          "tier": 3,
+          "fact": "Discord's older game SDK; several of its features were deprecated on November 9, 2022."
+        },
+        {
+          "name": "Discord Social SDK",
+          "aliases": ["Social SDK"],
+          "tier": 3,
+          "fact": "Introduced March 17, 2025: Discord friends, chat and voice inside games."
+        },
+        {
+          "name": "User-Installable Apps",
+          "aliases": ["User Apps", "User-Installed Apps"],
+          "tier": 3,
+          "fact": "Apps you install to your account and use anywhere; general availability June 27, 2024."
+        },
+        {
+          "name": "Message Components",
+          "aliases": ["Components"],
+          "tier": 2,
+          "fact": "Buttons and Action Rows arrived May 26, 2021."
+        },
+        {
+          "name": "Modals",
+          "tier": 2,
+          "fact": "Pop-up forms added February 8, 2022 together with the Attachment option type."
+        },
+        {
+          "name": "Webhooks",
+          "tier": 1,
+          "fact": "Post messages to a channel with no bot user; also the webhook.incoming OAuth2 scope."
+        },
+        {
+          "name": "Gateway Intents",
+          "aliases": ["Intents"],
+          "tier": 2,
+          "fact": "Introduced February 14, 2020; restrictions on privileged intents began October 27, 2020."
+        },
+        {
+          "name": "Linked Roles",
+          "tier": 3,
+          "fact": "Roles tied to connection metadata from your app; added December 12, 2022."
+        },
+        {
+          "name": "Discord-RPC",
+          "aliases": ["Rich Presence SDK"],
+          "tier": 4,
+          "fact": "The original Rich Presence SDK, deprecated April 29, 2019 in favor of the GameSDK."
+        },
+        {
+          "name": "Discord Developers Server",
+          "aliases": ["DDevs", "Discord Developers"],
+          "tier": 3,
+          "fact": "Official developer community server; it passed 250k members."
+        },
+        {
+          "name": "Teams",
+          "aliases": ["Developer Teams"],
+          "tier": 3,
+          "fact": "Shared app ownership; Team Member Roles were added August 23, 2023."
+        },
+        {
+          "name": "AutoMod API",
+          "aliases": ["Auto Moderation", "AutoMod"],
+          "tier": 4,
+          "fact": "Apps can manage AutoMod rules and react to rule triggers."
+        },
+        {
+          "name": "OpenAPI Specification",
+          "aliases": ["OpenAPI Spec", "OpenAPI"],
+          "tier": 4,
+          "fact": "Public preview of an OpenAPI 3.1 spec for the HTTP API, announced August 2, 2023."
+        },
+        {
+          "name": "App Pitches",
+          "aliases": ["Discord App Pitches"],
+          "tier": 5,
+          "fact": "Developer pitch contest Discord ran in 2023 and 2024."
+        },
+        {
+          "name": "Entry Point Commands",
+          "aliases": ["PRIMARY_ENTRY_POINT", "Entry Point Command"],
+          "tier": 4,
+          "fact": "Command type 4 that launches an app's Activity; added August 26, 2024."
+        },
+        {
+          "name": "Game Stats Widgets",
+          "tier": 5,
+          "fact": "Social layer widgets showing game stats on Discord, added August 26, 2026."
+        },
+        {
+          "name": "Claim Your Game",
+          "tier": 5,
+          "fact": "Lets developers claim their game and verify their server on Discord (2026)."
+        },
+        {
+          "name": "Dispatch",
+          "tier": 6,
+          "fact": "Discord's old game distribution tech for its store; it shared an issue tracker with the GameSDK."
+        },
+        {
+          "name": "Bot Users",
+          "aliases": ["Bots", "Bot Accounts", "Bot User"],
+          "tier": 1,
+          "fact": "Since April 14, 2023 every new app gets a bot user automatically."
+        },
+        {
+          "name": "Embeds",
+          "aliases": ["Rich Embeds", "Embed"],
+          "tier": 1,
+          "fact": "Rich message boxes; since June 2021 a message can carry several, and since December 2023 more than 25 fields is an error."
+        },
+        {
+          "name": "Developer Mode",
+          "aliases": ["Dev Mode"],
+          "tier": 1,
+          "fact": "A toggle under Settings > Advanced that lets you copy role, channel and user IDs."
+        },
+        {
+          "name": "Gateway",
+          "aliases": ["Discord Gateway"],
+          "tier": 2,
+          "fact": "The websocket connection apps use to receive real-time events."
+        },
+        {
+          "name": "OAuth2",
+          "aliases": ["OAuth"],
+          "tier": 2,
+          "fact": "The authorization flow behind \"Login with Discord\" and adding bots to servers."
+        },
+        {
+          "name": "Interactions",
+          "tier": 2,
+          "fact": "Launched December 15, 2020 together with Slash Commands."
+        },
+        {
+          "name": "Context Menu Commands",
+          "aliases": ["User Commands", "Message Commands", "Context Menus"],
+          "tier": 2,
+          "fact": "User and Message commands in the right-click menu, added August 10, 2021."
+        },
+        {
+          "name": "Autocomplete",
+          "tier": 2,
+          "fact": "Application command autocomplete interactions, added October 27, 2021."
+        },
+        {
+          "name": "Ephemeral Messages",
+          "aliases": ["Ephemeral"],
+          "tier": 2,
+          "fact": "Responses only the user can see; apps could delete them from October 20, 2022."
+        },
+        {
+          "name": "Application Emoji",
+          "aliases": ["App Emoji", "Application Emojis"],
+          "tier": 3,
+          "fact": "Emoji owned by an app, usable anywhere it posts; added July 18, 2024."
+        },
+        {
+          "name": "Soundboard API",
+          "tier": 4,
+          "fact": "Endpoints and events for soundboard sounds, added September 20, 2024."
+        },
+        {
+          "name": "Webhook Events",
+          "tier": 4,
+          "fact": "Events delivered over HTTP instead of the Gateway, added October 25, 2024."
+        },
+        {
+          "name": "Components V2",
+          "aliases": ["Components Version 2"],
+          "tier": 3,
+          "fact": "New layout components for messages introduced April 22, 2025."
+        },
+        {
+          "name": "Embed Debugger",
+          "tier": 4,
+          "fact": "Shows how a URL's metadata renders as a link embed; released August 10, 2023."
+        },
+        {
+          "name": "Message Content Intent",
+          "aliases": ["Message Content"],
+          "tier": 2,
+          "fact": "Became a privileged intent on September 1, 2022."
+        },
+        {
+          "name": "Sharding",
+          "aliases": ["Shards"],
+          "tier": 3,
+          "fact": "Splits a bot's Gateway connections; required once a bot reaches 2,500 guilds."
+        },
+        {
+          "name": "Slash Command Mentions",
+          "aliases": ["Command Mentions"],
+          "tier": 4,
+          "fact": "Clickable command mentions in messages, added August 22, 2022."
+        },
+        {
+          "name": "Allowed Mentions",
+          "tier": 4,
+          "fact": "Object that controls who a message may ping, added March 3, 2020."
+        },
+        {
+          "name": "One-Time Purchases",
+          "aliases": ["One Time Purchases"],
+          "tier": 4,
+          "fact": "Premium Apps gained one-time purchases and a store on April 24, 2024."
+        },
+        {
+          "name": "API v10",
+          "aliases": ["v10"],
+          "tier": 4,
+          "fact": "API version 10 was announced February 14, 2022."
+        },
+        {
+          "name": "Lobbies",
+          "tier": 5,
+          "fact": "Social SDK lobbies got their own HTTP endpoints on June 3, 2026."
+        },
+        {
+          "name": "DAVE",
+          "aliases": ["DAVE Protocol"],
+          "tier": 4,
+          "fact": "Discord's end-to-end encryption protocol for voice and video, announced to developers September 17, 2024."
+        },
+        {
+          "name": "Application Test Mode",
+          "aliases": ["Test Mode"],
+          "tier": 5,
+          "fact": "Lets developers test their app's store and purchases without paying, toggled next to Developer Mode."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3818 @@
+{
+  "pack": "Discord features",
+  "prompts": [
+    {
+      "id": "nitro-perk",
+      "prompt": "Name a perk you get from paying for Discord or boosting a community",
+      "hint": "What the paid plans give you, or what boosting unlocks for everyone in a community, past or present",
+      "answers": [
+        {
+          "name": "Custom emoji anywhere",
+          "aliases": [
+            "custom emoji",
+            "animated emoji",
+            "custom and animated emoji",
+            "global emoji",
+            "emojis",
+            "external emoji"
+          ],
+          "tier": 1,
+          "fact": "Nitro lets you use custom and animated emoji from any server, wherever you have emoji permission."
+        },
+        {
+          "name": "Custom stickers anywhere",
+          "aliases": ["stickers", "custom stickers", "external stickers"],
+          "tier": 2,
+          "fact": "Nitro lets you post custom stickers from any server where you have permission."
+        },
+        {
+          "name": "Bigger file uploads",
+          "aliases": [
+            "file uploads",
+            "larger uploads",
+            "premium file uploads",
+            "1gb uploads",
+            "upload limit",
+            "bigger uploads"
+          ],
+          "tier": 1,
+          "fact": "Nitro raises the upload limit to 1GB and Nitro Basic to 50MB. Discord says most users stick to files under 10MB, the free limit."
+        },
+        {
+          "name": "HD streaming",
+          "aliases": [
+            "hd video",
+            "1080p streaming",
+            "4k streaming",
+            "better screen share",
+            "high quality streaming"
+          ],
+          "tier": 1,
+          "fact": "Nitro unlocks higher-quality Go Live and screen share. Nitro Classic gave screen share up to 1080p/60fps."
+        },
+        {
+          "name": "Server Boosts",
+          "aliases": [
+            "2 server boosts",
+            "two boosts",
+            "boosts",
+            "boost discount",
+            "30 percent off boosts"
+          ],
+          "tier": 1,
+          "fact": "Full Nitro includes 2 Server Boosts plus 30% off extra Boosts. Nitro Basic gets neither."
+        },
+        {
+          "name": "Animated avatar",
+          "aliases": ["gif avatar", "animated profile picture", "animated pfp"],
+          "tier": 1,
+          "fact": "An animated avatar was one of the original Nitro perks and is still listed under profile customization."
+        },
+        {
+          "name": "Profile banner",
+          "aliases": ["banner", "profile banner image", "animated banner"],
+          "tier": 1,
+          "fact": "Nitro's profile customization includes a banner image on your user profile."
+        },
+        {
+          "name": "Profile theme",
+          "aliases": ["profile colors", "profile theme colors"],
+          "tier": 2,
+          "fact": "Nitro profiles can use a custom two-color profile theme alongside the banner and animated avatar."
+        },
+        {
+          "name": "Per-server profiles",
+          "aliases": [
+            "server profiles",
+            "per server avatar",
+            "server avatar",
+            "per server profile"
+          ],
+          "tier": 2,
+          "fact": "Nitro lets you set a different avatar, banner and bio for each server you are in."
+        },
+        {
+          "name": "Nitro badge",
+          "aliases": ["badge", "evolving badge", "nitro profile badge"],
+          "tier": 2,
+          "fact": "Nitro subscribers get a profile badge that evolves at subscription milestones. The evolving version is Nitro-only, not Basic or Classic."
+        },
+        {
+          "name": "Custom video backgrounds",
+          "aliases": ["video backgrounds", "camera backgrounds"],
+          "tier": 3,
+          "fact": "Both Nitro and Nitro Basic let you upload your own background for video calls."
+        },
+        {
+          "name": "Join up to 200 servers",
+          "aliases": ["200 servers", "server capacity", "more servers"],
+          "tier": 3,
+          "fact": "Free and Basic accounts can join up to 100 servers. Nitro raises the cap to 200."
+        },
+        {
+          "name": "Longer messages",
+          "aliases": ["4000 characters", "4000 character messages", "longer message limit"],
+          "tier": 2,
+          "fact": "Nitro raises the per-message limit from 2,000 to 4,000 characters."
+        },
+        {
+          "name": "Color themes",
+          "aliases": ["nitro themes", "app themes", "colour themes"],
+          "tier": 2,
+          "fact": "Nitro unlocks gradient color themes such as Mint Apple and Crimson Moon. The Feb 2026 blog counted 28 of them."
+        },
+        {
+          "name": "Custom themes",
+          "aliases": ["custom theme", "custom color theme", "theme editor"],
+          "tier": 3,
+          "fact": "Nitro custom themes mix up to 5 colors with gradient direction and intensity sliders. There is also a Surprise Me button."
+        },
+        {
+          "name": "Soundboard sounds anywhere",
+          "aliases": ["soundboard", "cross server soundboard", "custom sounds"],
+          "tier": 2,
+          "fact": "Without Nitro you can only play a server's soundboard sounds inside that server. Nitro lets you use them anywhere."
+        },
+        {
+          "name": "Entrance sounds",
+          "aliases": ["entrance sound", "join sound", "voice join sound"],
+          "tier": 3,
+          "fact": "Nitro subscribers can set a soundboard sound that plays automatically when they join a voice channel, either everywhere or per server."
+        },
+        {
+          "name": "Super Reactions",
+          "aliases": ["super reaction", "burst reactions", "unlimited super reactions"],
+          "tier": 2,
+          "fact": "Super Reactions add an animation to an emoji reaction. Nitro, Basic and Classic all get unlimited use."
+        },
+        {
+          "name": "App icon customization",
+          "aliases": ["custom app icon", "app icons", "app icon"],
+          "tier": 3,
+          "fact": "Nitro and Nitro Basic can swap the Discord app icon. Limited-edition icons are mobile-only."
+        },
+        {
+          "name": "Shop discounts",
+          "aliases": ["shop perks", "member pricing", "shop pricing", "nitro shop discount"],
+          "tier": 3,
+          "fact": "Nitro members get special pricing and some member-only items in the Discord Shop."
+        },
+        {
+          "name": "Extended Quest rewards",
+          "aliases": ["quest rewards", "longer quest decorations"],
+          "tier": 4,
+          "fact": "Nitro keeps avatar decorations earned from Quests for longer and unlocks past Quest rewards."
+        },
+        {
+          "name": "Orbs multiplier",
+          "aliases": ["orbs bonus", "1.2x orbs", "bonus orbs"],
+          "tier": 4,
+          "fact": "Nitro subscribers get 1.2x Orbs from Quests with Orb rewards. This excludes Nitro Basic and Nitro bought with credits."
+        },
+        {
+          "name": "Display name styles",
+          "aliases": ["display name fonts", "name styles", "display name effects", "name colors"],
+          "tier": 2,
+          "fact": "Nitro can style your display name with different fonts, colors and effects."
+        },
+        {
+          "name": "Bigger group DMs",
+          "aliases": ["25 person group dm", "larger group dms", "group dm limit"],
+          "tier": 3,
+          "fact": "Nitro raises group DMs to 25 members. Only the person adding members beyond 10 needs Nitro."
+        },
+        {
+          "name": "Free Nitro guest passes",
+          "aliases": ["guest passes", "share nitro", "friend passes", "nitro trials for friends"],
+          "tier": 3,
+          "fact": "In June 2024 Discord gave Nitro members three 2-week passes to share with friends who don't have Nitro."
+        },
+        {
+          "name": "Custom Discord tag",
+          "aliases": [
+            "custom discriminator",
+            "choose your tag",
+            "custom 4 digit tag",
+            "tag change"
+          ],
+          "tier": 3,
+          "fact": "Before the 2023 username change, Nitro let you pick your own four-digit #tag, as long as it wasn't already taken with your name."
+        },
+        {
+          "name": "Nitro Games",
+          "aliases": ["games library", "nitro games library", "free games"],
+          "tier": 5,
+          "fact": "Starting in October 2018, full Nitro came with a rotating library of free games. Discord announced in September 2019 that it would end in October 2019."
+        },
+        {
+          "name": "Better voice and stream quality",
+          "aliases": ["higher bitrate", "stream quality", "60fps streaming"],
+          "tier": 2,
+          "fact": "Nitro's streaming perk covers higher resolution and frame rate. Nitro Classic gave 1080p at 60fps."
+        },
+        {
+          "name": "Nitro Rewards",
+          "aliases": ["rewards", "partner perks", "nitro partner rewards"],
+          "tier": 4,
+          "fact": "Nitro Rewards is a partner benefits program, with things like discount codes and in-game items, included with Nitro but not Nitro Basic or Classic."
+        },
+        {
+          "name": "Nitro Emoji Packs",
+          "aliases": ["emoji packs", "cattos", "lil guys", "mochi", "toebi", "skelly"],
+          "tier": 5,
+          "fact": "Nitro Emoji Packs put 125 exclusive animated emojis, in 5 packs of 25, into the picker. They started as an experiment."
+        },
+        {
+          "name": "Nitro Early Access",
+          "aliases": ["early access", "discord phoenix", "phoenix client", "rust client"],
+          "tier": 6,
+          "fact": "Nitro members can try Discord Phoenix, the app rebuilt in Rust, early through Nitro Early Access."
+        },
+        {
+          "name": "Server Boosting badge",
+          "aliases": ["booster badge", "boost badge", "evolving boosting badge"],
+          "tier": 2,
+          "fact": "Boosting a server puts a badge on your profile that evolves the longer you keep your boosting streak."
+        },
+        {
+          "name": "More emoji slots",
+          "aliases": ["emoji slots", "extra emoji", "250 emoji", "emoji"],
+          "tier": 1,
+          "fact": "Server emoji slots go from 50 to 100 at Level 1, 150 at Level 2 and 250 at Level 3."
+        },
+        {
+          "name": "More sticker slots",
+          "aliases": ["sticker slots", "60 stickers"],
+          "tier": 2,
+          "fact": "Sticker slots go from 5 to 15 at Level 1, 30 at Level 2 and 60 at Level 3."
+        },
+        {
+          "name": "More soundboard slots",
+          "aliases": ["soundboard slots", "48 sounds"],
+          "tier": 3,
+          "fact": "Servers start with 8 sound slots. Boosting raises this to 24, 36 and then 48 at Level 3."
+        },
+        {
+          "name": "Better audio quality",
+          "aliases": ["audio quality", "384kbps", "128kbps", "256kbps", "bitrate"],
+          "tier": 2,
+          "fact": "Voice bitrate goes up to 128, 256 and 384 Kbps at Levels 1, 2 and 3. The API still calls the top tier VIP_REGIONS."
+        },
+        {
+          "name": "Better Go Live quality",
+          "aliases": ["720p 60fps", "1080p 60fps", "go live quality", "streaming quality"],
+          "tier": 2,
+          "fact": "Go Live streams go up to 720p60 at Level 1 and 1080p60 at Level 2."
+        },
+        {
+          "name": "Invite background",
+          "aliases": ["invite splash", "server invite background", "custom invite background"],
+          "tier": 3,
+          "fact": "A Level 1 perk that sets a custom image behind your server's invite page. Its feature flag is INVITE_SPLASH."
+        },
+        {
+          "name": "Animated server icon",
+          "aliases": ["animated icon", "gif icon", "animated server avatar"],
+          "tier": 1,
+          "fact": "Level 1 unlocks an animated server icon, flagged ANIMATED_ICON in the API."
+        },
+        {
+          "name": "Server banner",
+          "aliases": ["static banner"],
+          "tier": 1,
+          "fact": "A static server banner unlocks at Level 2, flagged BANNER."
+        },
+        {
+          "name": "Animated server banner",
+          "aliases": [],
+          "tier": 2,
+          "fact": "An animated banner unlocks at Level 3, flagged ANIMATED_BANNER."
+        },
+        {
+          "name": "Custom invite link",
+          "aliases": ["vanity url", "vanity invite", "vanity link", "custom invite"],
+          "tier": 2,
+          "fact": "Level 3 unlocks a vanity invite URL. If the server drops below Level 3, the link is released after 30 days."
+        },
+        {
+          "name": "Role icons",
+          "aliases": ["custom role icons", "role icon"],
+          "tier": 2,
+          "fact": "Level 2 unlocks custom icons next to role names, flagged ROLE_ICONS."
+        },
+        {
+          "name": "Bigger uploads for members",
+          "aliases": ["50mb uploads", "100mb uploads", "file size"],
+          "tier": 2,
+          "fact": "Every member's upload limit in the server rises to 50MB at Level 2 and 100MB at Level 3."
+        },
+        {
+          "name": "Bigger Stage audience",
+          "aliases": ["stage audience", "stage capacity", "300 audience"],
+          "tier": 4,
+          "fact": "Stage channels with video or Go Live hold an audience of 150 at Level 2 and 300 at Level 3."
+        },
+        {
+          "name": "Server Tags",
+          "aliases": ["server tag", "guild tags", "clan tag"],
+          "tier": 2,
+          "fact": "An additional perk for 3 Boosts. Members can show a 4-character server tag next to their name everywhere."
+        },
+        {
+          "name": "Enhanced Role Styles",
+          "aliases": [
+            "gradient roles",
+            "holographic roles",
+            "role gradients",
+            "enhanced role colors"
+          ],
+          "tier": 3,
+          "fact": "An additional perk for 3 Boosts that adds gradient and holographic role colors, flagged ENHANCED_ROLE_COLORS."
+        },
+        {
+          "name": "Game Server Hosting",
+          "aliases": ["game server", "game servers", "hosted game server"],
+          "tier": 4,
+          "fact": "An additional perk for 3 or more Boosts that sets up a hosted game server for the community. The client flag is GAME_SERVERS."
+        },
+        {
+          "name": "Server Themes",
+          "aliases": ["server theme", "guild theme"],
+          "tier": 5,
+          "fact": "An experimental 3-Boost perk that lets admins set a custom color theme members can choose to view. The client flag is GUILD_THEME."
+        },
+        {
+          "name": "Server Tag Badge Packs",
+          "aliases": ["badge packs", "tag badge pack", "pets badge pack", "creepy crawlies"],
+          "tier": 5,
+          "fact": "Extra badge art for server tags. The client names the packs Pets, Flex, Plant and Creepy Crawlies."
+        },
+        {
+          "name": "Larger File Uploads perk",
+          "aliases": ["250mb uploads", "larger file uploads"],
+          "tier": 5,
+          "fact": "An experiment lets some servers raise the member upload limit to 250MB for 5 Boosts."
+        },
+        {
+          "name": "Server Booster role",
+          "aliases": ["booster role", "nitro booster role"],
+          "tier": 2,
+          "fact": "Boosters automatically get the Server Booster role. It can't be deleted and now defaults to a pink gradient."
+        }
+      ]
+    },
+    {
+      "id": "paid-product",
+      "prompt": "Name something you can spend money on in Discord",
+      "hint": "Plans, Shop items, gifts and other things Discord itself sells, including what boosting buys, past or present",
+      "answers": [
+        {
+          "name": "Nitro",
+          "aliases": ["discord nitro", "nitro subscription"],
+          "tier": 1,
+          "fact": "Discord's main subscription. It includes 2 Server Boosts, 1GB uploads, HD streaming and more."
+        },
+        {
+          "name": "Nitro Basic",
+          "aliases": ["basic"],
+          "tier": 1,
+          "fact": "The cheaper tier, premium_type 3 in the API. It gives emoji and stickers anywhere, 50MB uploads, Super Reactions and app icons."
+        },
+        {
+          "name": "Nitro Classic",
+          "aliases": ["classic", "legacy nitro"],
+          "tier": 2,
+          "fact": "premium_type 1 in the API. You can no longer subscribe to it, but existing subscribers can keep it."
+        },
+        {
+          "name": "Server Boost",
+          "aliases": ["boost", "server boosting", "boosts"],
+          "tier": 1,
+          "fact": "Boosts unlock server levels at 2, 7 and 14 Boosts. Nitro members get 30% off extra ones."
+        },
+        {
+          "name": "Avatar Decoration",
+          "aliases": ["avatar decorations", "decoration", "avatar deco"],
+          "tier": 1,
+          "fact": "Animated frames around your avatar, sold in the Shop. Some come as rewards from Quests or Orbs."
+        },
+        {
+          "name": "Profile Effect",
+          "aliases": ["profile effects"],
+          "tier": 2,
+          "fact": "Animated effects that play when someone opens your profile, sold in the Shop."
+        },
+        {
+          "name": "Nameplate",
+          "aliases": ["nameplates"],
+          "tier": 2,
+          "fact": "Designs behind your display name in DMs and member lists. Purchases made before 21 April 2025, during the experiment, could be refunded."
+        },
+        {
+          "name": "Profile Frame",
+          "aliases": ["profile frames", "frame"],
+          "tier": 3,
+          "fact": "Decorative borders around your whole profile. They launched in Nitro Early Access, so Nitro members could shop them first."
+        },
+        {
+          "name": "Shop Bundle",
+          "aliases": ["bundle", "bundles"],
+          "tier": 2,
+          "fact": "Discounted pairs of items from the same Shop collection. Buy one item alone and the bundle is marked partially owned."
+        },
+        {
+          "name": "Gift card",
+          "aliases": ["discord gift card", "gift cards"],
+          "tier": 3,
+          "fact": "Discord gift cards add balance you can spend on Nitro or Nitro Basic."
+        },
+        {
+          "name": "Nitro gift",
+          "aliases": ["gift nitro", "nitro gifting", "gift"],
+          "tier": 1,
+          "fact": "You can buy Nitro as a gift for a friend. Shop items can be gifted too."
+        },
+        {
+          "name": "Server Subscription",
+          "aliases": ["role subscription", "server subscriptions", "role subscriptions"],
+          "tier": 3,
+          "fact": "Paid roles that creators sell inside their servers. The API calls them role subscriptions, with ROLE_SUBSCRIPTIONS_ENABLED as the guild feature."
+        },
+        {
+          "name": "Server Shop product",
+          "aliases": ["server shop", "server products", "guild products", "premium member product"],
+          "tier": 4,
+          "fact": "Servers can sell one-off digital products to members in a Server Shop. The client calls them GUILD_PRODUCTS."
+        },
+        {
+          "name": "Premium app subscription",
+          "aliases": ["app subscription", "premium app", "bot premium", "app premium"],
+          "tier": 4,
+          "fact": "Apps can sell subscriptions and items through Discord. The PURCHASE_NOTIFICATION message type (44) announces purchases."
+        },
+        {
+          "name": "Game Shop item",
+          "aliases": ["game shop", "game shops", "in game items"],
+          "tier": 4,
+          "fact": "Game Shops in the Shop sell and gift in-game items for supported games. They are desktop and browser only."
+        },
+        {
+          "name": "Nitro credits",
+          "aliases": ["nitro credit", "credits"],
+          "tier": 4,
+          "fact": "You can redeem Orbs for Nitro credits, which give temporary Nitro."
+        },
+        {
+          "name": "Orbs badge",
+          "aliases": ["orb badge", "orbs profile badge"],
+          "tier": 4,
+          "fact": "A profile badge you can only buy in the Orbs Shop. The client tracks it as ORB_PROFILE_BADGE."
+        },
+        {
+          "name": "Buy a Level",
+          "aliases": ["boost level", "buy a server level"],
+          "tier": 5,
+          "fact": "Boosts a server straight to its next level in one purchase, so you don't have to work out how many Boosts are needed."
+        },
+        {
+          "name": "Store games",
+          "aliases": ["discord store", "game store", "store channel games"],
+          "tier": 4,
+          "fact": "Discord cut its store fee to 10% in December 2018, stopped selling games in December 2021, and shut the store down in March 2022."
+        },
+        {
+          "name": "Ticketed event",
+          "aliases": ["ticketed events", "event tickets"],
+          "tier": 5,
+          "fact": "Servers with the TICKETED_EVENTS_ENABLED feature can sell tickets to scheduled events."
+        },
+        {
+          "name": "Enhanced Role Styles",
+          "aliases": ["role styles", "gradient roles", "holographic roles"],
+          "tier": 4,
+          "fact": "A 3-Boost additional server perk that adds gradient and holographic role colors."
+        },
+        {
+          "name": "Server Tags",
+          "aliases": ["server tag", "guild tag", "clan tag"],
+          "tier": 3,
+          "fact": "A 3-Boost additional perk that gives members a 4-character tag shown next to their name across Discord."
+        },
+        {
+          "name": "Discord merch",
+          "aliases": ["merch", "merchandise", "merch store", "hoodie", "plushie"],
+          "tier": 3,
+          "fact": "Official Discord merchandise is sold at discordmerch.com, with orders fulfilled by the partner DOTEXE."
+        },
+        {
+          "name": "Nitro Squad",
+          "aliases": ["squad plan", "nitro squad plan"],
+          "tier": 6,
+          "fact": "Nitro Squad was a beta plan in Australia and France that shared Nitro with 5 friends. Its last renewals are in December 2026."
+        },
+        {
+          "name": "Larger File Uploads",
+          "aliases": ["250mb uploads", "larger file uploads perk"],
+          "tier": 5,
+          "fact": "In an experiment, some servers can spend 5 Boosts on Larger File Uploads to raise the member upload limit to 250MB."
+        },
+        {
+          "name": "Game Server Hosting",
+          "aliases": ["game server", "game servers", "hosted game server"],
+          "tier": 5,
+          "fact": "Servers can put 3 or more Boosts towards Game Server Hosting, a custom game server for the community."
+        },
+        {
+          "name": "Shop gift",
+          "aliases": ["gift a decoration", "collectible gift", "gift from the shop", "send a gift"],
+          "tier": 2,
+          "fact": "Shop items can be bought as gifts for friends, but gifts can't be paid for with Orbs."
+        },
+        {
+          "name": "Collab item",
+          "aliases": ["collab", "collabs", "partner item", "partner branded item"],
+          "tier": 3,
+          "fact": "The Shop sells partner-branded items, called Collabs, which can only be bought with real money and not Orbs."
+        },
+        {
+          "name": "App one-time purchase",
+          "aliases": ["one time purchase", "durable item", "consumable item", "in app purchase"],
+          "tier": 5,
+          "fact": "Premium Apps can sell one-time purchases: durable items that are permanent and consumable items such as a power-up in a game."
+        },
+        {
+          "name": "Server Tag Badge Packs",
+          "aliases": ["badge packs", "tag badge pack", "pets badge pack", "creepy crawlies"],
+          "tier": 5,
+          "fact": "Extra badge art for server tags. The client names the packs Pets, Flex, Plant and Creepy Crawlies."
+        }
+      ]
+    },
+    {
+      "id": "profile-customization",
+      "prompt": "Name something you can see when you click on someone in Discord",
+      "hint": "What people set for themselves, their presence dot and what they're doing, or what Discord adds, past or present",
+      "answers": [
+        {
+          "name": "Avatar",
+          "aliases": ["profile picture", "pfp", "icon"],
+          "tier": 1,
+          "fact": "Your profile picture. Nitro allows animated ones."
+        },
+        {
+          "name": "Display name",
+          "aliases": ["global name", "nickname"],
+          "tier": 1,
+          "fact": "Introduced with the 2023 username change. It's global_name in the API and doesn't have to be unique."
+        },
+        {
+          "name": "About Me",
+          "aliases": ["bio", "about me section"],
+          "tier": 1,
+          "fact": "The bio section of your profile."
+        },
+        {
+          "name": "Banner",
+          "aliases": ["profile banner"],
+          "tier": 1,
+          "fact": "An image across the top of your profile. Free users can pick a banner color instead (accent_color in the API)."
+        },
+        {
+          "name": "Pronouns",
+          "aliases": ["pronoun"],
+          "tier": 2,
+          "fact": "A short pronouns field shown under your name."
+        },
+        {
+          "name": "Avatar Decoration",
+          "aliases": ["decoration", "avatar deco"],
+          "tier": 1,
+          "fact": "Animated frames around your avatar. You can buy them, earn them from Quests or get them as gifts."
+        },
+        {
+          "name": "Profile Effect",
+          "aliases": ["effect", "profile effects"],
+          "tier": 2,
+          "fact": "An animation that plays when someone opens your profile."
+        },
+        {
+          "name": "Nameplate",
+          "aliases": ["nameplates"],
+          "tier": 2,
+          "fact": "A design behind your name in member lists and DMs. In the API it's collectibles.nameplate."
+        },
+        {
+          "name": "Profile Frame",
+          "aliases": ["frame", "profile frames"],
+          "tier": 3,
+          "fact": "A decorative border around your whole profile, first sold in Nitro Early Access."
+        },
+        {
+          "name": "Profile Theme",
+          "aliases": ["profile colors", "theme colors"],
+          "tier": 2,
+          "fact": "A two-color gradient for your profile card. It's a Nitro perk."
+        },
+        {
+          "name": "Display Name Style",
+          "aliases": ["name font", "name effect", "display name font", "gradient name"],
+          "tier": 2,
+          "fact": "Nitro lets you style your display name with fonts, colors and effects."
+        },
+        {
+          "name": "Server Tag",
+          "aliases": ["guild tag", "clan tag", "primary guild"],
+          "tier": 2,
+          "fact": "A 4-character tag from a server you pick, shown next to your name. In the API it's primary_guild."
+        },
+        {
+          "name": "Badges",
+          "aliases": ["profile badges", "badge"],
+          "tier": 1,
+          "fact": "You can now hide and reorder badges in your Badge Directory."
+        },
+        {
+          "name": "Per-server profile",
+          "aliases": ["server profile", "server avatar", "server nickname"],
+          "tier": 2,
+          "fact": "A Nitro perk that gives you a different avatar, banner and bio in each server."
+        },
+        {
+          "name": "Custom Status",
+          "aliases": ["status", "custom", "status message"],
+          "tier": 1,
+          "fact": "An emoji and short text shown under your name."
+        },
+        {
+          "name": "Connections",
+          "aliases": ["connected accounts"],
+          "tier": 2,
+          "fact": "Linked accounts like Spotify, Steam or Bluesky that can show on your profile."
+        },
+        {
+          "name": "Widgets",
+          "aliases": ["profile board", "profile widgets", "favorite game"],
+          "tier": 3,
+          "fact": "Profile Board widgets: Favorite Game, Currently Playing, Want to Play, Games I've Played and Game Stats."
+        },
+        {
+          "name": "Game Stats widget",
+          "aliases": ["game stats"],
+          "tier": 4,
+          "fact": "Shows in-game stats for supported titles such as Marvel Rivals, Wuthering Waves and Arknights: Endfield."
+        },
+        {
+          "name": "HypeSquad house",
+          "aliases": ["hypesquad", "house badge", "bravery", "brilliance", "balance"],
+          "tier": 3,
+          "fact": "You used to take a quiz to join House Bravery, Brilliance or Balance. The quiz has been retired and the badge is now legacy."
+        },
+        {
+          "name": "Legacy Username badge",
+          "aliases": ["legacy username", "old tag", "discriminator"],
+          "tier": 3,
+          "fact": "Shows your pre-2023 name#tag on your profile. The badge can be hidden."
+        },
+        {
+          "name": "Checkpoint character",
+          "aliases": ["checkpoint", "year in review character"],
+          "tier": 4,
+          "fact": "Checkpoint 2026, the year-in-review, let you build a shareable character whose items are unlocked by your yearly stats."
+        },
+        {
+          "name": "Online",
+          "aliases": ["green", "active"],
+          "tier": 1,
+          "fact": "The green dot. In the gateway API it's the string \"online\"."
+        },
+        {
+          "name": "Idle",
+          "aliases": ["away", "afk", "moon", "yellow"],
+          "tier": 1,
+          "fact": "The yellow moon. The gateway docs describe the \"idle\" status as AFK."
+        },
+        {
+          "name": "Do Not Disturb",
+          "aliases": ["dnd", "red", "busy"],
+          "tier": 1,
+          "fact": "The red status. It's \"dnd\" in the API and mutes desktop notifications."
+        },
+        {
+          "name": "Invisible",
+          "aliases": ["appear offline", "hidden"],
+          "tier": 2,
+          "fact": "You show as offline to others but can still use Discord normally. Nameplates don't show while you're invisible."
+        },
+        {
+          "name": "Offline",
+          "aliases": ["grey", "gray"],
+          "tier": 1,
+          "fact": "Shown for users who aren't connected. Invisible users look the same to everyone else."
+        },
+        {
+          "name": "Streaming",
+          "aliases": ["purple", "live", "go live"],
+          "tier": 2,
+          "fact": "The purple status, shown when activity type 1 (Streaming) has a Twitch or YouTube URL."
+        },
+        {
+          "name": "Playing",
+          "aliases": ["playing a game", "game activity"],
+          "tier": 1,
+          "fact": "Activity type 0, shown as \"Playing {name}\"."
+        },
+        {
+          "name": "Listening",
+          "aliases": ["listening to", "listening to spotify"],
+          "tier": 2,
+          "fact": "Activity type 2, shown as \"Listening to {name}\". Spotify uses it."
+        },
+        {
+          "name": "Watching",
+          "aliases": ["watching activity"],
+          "tier": 3,
+          "fact": "Activity type 3, shown as \"Watching {name}\"."
+        },
+        {
+          "name": "Competing",
+          "aliases": ["competing in"],
+          "tier": 4,
+          "fact": "Activity type 5, shown as \"Competing in {name}\". It was the last of the classic types to be added."
+        },
+        {
+          "name": "Hang Status",
+          "aliases": ["hang", "chilling", "gaming status", "focusing"],
+          "tier": 4,
+          "fact": "Activity type 6 in the client. It's a voice-channel status such as \"Chilling\" or \"Gaming\" that tells friends they can drop in."
+        },
+        {
+          "name": "On mobile",
+          "aliases": ["mobile", "phone", "mobile online"],
+          "tier": 2,
+          "fact": "A phone-shaped online indicator for users active only on mobile. The client tracks a separate mobile client status."
+        },
+        {
+          "name": "VR",
+          "aliases": ["virtual reality", "vr status"],
+          "tier": 6,
+          "fact": "The client's client-status platforms are desktop, web, mobile and vr, so a status can be tied to a VR headset."
+        },
+        {
+          "name": "Username",
+          "aliases": ["handle", "unique username"],
+          "tier": 1,
+          "fact": "Every account has a unique lowercase username, shown alongside the display name since the 2023 name change."
+        },
+        {
+          "name": "Mutual Friends",
+          "aliases": ["mutual friend", "friends in common"],
+          "tier": 2,
+          "fact": "A user's profile has a Mutual Friends tab that lists the friends you share."
+        },
+        {
+          "name": "Recently Played Games",
+          "aliases": ["recent games", "recently played"],
+          "tier": 4,
+          "fact": "An experiment that shows up to 3 tiles of recently played games on a profile, with play time."
+        }
+      ]
+    },
+    {
+      "id": "discord-sound",
+      "prompt": "Name a built-in Discord sound",
+      "hint": "Notification and call sounds, the default soundboard sounds, or a notification soundpack",
+      "answers": [
+        {
+          "name": "Message",
+          "aliases": ["message notification", "message1", "ping", "new message"],
+          "tier": 1,
+          "fact": "The classic new-message ping, message1.mp3 in the client. Its mention variants are mention1 to mention3."
+        },
+        {
+          "name": "Mention",
+          "aliases": ["mention sound", "mention1", "ping mention"],
+          "tier": 1,
+          "fact": "A separate sound for @mentions. The client has mention1 to mention3.mp3."
+        },
+        {
+          "name": "Mute",
+          "aliases": ["mute sound"],
+          "tier": 1,
+          "fact": "Plays when you mute your microphone (mute.mp3). Its pair is unmute.mp3."
+        },
+        {
+          "name": "Unmute",
+          "aliases": ["unmute sound"],
+          "tier": 2,
+          "fact": "Plays when you unmute your mic (unmute.mp3)."
+        },
+        {
+          "name": "Deafen",
+          "aliases": ["deafen sound"],
+          "tier": 1,
+          "fact": "Plays when you deafen yourself (deafen.mp3)."
+        },
+        {
+          "name": "Undeafen",
+          "aliases": ["undeafen sound"],
+          "tier": 2,
+          "fact": "Plays when you undeafen (undeafen.mp3)."
+        },
+        {
+          "name": "User Join",
+          "aliases": ["join sound", "user_join", "voice join"],
+          "tier": 1,
+          "fact": "The rising chime when someone joins your voice channel (user_join.mp3)."
+        },
+        {
+          "name": "User Leave",
+          "aliases": ["leave sound", "user_leave", "voice leave"],
+          "tier": 1,
+          "fact": "The falling chime when someone leaves your voice channel (user_leave.mp3)."
+        },
+        {
+          "name": "User Moved",
+          "aliases": ["moved sound", "user_moved"],
+          "tier": 3,
+          "fact": "Plays when you or someone else is dragged into another voice channel (user_moved.mp3)."
+        },
+        {
+          "name": "Disconnect",
+          "aliases": ["voice disconnected", "disconnect sound"],
+          "tier": 2,
+          "fact": "Plays when you leave or drop out of voice (disconnect.mp3)."
+        },
+        {
+          "name": "Reconnect",
+          "aliases": ["reconnect sound"],
+          "tier": 3,
+          "fact": "reconnect.mp3 plays when your voice connection recovers."
+        },
+        {
+          "name": "Incoming Ring",
+          "aliases": ["ringtone", "call ringing", "call_ringing", "incoming call"],
+          "tier": 1,
+          "fact": "The ringtone for incoming DM calls (call_ringing.mp3)."
+        },
+        {
+          "name": "Outgoing Ring",
+          "aliases": ["call calling", "call_calling", "outgoing call", "dialing"],
+          "tier": 2,
+          "fact": "The tone you hear while your call rings someone else (call_calling.mp3)."
+        },
+        {
+          "name": "Stream Started",
+          "aliases": ["go live started", "stream_started"],
+          "tier": 3,
+          "fact": "Plays when a Go Live stream starts (stream_started.mp3). Its pair is stream_ended."
+        },
+        {
+          "name": "Stream Ended",
+          "aliases": ["stream_ended", "go live ended"],
+          "tier": 3,
+          "fact": "Plays when a Go Live stream ends."
+        },
+        {
+          "name": "Viewer Join",
+          "aliases": ["stream user joined", "stream viewer join"],
+          "tier": 3,
+          "fact": "stream_user_joined.mp3 plays when someone starts watching your stream."
+        },
+        {
+          "name": "Viewer Leave",
+          "aliases": ["stream user left", "stream viewer leave"],
+          "tier": 3,
+          "fact": "stream_user_left.mp3 plays when a viewer leaves your stream."
+        },
+        {
+          "name": "PTT Deactivate",
+          "aliases": ["push to talk stop", "ptt_stop"],
+          "tier": 4,
+          "fact": "ptt_stop.mp3, the click when you release the push-to-talk key."
+        },
+        {
+          "name": "Activity End",
+          "aliases": ["activity_end"],
+          "tier": 4,
+          "fact": "activity_end.mp3 plays when an Activity closes."
+        },
+        {
+          "name": "Activity User Join",
+          "aliases": ["activity_user_join"],
+          "tier": 4,
+          "fact": "activity_user_join.mp3 plays when someone joins your Activity. activity_user_left is its pair."
+        },
+        {
+          "name": "Voice Message Recording Stopped",
+          "aliases": ["voice message sound", "voice_message_recording_stopped"],
+          "tier": 4,
+          "fact": "A sound that marks the end of a voice message recording."
+        },
+        {
+          "name": "Overlay Unlock",
+          "aliases": ["overlayunlock", "overlay sound"],
+          "tier": 4,
+          "fact": "overlayunlock.mp3 plays when you unlock the in-game overlay to interact with it."
+        },
+        {
+          "name": "PTT Activate",
+          "aliases": ["push to talk start", "ptt_start", "ptt sound", "push to talk sound"],
+          "tier": 3,
+          "fact": "ptt_start.mp3 and ptt_stop.mp3 click when push-to-talk opens and closes. You can turn them off."
+        },
+        {
+          "name": "Activity Launch",
+          "aliases": ["activity start", "activity_launch"],
+          "tier": 4,
+          "fact": "activity_launch.mp3 plays when an Activity starts in a call. There are also activity_end, activity_user_join and activity_user_left."
+        },
+        {
+          "name": "Camera On",
+          "aliases": ["camera_on", "camera off", "video on"],
+          "tier": 4,
+          "fact": "camera_on.mp3 and camera_off.mp3 play when cameras toggle in a call."
+        },
+        {
+          "name": "Stage Waiting",
+          "aliases": ["stage hold music", "stage_waiting", "stage music"],
+          "tier": 4,
+          "fact": "stage_waiting.mp3 is hold music for a Stage that hasn't started yet."
+        },
+        {
+          "name": "Clip Saved",
+          "aliases": ["clip_save", "clip sound", "clip error", "clip_error"],
+          "tier": 4,
+          "fact": "clip_save.mp3 confirms a saved clip and clip_error.mp3 signals a failure."
+        },
+        {
+          "name": "Quack",
+          "aliases": ["duck"],
+          "tier": 2,
+          "fact": "Default soundboard sound with sound_id 1 and the duck emoji. The API docs use it as their example default sound."
+        },
+        {
+          "name": "Airhorn",
+          "aliases": ["air horn"],
+          "tier": 1,
+          "fact": "Default soundboard sound with sound_id 2. Discord's soundboard launch post was titled \"Ready your airhorns\"."
+        },
+        {
+          "name": "Cricket",
+          "aliases": ["crickets"],
+          "tier": 2,
+          "fact": "Default soundboard sound with sound_id 3, for awkward silences."
+        },
+        {
+          "name": "Golf Clap",
+          "aliases": ["golf claps", "clap"],
+          "tier": 3,
+          "fact": "Default soundboard sound with sound_id 4."
+        },
+        {
+          "name": "Sad Horn",
+          "aliases": ["sad trombone", "womp womp"],
+          "tier": 3,
+          "fact": "Default soundboard sound with sound_id 5 and the trumpet emoji."
+        },
+        {
+          "name": "Ba Dum Tss",
+          "aliases": ["rimshot", "badumtss", "ba dum tsss"],
+          "tier": 3,
+          "fact": "Default soundboard sound with sound_id 7. There is no current id 6, so the defaults are 1–5 and 7."
+        },
+        {
+          "name": "Classic soundpack",
+          "aliases": ["classic"],
+          "tier": 3,
+          "fact": "The default notification soundpack. With Classic, 1 call ring in 1,000 picks a secret ringtone instead."
+        },
+        {
+          "name": "Retro soundpack",
+          "aliases": ["retro", "bit", "8 bit"],
+          "tier": 4,
+          "fact": "A chiptune soundpack whose message sound is bit_message1.mp3."
+        },
+        {
+          "name": "Bop soundpack",
+          "aliases": ["bop", "bubble"],
+          "tier": 4,
+          "fact": "The soundpack called BUBBLE internally, with bop_message1.mp3 as its message sound."
+        },
+        {
+          "name": "Ducky soundpack",
+          "aliases": ["ducky"],
+          "tier": 4,
+          "fact": "A soundpack whose message sound is ducky_message1.mp3."
+        },
+        {
+          "name": "Lo-Fi soundpack",
+          "aliases": ["lofi", "lo fi"],
+          "tier": 4,
+          "fact": "A soundpack with a lofi_message1.mp3 message sound."
+        },
+        {
+          "name": "ASMR soundpack",
+          "aliases": ["asmr"],
+          "tier": 4,
+          "fact": "A soundpack with an asmr_message1.mp3 message sound."
+        },
+        {
+          "name": "Halloween soundpack",
+          "aliases": ["halloween", "spooky"],
+          "tier": 2,
+          "fact": "A seasonal soundpack that replaces ringing, mute, deafen and join/leave sounds with spooky versions."
+        },
+        {
+          "name": "Winter Holiday soundpack",
+          "aliases": ["winter", "winter holiday", "snowsgiving", "holiday soundpack"],
+          "tier": 2,
+          "fact": "A winter soundpack with its own ring, mute and join sounds. There is also a call_ringing_snowsgiving ringtone."
+        },
+        {
+          "name": "Discodo",
+          "aliases": ["discodo soundpack", "discodo easter egg"],
+          "tier": 4,
+          "fact": "A secret soundpack and easter egg. discodo.mp3 replaces the message sound."
+        },
+        {
+          "name": "Snow Halation ringtone",
+          "aliases": ["snow halation", "call_ringing_snow_halation"],
+          "tier": 6,
+          "fact": "One of two ultra-rare ringtones. With the Classic pack, 1 incoming ring in 1,000 picks it or the beat ring."
+        },
+        {
+          "name": "Beat ringtone",
+          "aliases": ["call_ringing_beat", "beat ring", "rare ringtone", "secret ringtone"],
+          "tier": 4,
+          "fact": "With the Classic soundpack, there's a 1-in-1,000 chance an incoming call plays this ringtone or Snow Halation."
+        },
+        {
+          "name": "Vibing Wumpus",
+          "aliases": ["vibe with wumpus", "vibing_wumpus", "wumpus music"],
+          "tier": 4,
+          "fact": "A hidden music track (vibing_wumpus.mp3) triggered by Ctrl+Alt+Shift+W, the \"Vibe with Wumpus\" keybind."
+        },
+        {
+          "name": "Poggermode",
+          "aliases": ["pogger mode", "poggermode applause", "achievement unlock"],
+          "tier": 4,
+          "fact": "Hidden settings mode with its own sounds: applause, message send and achievement unlock."
+        },
+        {
+          "name": "Invited to Speak",
+          "aliases": ["invited to speak sound", "stage invite sound"],
+          "tier": 4,
+          "fact": "A notification sound you can toggle for when you're invited to speak on a Stage."
+        },
+        {
+          "name": "Activity User Leave",
+          "aliases": ["activity user left", "activity_user_left"],
+          "tier": 4,
+          "fact": "Plays when someone leaves the Activity you're in. It's the pair of Activity User Join."
+        },
+        {
+          "name": "Hang Status Select",
+          "aliases": ["hang status sound"],
+          "tier": 6,
+          "fact": "The client has a hang_status_select sound for picking a hang status in voice."
+        }
+      ]
+    },
+    {
+      "id": "guild-feature",
+      "prompt": "Name a Discord server feature flag",
+      "hint": "Strings in the API's list of server features, documented or not. Readable forms count.",
+      "answers": [
+        {
+          "name": "COMMUNITY",
+          "aliases": ["community server"],
+          "tier": 1,
+          "fact": "Enables the welcome screen, Membership Screening, Stage channels and Discovery. It needs Administrator to toggle."
+        },
+        {
+          "name": "PARTNERED",
+          "aliases": ["partner", "partnered server"],
+          "tier": 1,
+          "fact": "Marks a server from the Discord Partner Program."
+        },
+        {
+          "name": "VERIFIED",
+          "aliases": ["verified server"],
+          "tier": 1,
+          "fact": "Marks an officially verified server, such as a game studio's or brand's."
+        },
+        {
+          "name": "DISCOVERABLE",
+          "aliases": ["discovery", "server discovery"],
+          "tier": 1,
+          "fact": "The server can be found in Server Discovery."
+        },
+        {
+          "name": "VANITY_URL",
+          "aliases": ["vanity url", "vanity", "custom invite"],
+          "tier": 1,
+          "fact": "The server can set a vanity invite URL."
+        },
+        {
+          "name": "ANIMATED_ICON",
+          "aliases": ["animated server icon"],
+          "tier": 2,
+          "fact": "The server can set an animated icon."
+        },
+        {
+          "name": "BANNER",
+          "aliases": ["server banner"],
+          "tier": 2,
+          "fact": "The server can set a banner image."
+        },
+        {
+          "name": "ANIMATED_BANNER",
+          "aliases": ["animated server banner"],
+          "tier": 2,
+          "fact": "The server can set an animated banner."
+        },
+        {
+          "name": "INVITE_SPLASH",
+          "aliases": ["invite background", "splash"],
+          "tier": 3,
+          "fact": "The server can set a background for its invite page."
+        },
+        {
+          "name": "ROLE_ICONS",
+          "aliases": ["role icon"],
+          "tier": 2,
+          "fact": "The server can set role icons."
+        },
+        {
+          "name": "NEWS",
+          "aliases": ["announcement channels", "announcements"],
+          "tier": 2,
+          "fact": "Named before announcement channels were renamed from news channels. It lets a server create them."
+        },
+        {
+          "name": "WELCOME_SCREEN_ENABLED",
+          "aliases": ["welcome screen"],
+          "tier": 3,
+          "fact": "The server has turned on its welcome screen."
+        },
+        {
+          "name": "MEMBER_VERIFICATION_GATE_ENABLED",
+          "aliases": ["membership screening", "rules screening", "verification gate"],
+          "tier": 3,
+          "fact": "The server has turned on Membership Screening."
+        },
+        {
+          "name": "PREVIEW_ENABLED",
+          "aliases": ["preview", "server preview"],
+          "tier": 4,
+          "fact": "People can preview the server before joining."
+        },
+        {
+          "name": "AUTO_MODERATION",
+          "aliases": ["automod", "auto mod"],
+          "tier": 2,
+          "fact": "The server has set up AutoMod rules."
+        },
+        {
+          "name": "INVITES_DISABLED",
+          "aliases": ["paused invites", "invites paused"],
+          "tier": 3,
+          "fact": "The server has paused invites. Toggling it needs Manage Server."
+        },
+        {
+          "name": "RAID_ALERTS_DISABLED",
+          "aliases": ["raid alerts off"],
+          "tier": 4,
+          "fact": "The server has turned off join-raid alerts in its safety alerts channel."
+        },
+        {
+          "name": "SOUNDBOARD",
+          "aliases": ["server soundboard"],
+          "tier": 2,
+          "fact": "Set once the server has created soundboard sounds."
+        },
+        {
+          "name": "MORE_SOUNDBOARD",
+          "aliases": ["extra soundboard slots"],
+          "tier": 4,
+          "fact": "The server has extra soundboard slots."
+        },
+        {
+          "name": "MORE_STICKERS",
+          "aliases": ["extra sticker slots"],
+          "tier": 3,
+          "fact": "The server has extra sticker slots."
+        },
+        {
+          "name": "VIP_REGIONS",
+          "aliases": ["vip voice", "384kbps"],
+          "tier": 3,
+          "fact": "Today it means 384kbps voice. The name comes from the old VIP voice servers."
+        },
+        {
+          "name": "GUILD_TAGS",
+          "aliases": ["server tags", "guild tag"],
+          "tier": 2,
+          "fact": "The server can set Server Tags."
+        },
+        {
+          "name": "ENHANCED_ROLE_COLORS",
+          "aliases": ["gradient role colors", "enhanced role styles"],
+          "tier": 3,
+          "fact": "The server can set gradient role colors."
+        },
+        {
+          "name": "ROLE_SUBSCRIPTIONS_ENABLED",
+          "aliases": ["role subscriptions", "server subscriptions"],
+          "tier": 3,
+          "fact": "The server has turned on role subscriptions. ROLE_SUBSCRIPTIONS_AVAILABLE_FOR_PURCHASE means they can be bought."
+        },
+        {
+          "name": "ROLE_SUBSCRIPTIONS_AVAILABLE_FOR_PURCHASE",
+          "aliases": ["role subscriptions for sale"],
+          "tier": 4,
+          "fact": "The server's role subscriptions can be bought. It's the longest documented feature name."
+        },
+        {
+          "name": "CREATOR_MONETIZABLE_PROVISIONAL",
+          "aliases": ["creator monetizable", "monetization", "monetizable"],
+          "tier": 5,
+          "fact": "The server has turned on monetization. The name is unusually long and odd."
+        },
+        {
+          "name": "CREATOR_STORE_PAGE",
+          "aliases": ["store page", "promo page"],
+          "tier": 5,
+          "fact": "The server has turned on the role subscription promo page."
+        },
+        {
+          "name": "DEVELOPER_SUPPORT_SERVER",
+          "aliases": ["support server"],
+          "tier": 4,
+          "fact": "The server is set as an app's support server in the App Directory."
+        },
+        {
+          "name": "FEATURABLE",
+          "aliases": [],
+          "tier": 4,
+          "fact": "The server can be featured in the directory."
+        },
+        {
+          "name": "GUESTS_ENABLED",
+          "aliases": ["guest invites", "guests"],
+          "tier": 4,
+          "fact": "The server has access to guest invites."
+        },
+        {
+          "name": "TICKETED_EVENTS_ENABLED",
+          "aliases": ["ticketed events"],
+          "tier": 4,
+          "fact": "The server has turned on ticketed events."
+        },
+        {
+          "name": "PRUNE_REQUIRES_ADMIN",
+          "aliases": ["prune requires admin"],
+          "tier": 5,
+          "fact": "Pruning members requires an admin."
+        },
+        {
+          "name": "APPLICATION_COMMAND_PERMISSIONS_V2",
+          "aliases": ["command permissions v2"],
+          "tier": 5,
+          "fact": "Despite the V2 name, the docs say this server uses the old command-permissions behavior."
+        },
+        {
+          "name": "CLAN",
+          "aliases": ["clans", "guilds"],
+          "tier": 3,
+          "fact": "A client-side flag left from Discord's closed Guilds experiment, where servers were capped at 200 members."
+        },
+        {
+          "name": "GUILD_ONBOARDING",
+          "aliases": ["onboarding"],
+          "tier": 3,
+          "fact": "Client-side flag for servers using Onboarding. Related flags include GUILD_ONBOARDING_HAS_PROMPTS."
+        },
+        {
+          "name": "BURST_REACTIONS",
+          "aliases": ["super reactions flag"],
+          "tier": 3,
+          "fact": "Client-side feature flag for Super Reactions in a server."
+        },
+        {
+          "name": "FORWARDING_DISABLED",
+          "aliases": ["message forwarding disabled"],
+          "tier": 4,
+          "fact": "Client-side flag that turns off message forwarding out of a server."
+        },
+        {
+          "name": "GAME_SERVERS",
+          "aliases": ["active game server"],
+          "tier": 4,
+          "fact": "Client-side flag for the boost-powered Game Server Hosting perk."
+        },
+        {
+          "name": "AUDIO_BITRATE_128_KBPS",
+          "aliases": ["128 kbps bitrate", "128kbps audio"],
+          "tier": 4,
+          "fact": "Undocumented flag for a raised voice bitrate cap of 128 kbps."
+        },
+        {
+          "name": "AUDIO_BITRATE_256_KBPS",
+          "aliases": ["256 kbps bitrate", "256kbps audio"],
+          "tier": 4,
+          "fact": "Undocumented flag for a raised voice bitrate cap of 256 kbps."
+        },
+        {
+          "name": "AUDIO_BITRATE_384_KBPS",
+          "aliases": ["384 kbps bitrate", "384kbps audio"],
+          "tier": 4,
+          "fact": "Undocumented flag for the top voice bitrate cap of 384 kbps."
+        },
+        {
+          "name": "MAX_FILE_SIZE_50_MB",
+          "aliases": ["50mb file size", "50mb upload limit"],
+          "tier": 4,
+          "fact": "Undocumented flag that raises the server's upload limit to 50 MB."
+        },
+        {
+          "name": "MAX_FILE_SIZE_100_MB",
+          "aliases": ["100mb file size", "100mb upload limit"],
+          "tier": 4,
+          "fact": "Undocumented flag that raises the server's upload limit to 100 MB."
+        },
+        {
+          "name": "MAX_FILE_SIZE_250_MB",
+          "aliases": ["250mb file size", "250mb upload limit"],
+          "tier": 4,
+          "fact": "Undocumented flag that raises the server's upload limit to 250 MB."
+        },
+        {
+          "name": "MORE_EMOJI",
+          "aliases": ["extra emoji slots", "more emojis"],
+          "tier": 3,
+          "fact": "Undocumented flag for extra emoji slots: 200 each for normal and animated."
+        },
+        {
+          "name": "STAGE_CHANNEL_VIEWERS_50",
+          "aliases": ["50 stage viewers"],
+          "tier": 4,
+          "fact": "Undocumented flag that lets Stage streams have up to 50 viewers."
+        },
+        {
+          "name": "STAGE_CHANNEL_VIEWERS_150",
+          "aliases": ["150 stage viewers"],
+          "tier": 4,
+          "fact": "Undocumented flag that lets Stage streams have up to 150 viewers."
+        },
+        {
+          "name": "STAGE_CHANNEL_VIEWERS_300",
+          "aliases": ["300 stage viewers"],
+          "tier": 4,
+          "fact": "Undocumented flag that lets Stage streams have up to 300 viewers."
+        },
+        {
+          "name": "VIDEO_QUALITY_720_60FPS",
+          "aliases": ["720p 60fps streaming", "720p60"],
+          "tier": 4,
+          "fact": "Undocumented flag for streams up to 720p at 60fps."
+        },
+        {
+          "name": "VIDEO_QUALITY_1080_60FPS",
+          "aliases": ["1080p 60fps streaming", "1080p60"],
+          "tier": 4,
+          "fact": "Undocumented flag for streams up to 1080p at 60fps."
+        },
+        {
+          "name": "VOICE_IN_THREADS",
+          "aliases": ["calls in threads"],
+          "tier": 5,
+          "fact": "Undocumented flag that gives access to calls inside threads."
+        },
+        {
+          "name": "SUMMARIES_ENABLED_GA",
+          "aliases": ["summaries", "conversation summaries"],
+          "tier": 5,
+          "fact": "Undocumented flag that gives the server conversation summaries."
+        },
+        {
+          "name": "INTERNAL_EMPLOYEE_ONLY",
+          "aliases": ["employee only", "staff only server"],
+          "tier": 4,
+          "fact": "Undocumented flag that only lets Discord employees join the server."
+        },
+        {
+          "name": "COMMERCE",
+          "aliases": ["store channels"],
+          "tier": 4,
+          "fact": "Old flag for access to store channels from the game store days."
+        },
+        {
+          "name": "LINKED_TO_HUB",
+          "aliases": ["student hub"],
+          "tier": 4,
+          "fact": "Undocumented flag for a server linked to a Student Hub."
+        },
+        {
+          "name": "HAS_DIRECTORY_ENTRY",
+          "aliases": ["directory entry", "listed in a directory"],
+          "tier": 5,
+          "fact": "Undocumented flag for a server listed in a directory channel."
+        },
+        {
+          "name": "GUILD_SERVER_GUIDE",
+          "aliases": ["server guide"],
+          "tier": 4,
+          "fact": "Undocumented flag for the Server Guide new-member welcome feature."
+        },
+        {
+          "name": "GUILD_PRODUCTS",
+          "aliases": ["server products"],
+          "tier": 5,
+          "fact": "Undocumented flag for access to selling server products."
+        },
+        {
+          "name": "TIERLESS_BOOSTING",
+          "aliases": ["powerups"],
+          "tier": 5,
+          "fact": "Undocumented flag for servers on the newer powerups-based boosting system."
+        },
+        {
+          "name": "OFFICIAL_GAME_GUILD",
+          "aliases": ["official game server"],
+          "tier": 5,
+          "fact": "Undocumented flag for a server Discord treats as the official one for a game."
+        },
+        {
+          "name": "GUILD_TAGS_BADGE_PACK_PETS",
+          "aliases": ["pets pack", "pets badge pack"],
+          "tier": 5,
+          "fact": "Undocumented flag that unlocks the pets badge icons for a server tag."
+        },
+        {
+          "name": "GUILD_TAGS_BADGE_PACK_PLANT",
+          "aliases": ["plant pack", "plant badge pack"],
+          "tier": 5,
+          "fact": "Undocumented flag that unlocks the plant badge icons for a server tag."
+        },
+        {
+          "name": "GUILD_TAGS_BADGE_PACK_FLEX",
+          "aliases": ["flex pack", "flex badge pack"],
+          "tier": 5,
+          "fact": "Undocumented flag that unlocks the flex badge icons for a server tag."
+        },
+        {
+          "name": "GUILD_TAGS_BADGE_PACK_CREEPY_CRAWLIES",
+          "aliases": ["creepy crawlies pack", "creepy crawlies"],
+          "tier": 5,
+          "fact": "Undocumented flag that unlocks the creepy crawlies badge icons for a server tag."
+        },
+        {
+          "name": "GAME_SERVER_HOSTING",
+          "aliases": [],
+          "tier": 4,
+          "fact": "Undocumented flag for access to hosting a game server through Discord."
+        },
+        {
+          "name": "INCREASED_THREAD_LIMIT",
+          "aliases": ["more threads", "thread limit"],
+          "tier": 5,
+          "fact": "Undocumented flag that allows over 1,000 active threads."
+        },
+        {
+          "name": "MEMBER_VERIFICATION_MANUAL_APPROVAL",
+          "aliases": ["manual approval", "member applications"],
+          "tier": 5,
+          "fact": "Undocumented flag for servers that approve new members by hand."
+        },
+        {
+          "name": "ACTIVITIES_ALPHA",
+          "aliases": ["alpha activities"],
+          "tier": 5,
+          "fact": "Undocumented flag that gives access to alpha embedded Activities."
+        },
+        {
+          "name": "NON_COMMUNITY_RAID_ALERTS",
+          "aliases": ["raid alerts for non community"],
+          "tier": 5,
+          "fact": "Undocumented flag for non-community servers that opted in to raid alerts."
+        },
+        {
+          "name": "AGE_VERIFICATION_LARGE_GUILD",
+          "aliases": ["age verification"],
+          "tier": 5,
+          "fact": "Undocumented flag for servers that require age verification to access."
+        },
+        {
+          "name": "ACTIVITIES_EMPLOYEE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Access to employee-released embedded activities (employee_release release phase)."
+        },
+        {
+          "name": "ACTIVITIES_INTERNAL_DEV",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Access to internal developer embedded activities."
+        },
+        {
+          "name": "ACTIVITY_FEED_DISABLED_BY_USER",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Member list activity feed disabled."
+        },
+        {
+          "name": "ACTIVITY_FEED_ENABLED_BY_USER",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Member list activity feed enabled."
+        },
+        {
+          "name": "BFG",
+          "aliases": [],
+          "tier": 6,
+          "fact": "Undocumented flag. Big what now 🤨."
+        },
+        {
+          "name": "BOT_DEVELOPER_EARLY_ACCESS",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Access to early feature testing for bot and library developers."
+        },
+        {
+          "name": "BYPASS_SLOWMODE_PERMISSION_MIGRATION_COMPLETE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has migrated to the new bypass slowmode permission."
+        },
+        {
+          "name": "CHANNEL_EMOJIS_GENERATED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has channel icon emoji populated."
+        },
+        {
+          "name": "CHANNEL_ICON_EMOJIS_GENERATED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has channel icon emoji populated."
+        },
+        {
+          "name": "COMMUNITY_CANARY",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Early access to experimental community features."
+        },
+        {
+          "name": "CONFERENCE",
+          "aliases": [],
+          "tier": 6,
+          "fact": "Undocumented flag. Guest invitees do not get marked as guest."
+        },
+        {
+          "name": "CONSIDERED_EXTERNALLY_DISCOVERABLE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild is considered externally discoverable (i.e. listed in public server lists)."
+        },
+        {
+          "name": "CREATOR_MONETIZABLE_DISABLED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Monetization permanently disabled by Discord."
+        },
+        {
+          "name": "CREATOR_MONETIZABLE_PENDING_NEW_OWNER_ONBOARDING",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Monetization features are pending until the new guild owner completes the onboarding process."
+        },
+        {
+          "name": "CREATOR_MONETIZABLE_RESTRICTED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has restrictions on monetization features."
+        },
+        {
+          "name": "CREATOR_MONETIZABLE_WHITEGLOVE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has a fast-tracked monetization onboarding process."
+        },
+        {
+          "name": "DISCOVERABLE_DISABLED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Discovery permanently disabled by Discord."
+        },
+        {
+          "name": "ENABLED_DISCOVERABLE_BEFORE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has previously been discoverable."
+        },
+        {
+          "name": "ENABLED_MODERATION_EXPERIENCE_FOR_NON_COMMUNITY",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has enabled the members tab in the channel list without being a community guild."
+        },
+        {
+          "name": "GUILD_ONBOARDING_EVER_ENABLED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has previously enabled the onboarding feature."
+        },
+        {
+          "name": "GUILD_ONBOARDING_HAS_PROMPTS",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has prompts configured in onboarding."
+        },
+        {
+          "name": "GUILD_PRODUCTS_ALLOW_ARCHIVED_FILE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Allows uploading archive formats as guild products."
+        },
+        {
+          "name": "GUILD_WEB_PAGE_VANITY_URL",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has an immutable vanity given by the server web page feature."
+        },
+        {
+          "name": "HAD_EARLY_ACTIVITIES_ACCESS",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild previously had access to embedded activities and can bypass the premium tier requirement."
+        },
+        {
+          "name": "HUB",
+          "aliases": [],
+          "tier": 4,
+          "fact": "Undocumented flag. Guild is a student hub."
+        },
+        {
+          "name": "PIN_PERMISSION_MIGRATION_COMPLETE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has migrated to the new message pin permission."
+        },
+        {
+          "name": "POWERUP_BETA_FEATURES",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has access to guild powerups that are in beta."
+        },
+        {
+          "name": "PREMIUM_TIER_3_OVERRIDE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. All guild powerups are force-enabled regardless of premium subscription count."
+        },
+        {
+          "name": "PRODUCTS_AVAILABLE_FOR_PURCHASE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has guild products available for purchase."
+        },
+        {
+          "name": "RELAY_ENABLED",
+          "aliases": [],
+          "tier": 6,
+          "fact": "Undocumented flag. Shards connections to the guild to different nodes that relay information between each other."
+        },
+        {
+          "name": "REPORT_TO_MOD_PILOT",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has early access to report to moderator feature."
+        },
+        {
+          "name": "REPORT_TO_MOD_SURVEY",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has access to report to moderator feature survey."
+        },
+        {
+          "name": "SHARED_CANVAS_FRIENDS_AND_FAMILY_TEST",
+          "aliases": [],
+          "tier": 6,
+          "fact": "Undocumented flag. Access to the shared canvas feature."
+        },
+        {
+          "name": "SOCIAL_LAYER_STOREFRONT",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild can monetize in-game items through the social layer SDK."
+        },
+        {
+          "name": "SUMMARIES_DISABLED_BY_USER",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Conversation summaries opted out."
+        },
+        {
+          "name": "SUMMARIES_ENABLED_BY_USER",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Conversation summaries enabled."
+        },
+        {
+          "name": "SUMMARIES_LONG_LOOKBACK",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Conversation summaries with a longer lookback period."
+        },
+        {
+          "name": "SUMMARIES_OPT_OUT_EXPERIENCE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Conversation summaries enabled by default, must be opted out instead of opted in."
+        },
+        {
+          "name": "STAFF_LEVEL_COLLABORATOR_REQUIRED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Restricts guild joining to users with the COLLABORATOR flag or higher."
+        },
+        {
+          "name": "STAFF_LEVEL_RESTRICTED_COLLABORATOR_REQUIRED",
+          "aliases": [],
+          "tier": 6,
+          "fact": "Undocumented flag. Restricts guild joining to users with the RESTRICTED_COLLABORATOR flag or higher."
+        },
+        {
+          "name": "TIERLESS_BOOSTING_SYSTEM_MESSAGE",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Guild has received tierless boosting dismissible."
+        },
+        {
+          "name": "VIDEO_BITRATE_ENHANCED",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented flag. Increased camera feed quality (720p)."
+        }
+      ]
+    },
+    {
+      "id": "server-safety-level",
+      "prompt": "Name something an admin can find or change in Server Settings",
+      "hint": "Pages, toggles, levels and moderation options in a server's settings",
+      "answers": [
+        {
+          "name": "Verification: None",
+          "aliases": ["none", "unrestricted"],
+          "tier": 3,
+          "fact": "Verification level 0: anyone can chat right away."
+        },
+        {
+          "name": "Verification: Low",
+          "aliases": ["low", "verified email"],
+          "tier": 3,
+          "fact": "Verification level 1: members need a verified email."
+        },
+        {
+          "name": "Verification: Medium",
+          "aliases": ["medium", "5 minutes"],
+          "tier": 3,
+          "fact": "Verification level 2: members must have been registered on Discord for more than 5 minutes."
+        },
+        {
+          "name": "Verification: High",
+          "aliases": ["high", "10 minutes"],
+          "tier": 2,
+          "fact": "Verification level 3: members must have been in the server for more than 10 minutes."
+        },
+        {
+          "name": "Verification: Highest",
+          "aliases": ["very high", "highest", "verified phone", "very_high"],
+          "tier": 3,
+          "fact": "Verification level 4 (VERY_HIGH) needs a verified phone number. It's the strictest level."
+        },
+        {
+          "name": "Content filter: Disabled",
+          "aliases": ["disabled", "dont scan"],
+          "tier": 3,
+          "fact": "Explicit content filter 0 (DISABLED): no media is scanned."
+        },
+        {
+          "name": "Content filter: Members without roles",
+          "aliases": ["members without roles", "scan members without roles"],
+          "tier": 3,
+          "fact": "Explicit content filter 1 (MEMBERS_WITHOUT_ROLES): media is scanned only for members with no roles."
+        },
+        {
+          "name": "Content filter: All members",
+          "aliases": ["all members", "scan all members"],
+          "tier": 3,
+          "fact": "Explicit content filter 2 (ALL_MEMBERS): media from every member is scanned."
+        },
+        {
+          "name": "2FA requirement: None",
+          "aliases": ["mfa none", "no 2fa"],
+          "tier": 4,
+          "fact": "MFA level 0: moderators don't need two-factor authentication."
+        },
+        {
+          "name": "2FA requirement: Elevated",
+          "aliases": ["elevated", "require 2fa", "mfa elevated"],
+          "tier": 3,
+          "fact": "MFA level 1 (ELEVATED): moderation actions require 2FA."
+        },
+        {
+          "name": "Notifications: All Messages",
+          "aliases": ["all messages", "all_messages"],
+          "tier": 2,
+          "fact": "Default message notification level 0: members are notified of every message by default."
+        },
+        {
+          "name": "Notifications: Only @mentions",
+          "aliases": ["only mentions", "mentions only", "only_mentions"],
+          "tier": 2,
+          "fact": "Default notification level 1: only @mentions notify by default. Discord recommends it for large servers."
+        },
+        {
+          "name": "NSFW level: Age Restricted",
+          "aliases": ["age restricted", "age_restricted"],
+          "tier": 3,
+          "fact": "Guild NSFW level 3. The other levels are DEFAULT (0), EXPLICIT (1) and SAFE (2)."
+        },
+        {
+          "name": "NSFW level: Default",
+          "aliases": ["default nsfw level"],
+          "tier": 5,
+          "fact": "Guild NSFW level 0, the starting value."
+        },
+        {
+          "name": "NSFW level: Safe",
+          "aliases": ["safe", "safe nsfw level"],
+          "tier": 5,
+          "fact": "Guild NSFW level 2 (SAFE)."
+        },
+        {
+          "name": "NSFW level: Explicit",
+          "aliases": ["explicit nsfw level"],
+          "tier": 6,
+          "fact": "Guild NSFW level 1 (EXPLICIT)."
+        },
+        {
+          "name": "Keyword",
+          "aliases": ["custom keywords", "keyword filter", "block custom words"],
+          "tier": 2,
+          "fact": "Trigger type 1: a user-defined keyword list. A server can have up to 6 of these rules."
+        },
+        {
+          "name": "Spam",
+          "aliases": ["suspected spam", "spam filter"],
+          "tier": 2,
+          "fact": "Trigger type 3 checks for generic spam. Only 1 rule is allowed per server."
+        },
+        {
+          "name": "Keyword Preset",
+          "aliases": ["commonly flagged words", "preset"],
+          "tier": 3,
+          "fact": "Trigger type 4 uses Discord's built-in word lists. Only 1 rule per server."
+        },
+        {
+          "name": "Mention Spam",
+          "aliases": ["mass mentions"],
+          "tier": 2,
+          "fact": "Trigger type 5 catches messages with more unique mentions than allowed."
+        },
+        {
+          "name": "Member Profile",
+          "aliases": ["block words in profiles", "profile names"],
+          "tier": 4,
+          "fact": "Trigger type 6 checks member profiles for keywords. Its event type is MEMBER_UPDATE (2)."
+        },
+        {
+          "name": "Profanity",
+          "aliases": ["swearing", "cursing"],
+          "tier": 2,
+          "fact": "Keyword preset 1: words that may count as swearing."
+        },
+        {
+          "name": "Sexual Content",
+          "aliases": [],
+          "tier": 3,
+          "fact": "Keyword preset 2: words about sexually explicit activity."
+        },
+        {
+          "name": "Slurs",
+          "aliases": ["hate speech", "insults"],
+          "tier": 3,
+          "fact": "Keyword preset 3: personal insults and hate speech."
+        },
+        {
+          "name": "Block Message",
+          "aliases": ["block"],
+          "tier": 3,
+          "fact": "Action 1: blocks the message, optionally showing a custom explanation."
+        },
+        {
+          "name": "Send Alert Message",
+          "aliases": ["alert", "send alert", "log to channel"],
+          "tier": 3,
+          "fact": "Action 2: logs the flagged content to a channel you choose."
+        },
+        {
+          "name": "Timeout",
+          "aliases": ["timeout member"],
+          "tier": 2,
+          "fact": "Action 3: times the member out for up to 4 weeks. It only works on Keyword and Mention Spam rules and needs Moderate Members."
+        },
+        {
+          "name": "Block Member Interaction",
+          "aliases": ["block interactions", "quarantine"],
+          "tier": 4,
+          "fact": "Action 4: stops a member from using text, voice or other interactions."
+        },
+        {
+          "name": "Regex patterns",
+          "aliases": ["regex", "regular expressions"],
+          "tier": 4,
+          "fact": "Keyword rules accept up to 10 Rust-flavored regex patterns of up to 260 characters each."
+        },
+        {
+          "name": "Allow list",
+          "aliases": ["exempt words"],
+          "tier": 4,
+          "fact": "Keywords that never trigger the rule: up to 100 for Keyword rules and 1,000 for presets."
+        },
+        {
+          "name": "Raid protection",
+          "aliases": ["mention raid protection"],
+          "tier": 3,
+          "fact": "Mention Spam rules can also auto-detect mention raids."
+        },
+        {
+          "name": "Server Name",
+          "aliases": ["rename server", "server rename"],
+          "tier": 1,
+          "fact": "You pick a server name when you create it and can change it later in the server's settings."
+        },
+        {
+          "name": "Server Icon",
+          "aliases": ["server picture", "server avatar", "guild icon"],
+          "tier": 1,
+          "fact": "A server can have an icon, set when you create it or later in the server's settings."
+        },
+        {
+          "name": "Roles",
+          "aliases": ["role", "role settings", "permissions"],
+          "tier": 1,
+          "fact": "Roles group permissions and colors, and admins manage them in Server Settings > Roles."
+        },
+        {
+          "name": "AutoMod",
+          "aliases": ["automoderation", "auto moderation"],
+          "tier": 1,
+          "fact": "AutoMod blocks or flags messages with keywords, spam or mass mentions before moderators have to step in."
+        },
+        {
+          "name": "Verification Level",
+          "aliases": ["verification", "verification levels"],
+          "tier": 2,
+          "fact": "The verification level sets what new members must have, such as a verified email or phone, before they can talk."
+        },
+        {
+          "name": "Explicit Content Filter",
+          "aliases": ["content filter", "explicit image filter", "media filter"],
+          "tier": 3,
+          "fact": "The explicit content filter scans media sent by no one, members without roles, or everyone."
+        },
+        {
+          "name": "Emoji",
+          "aliases": ["emojis", "custom emoji", "upload emoji"],
+          "tier": 1,
+          "fact": "Servers can upload their own custom emojis for members to use."
+        },
+        {
+          "name": "Stickers",
+          "aliases": ["sticker", "custom stickers"],
+          "tier": 2,
+          "fact": "Servers can upload custom stickers, with more slots unlocked by boosting."
+        },
+        {
+          "name": "Soundboard",
+          "aliases": ["sounds", "soundboard sounds"],
+          "tier": 2,
+          "fact": "Admins add and manage a server's soundboard sounds from its settings."
+        },
+        {
+          "name": "Invites",
+          "aliases": ["invite", "invite links", "manage invites"],
+          "tier": 1,
+          "fact": "Admins can see and revoke the server's active invite links."
+        },
+        {
+          "name": "Bans",
+          "aliases": ["ban list", "banned users", "ban"],
+          "tier": 1,
+          "fact": "A server keeps a list of banned users, and a ban can be removed later."
+        },
+        {
+          "name": "Audit Log",
+          "aliases": ["audit logs", "logs"],
+          "tier": 1,
+          "fact": "The audit log records moderation and settings changes, such as who changed a role."
+        },
+        {
+          "name": "Integrations",
+          "aliases": ["integration", "bots and apps", "apps"],
+          "tier": 2,
+          "fact": "The Integrations page lists the server's bots, apps, webhooks and followed channels."
+        },
+        {
+          "name": "Webhooks",
+          "aliases": ["webhook"],
+          "tier": 2,
+          "fact": "Webhooks let outside services post messages into a channel, and are set up under Integrations."
+        },
+        {
+          "name": "Server Template",
+          "aliases": ["template", "templates"],
+          "tier": 3,
+          "fact": "A server template is a link that copies a server's channels, roles and settings into a new server."
+        },
+        {
+          "name": "Custom Invite Link",
+          "aliases": ["vanity url", "vanity invite", "vanity link"],
+          "tier": 2,
+          "fact": "A custom invite link like discord.gg/name, unlocked at Boost Level 3."
+        },
+        {
+          "name": "Server Banner",
+          "aliases": ["banner"],
+          "tier": 2,
+          "fact": "A banner image shown at the top of the channel list, unlocked by boosting."
+        },
+        {
+          "name": "Invite Background",
+          "aliases": ["invite splash", "server invite background"],
+          "tier": 3,
+          "fact": "A custom background image for the server's invite page, unlocked by boosting."
+        },
+        {
+          "name": "Server Insights",
+          "aliases": ["insights", "analytics"],
+          "tier": 3,
+          "fact": "Community servers get Server Insights, analytics about growth and engagement."
+        },
+        {
+          "name": "Welcome Screen",
+          "aliases": ["welcome"],
+          "tier": 3,
+          "fact": "Community servers can show new members a welcome screen that points to key channels."
+        },
+        {
+          "name": "Onboarding",
+          "aliases": ["community onboarding", "customization questions"],
+          "tier": 2,
+          "fact": "Onboarding asks new members questions and gives them channels and roles from their answers."
+        },
+        {
+          "name": "Rules Screening",
+          "aliases": ["membership screening", "server rules", "rules"],
+          "tier": 3,
+          "fact": "Rules Screening makes new members agree to the server rules before they can talk."
+        },
+        {
+          "name": "Server Discovery",
+          "aliases": ["discovery", "discoverable"],
+          "tier": 3,
+          "fact": "Eligible Community servers can list themselves in Server Discovery so anyone can find them."
+        },
+        {
+          "name": "Enable Community",
+          "aliases": ["community", "community server"],
+          "tier": 2,
+          "fact": "Turning a server into a Community server unlocks tools like Insights, Welcome Screen and Discovery."
+        },
+        {
+          "name": "Server Subscriptions",
+          "aliases": ["server subscription", "role subscriptions", "paid roles"],
+          "tier": 4,
+          "fact": "Eligible servers can sell monthly subscriptions that give members paid roles and perks."
+        },
+        {
+          "name": "Server Shop",
+          "aliases": ["server products", "shop"],
+          "tier": 4,
+          "fact": "Some servers have a Server Shop that sells digital products to members."
+        },
+        {
+          "name": "Server Tag",
+          "aliases": ["guild tag", "clan tag", "tag"],
+          "tier": 3,
+          "fact": "A Server Tag is a short tag members can show next to their name everywhere on Discord."
+        },
+        {
+          "name": "Enhanced Role Styles",
+          "aliases": ["gradient roles", "holographic roles", "role styles"],
+          "tier": 4,
+          "fact": "Boost-powered role colors with animated gradient and holographic effects."
+        },
+        {
+          "name": "Role Icons",
+          "aliases": ["role icon", "custom role icons"],
+          "tier": 3,
+          "fact": "Boosted servers can give roles a small icon shown next to members' names."
+        },
+        {
+          "name": "Linked Roles",
+          "aliases": ["linked role", "connection roles"],
+          "tier": 4,
+          "fact": "Linked Roles give members a role when a connected account meets requirements set by an app."
+        },
+        {
+          "name": "Server Guide",
+          "aliases": ["guide", "new member guide"],
+          "tier": 4,
+          "fact": "Server Guide is a space new members see after they join, set up by admins to welcome them."
+        },
+        {
+          "name": "Pause Invites",
+          "aliases": ["invites paused", "disable invites"],
+          "tier": 3,
+          "fact": "Admins can pause invites to stop new people joining for a while, for example during a raid."
+        },
+        {
+          "name": "Prune",
+          "aliases": ["prune members", "member prune"],
+          "tier": 3,
+          "fact": "Pruning mass-kicks members who haven't been online for a set number of days."
+        },
+        {
+          "name": "Transfer Ownership",
+          "aliases": ["transfer server ownership", "ownership"],
+          "tier": 2,
+          "fact": "The owner can hand the server, and the crown, to another member."
+        },
+        {
+          "name": "Delete Server",
+          "aliases": ["delete", "delete the server"],
+          "tier": 1,
+          "fact": "Only the owner can delete a server, from the bottom of the server settings."
+        },
+        {
+          "name": "Members",
+          "aliases": ["members page", "member list"],
+          "tier": 2,
+          "fact": "The Members page lists everyone with join dates and filters, for moderation."
+        },
+        {
+          "name": "Security Actions",
+          "aliases": ["activity alerts", "safety setup", "lockdown"],
+          "tier": 4,
+          "fact": "Activity alerts warn admins about unusual activity, and security actions can pause invites and DMs between non-friends."
+        },
+        {
+          "name": "System Messages",
+          "aliases": ["system messages channel", "welcome messages", "join messages"],
+          "tier": 3,
+          "fact": "On the Overview page, admins pick the text channel where welcome messages for new members appear."
+        },
+        {
+          "name": "Community Updates Channel",
+          "aliases": ["public server updates", "community updates", "updates channel"],
+          "tier": 4,
+          "fact": "Community servers pick a private channel where Discord posts updates for moderators."
+        },
+        {
+          "name": "Member Applications",
+          "aliases": ["applications", "join applications", "server applications"],
+          "tier": 4,
+          "fact": "Servers can make people fill out an application that admins approve before they can join."
+        },
+        {
+          "name": "Server Web Page",
+          "aliases": ["web page", "server page"],
+          "tier": 5,
+          "fact": "Discoverable servers get a public web page so people can read about them before joining."
+        },
+        {
+          "name": "Server Hub",
+          "aliases": ["hub"],
+          "tier": 5,
+          "fact": "Server Hub is an experiment that gives a server a shared space with top games, a gaming leaderboard and a whiteboard."
+        }
+      ]
+    },
+    {
+      "id": "connection",
+      "prompt": "Name an account you can connect to your Discord profile",
+      "hint": "Services under User Settings > Connections, past or present",
+      "answers": [
+        {
+          "name": "Spotify",
+          "tier": 1,
+          "fact": "Connection type \"spotify\". It shows \"Listening to Spotify\" and powered the old Listen Along feature.",
+          "aliases": []
+        },
+        {
+          "name": "Twitch",
+          "tier": 1,
+          "fact": "Connection type \"twitch\". Linking Twitch can sync subscriber roles and show your Streaming status.",
+          "aliases": []
+        },
+        {
+          "name": "YouTube",
+          "tier": 1,
+          "fact": "Connection type \"youtube\". Linking it can sync channel members to server roles.",
+          "aliases": []
+        },
+        {
+          "name": "Steam",
+          "tier": 1,
+          "fact": "Connection type \"steam\".",
+          "aliases": []
+        },
+        {
+          "name": "Xbox",
+          "aliases": ["xbox live", "xbox network"],
+          "tier": 1,
+          "fact": "Connection type \"xbox\". It shows Xbox games as your activity."
+        },
+        {
+          "name": "PlayStation Network",
+          "aliases": ["playstation", "psn", "ps5"],
+          "tier": 1,
+          "fact": "Connection type \"playstation\". It shows your PS4/PS5 game as your status."
+        },
+        {
+          "name": "GitHub",
+          "tier": 2,
+          "fact": "Connection type \"github\".",
+          "aliases": []
+        },
+        {
+          "name": "Reddit",
+          "tier": 2,
+          "fact": "Connection type \"reddit\".",
+          "aliases": []
+        },
+        {
+          "name": "X (Twitter)",
+          "aliases": ["twitter", "x"],
+          "tier": 2,
+          "fact": "Connection type \"twitter\", shown as X (Twitter) after the rebrand. The client also keeps a twitter_legacy type."
+        },
+        {
+          "name": "Battle.net",
+          "aliases": ["battlenet", "blizzard"],
+          "tier": 2,
+          "fact": "The API deprecated legacy Battle.net connections from 22 September 2026 as they moved to the Social SDK."
+        },
+        {
+          "name": "Epic Games",
+          "aliases": ["epic", "epicgames", "fortnite"],
+          "tier": 2,
+          "fact": "Connection type \"epicgames\"."
+        },
+        {
+          "name": "Riot Games",
+          "aliases": ["riot", "riotgames", "valorant"],
+          "tier": 2,
+          "fact": "The API stopped returning Riot Games connections in July 2026 when they moved to the Discord Social SDK."
+        },
+        {
+          "name": "League of Legends",
+          "aliases": ["lol", "leagueoflegends"],
+          "tier": 3,
+          "fact": "Connection type \"leagueoflegends\", deprecated together with Riot Games in July 2026."
+        },
+        {
+          "name": "Crunchyroll",
+          "tier": 3,
+          "fact": "Connection type \"crunchyroll\". It can show the anime you're watching.",
+          "aliases": []
+        },
+        {
+          "name": "Bungie.net",
+          "aliases": ["bungie", "destiny"],
+          "tier": 4,
+          "fact": "Connection type \"bungie\", for Destiny players."
+        },
+        {
+          "name": "eBay",
+          "tier": 4,
+          "fact": "Connection type \"ebay\", one of the odder shopping connections.",
+          "aliases": []
+        },
+        {
+          "name": "PayPal",
+          "tier": 3,
+          "fact": "Connection type \"paypal\".",
+          "aliases": []
+        },
+        {
+          "name": "TikTok",
+          "tier": 2,
+          "fact": "Connection type \"tiktok\".",
+          "aliases": []
+        },
+        {
+          "name": "Instagram",
+          "aliases": ["ig", "insta"],
+          "tier": 2,
+          "fact": "Connection type \"instagram\". The docs mark it with an asterisk: it can no longer be added."
+        },
+        {
+          "name": "Facebook",
+          "aliases": ["fb", "meta"],
+          "tier": 2,
+          "fact": "Connection type \"facebook\", still listed in the API's services table."
+        },
+        {
+          "name": "Skype",
+          "tier": 3,
+          "fact": "Connection type \"skype\". The docs mark it as one that can no longer be added.",
+          "aliases": []
+        },
+        {
+          "name": "Domain",
+          "aliases": ["website", "your domain", "dns"],
+          "tier": 3,
+          "fact": "Connection type \"domain\". You verify a website you own with a DNS record."
+        },
+        {
+          "name": "Bluesky",
+          "aliases": ["bsky"],
+          "tier": 3,
+          "fact": "Connection type \"bluesky\"."
+        },
+        {
+          "name": "Mastodon",
+          "aliases": ["fediverse"],
+          "tier": 4,
+          "fact": "Connection type \"mastodon\"."
+        },
+        {
+          "name": "Roblox",
+          "tier": 2,
+          "fact": "Connection type \"roblox\".",
+          "aliases": []
+        },
+        {
+          "name": "Amazon Music",
+          "aliases": ["amazon"],
+          "tier": 3,
+          "fact": "Connection type \"amazon-music\". It's the only service value with a hyphen."
+        },
+        {
+          "name": "Samsung Galaxy",
+          "aliases": ["samsung"],
+          "tier": 5,
+          "fact": "The client lists a \"samsung\" connection type that showed games played on Galaxy phones."
+        },
+        {
+          "name": "Letterboxd",
+          "tier": 5,
+          "fact": "The film diary site appears as a \"letterboxd\" connection type in the current client.",
+          "aliases": []
+        },
+        {
+          "name": "SoundCloud",
+          "aliases": ["sound cloud"],
+          "tier": 4,
+          "fact": "The current client lists a \"soundcloud\" connection type."
+        },
+        {
+          "name": "Meta Quest",
+          "aliases": ["oculus", "horizon", "meta horizon"],
+          "tier": 4,
+          "fact": "The current client lists a meta_quest_or_horizon connection type."
+        },
+        {
+          "name": "Contacts",
+          "aliases": ["phone contacts", "contact sync"],
+          "tier": 6,
+          "fact": "The client lists a \"contacts\" connection type for syncing phone contacts to find friends."
+        }
+      ]
+    },
+    {
+      "id": "client-language",
+      "prompt": "Name a language the Discord app is available in",
+      "hint": "Options under User Settings > Language",
+      "answers": [
+        {
+          "name": "English (US)",
+          "aliases": ["english", "en-us", "american english", "english us"],
+          "tier": 1,
+          "fact": "Locale en-US, the default. Discord also offers en-GB."
+        },
+        {
+          "name": "English (UK)",
+          "aliases": ["british english", "en-gb", "english uk"],
+          "tier": 2,
+          "fact": "Locale en-GB, a separate option from US English."
+        },
+        {
+          "name": "Spanish (Spain)",
+          "aliases": ["spanish", "espanol", "es-es", "castilian"],
+          "tier": 1,
+          "fact": "Locale es-ES."
+        },
+        {
+          "name": "Spanish (Latin America)",
+          "aliases": ["latam spanish", "es-419", "espanol latam", "latin american spanish"],
+          "tier": 3,
+          "fact": "Locale es-419. The 419 is the UN M.49 code for Latin America."
+        },
+        {
+          "name": "French",
+          "aliases": ["francais", "fr"],
+          "tier": 1,
+          "fact": "Locale fr."
+        },
+        {
+          "name": "German",
+          "aliases": ["deutsch", "de"],
+          "tier": 1,
+          "fact": "Locale de."
+        },
+        {
+          "name": "Italian",
+          "aliases": ["italiano", "it"],
+          "tier": 2,
+          "fact": "Locale it."
+        },
+        {
+          "name": "Portuguese (Brazil)",
+          "aliases": ["portuguese", "brazilian portuguese", "pt-br", "portugues do brasil"],
+          "tier": 2,
+          "fact": "Locale pt-BR. Discord offers Brazilian Portuguese but not European Portuguese."
+        },
+        {
+          "name": "Dutch",
+          "aliases": ["nederlands", "nl"],
+          "tier": 2,
+          "fact": "Locale nl."
+        },
+        {
+          "name": "Polish",
+          "aliases": ["polski", "pl"],
+          "tier": 2,
+          "fact": "Locale pl."
+        },
+        {
+          "name": "Russian",
+          "aliases": ["ru"],
+          "tier": 1,
+          "fact": "Locale ru."
+        },
+        {
+          "name": "Ukrainian",
+          "aliases": ["uk", "ukrainian language"],
+          "tier": 3,
+          "fact": "Locale uk. That's Ukrainian, not the United Kingdom."
+        },
+        {
+          "name": "Turkish",
+          "aliases": ["turkce", "tr"],
+          "tier": 2,
+          "fact": "Locale tr."
+        },
+        {
+          "name": "Japanese",
+          "aliases": ["ja", "nihongo"],
+          "tier": 1,
+          "fact": "Locale ja."
+        },
+        {
+          "name": "Korean",
+          "aliases": ["ko", "hangugeo"],
+          "tier": 2,
+          "fact": "Locale ko."
+        },
+        {
+          "name": "Chinese (Simplified)",
+          "aliases": ["chinese", "simplified chinese", "zh-cn", "mandarin"],
+          "tier": 1,
+          "fact": "Locale zh-CN, listed as Chinese, China. Discord is blocked in mainland China."
+        },
+        {
+          "name": "Chinese (Traditional)",
+          "aliases": ["traditional chinese", "zh-tw", "taiwanese"],
+          "tier": 3,
+          "fact": "Locale zh-TW, listed as Chinese, Taiwan."
+        },
+        {
+          "name": "Swedish",
+          "aliases": ["svenska", "sv-se"],
+          "tier": 3,
+          "fact": "Locale sv-SE."
+        },
+        {
+          "name": "Norwegian",
+          "aliases": ["norsk", "no"],
+          "tier": 3,
+          "fact": "Locale \"no\", which looks like a yes/no answer."
+        },
+        {
+          "name": "Danish",
+          "aliases": ["dansk", "da"],
+          "tier": 3,
+          "fact": "Locale da."
+        },
+        {
+          "name": "Finnish",
+          "aliases": ["suomi", "fi"],
+          "tier": 3,
+          "fact": "Locale fi."
+        },
+        {
+          "name": "Czech",
+          "aliases": ["cestina", "cs"],
+          "tier": 3,
+          "fact": "Locale cs."
+        },
+        {
+          "name": "Hungarian",
+          "aliases": ["magyar", "hu"],
+          "tier": 4,
+          "fact": "Locale hu."
+        },
+        {
+          "name": "Romanian",
+          "aliases": ["romana", "ro"],
+          "tier": 4,
+          "fact": "Locale ro."
+        },
+        {
+          "name": "Greek",
+          "aliases": ["el", "ellinika"],
+          "tier": 4,
+          "fact": "Locale el."
+        },
+        {
+          "name": "Bulgarian",
+          "aliases": ["bg"],
+          "tier": 5,
+          "fact": "Locale bg."
+        },
+        {
+          "name": "Croatian",
+          "aliases": ["hrvatski", "hr"],
+          "tier": 5,
+          "fact": "Locale hr."
+        },
+        {
+          "name": "Lithuanian",
+          "aliases": ["lietuviskai", "lt"],
+          "tier": 6,
+          "fact": "Locale lt."
+        },
+        {
+          "name": "Vietnamese",
+          "aliases": ["tieng viet", "vi"],
+          "tier": 3,
+          "fact": "Locale vi."
+        },
+        {
+          "name": "Thai",
+          "aliases": ["th"],
+          "tier": 3,
+          "fact": "Locale th."
+        },
+        {
+          "name": "Hindi",
+          "aliases": ["hi"],
+          "tier": 3,
+          "fact": "Locale hi."
+        },
+        {
+          "name": "Indonesian",
+          "aliases": ["bahasa indonesia", "id"],
+          "tier": 3,
+          "fact": "Locale id. The settings list it first, sorted by its native name Bahasa Indonesia."
+        }
+      ]
+    },
+    {
+      "id": "message-type",
+      "prompt": "Name a Discord message type or message flag",
+      "hint": "Names from the API's lists of message types and flags, documented or not. Readable forms count.",
+      "answers": [
+        {
+          "name": "DEFAULT",
+          "aliases": ["normal message", "regular message"],
+          "tier": 1,
+          "fact": "Type 0: an ordinary message."
+        },
+        {
+          "name": "REPLY",
+          "aliases": ["reply message", "inline reply"],
+          "tier": 1,
+          "fact": "Type 19, created when you reply to a message."
+        },
+        {
+          "name": "RECIPIENT_ADD",
+          "aliases": ["added to group dm", "recipient add"],
+          "tier": 2,
+          "fact": "Type 1: \"X added Y to the group\". It can't be deleted."
+        },
+        {
+          "name": "RECIPIENT_REMOVE",
+          "aliases": ["removed from group dm"],
+          "tier": 3,
+          "fact": "Type 2: someone left or was removed from a group DM."
+        },
+        {
+          "name": "CALL",
+          "aliases": ["call message", "missed call"],
+          "tier": 2,
+          "fact": "Type 3: the \"started a call\" or missed-call notice in DMs."
+        },
+        {
+          "name": "CHANNEL_NAME_CHANGE",
+          "aliases": ["group name change"],
+          "tier": 3,
+          "fact": "Type 4: a group DM was renamed."
+        },
+        {
+          "name": "CHANNEL_ICON_CHANGE",
+          "aliases": ["group icon change"],
+          "tier": 3,
+          "fact": "Type 5: a group DM icon was changed."
+        },
+        {
+          "name": "CHANNEL_PINNED_MESSAGE",
+          "aliases": ["pinned message", "pin notice"],
+          "tier": 1,
+          "fact": "Type 6: \"X pinned a message to this channel\"."
+        },
+        {
+          "name": "USER_JOIN",
+          "aliases": ["join message", "welcome message", "member join"],
+          "tier": 1,
+          "fact": "Type 7: the randomized welcome message shown when someone joins a server."
+        },
+        {
+          "name": "GUILD_BOOST",
+          "aliases": ["boost message", "server boost message"],
+          "tier": 1,
+          "fact": "Type 8: \"X just boosted the server!\"."
+        },
+        {
+          "name": "GUILD_BOOST_TIER_1",
+          "aliases": ["boost tier 1", "level 1 boost"],
+          "tier": 2,
+          "fact": "Type 9: a boost that pushed the server to Level 1. There are also TIER_2 (10) and TIER_3 (11)."
+        },
+        {
+          "name": "GUILD_BOOST_TIER_2",
+          "aliases": ["boost tier 2", "level 2 boost"],
+          "tier": 3,
+          "fact": "Type 10: a boost that pushed the server to Level 2."
+        },
+        {
+          "name": "GUILD_BOOST_TIER_3",
+          "aliases": ["boost tier 3", "level 3 boost"],
+          "tier": 3,
+          "fact": "Type 11: the server reached Boost Level 3."
+        },
+        {
+          "name": "CHANNEL_FOLLOW_ADD",
+          "aliases": ["channel follow", "follow announcement"],
+          "tier": 3,
+          "fact": "Type 12: someone followed this announcement channel into another server."
+        },
+        {
+          "name": "GUILD_DISCOVERY_DISQUALIFIED",
+          "aliases": ["discovery disqualified"],
+          "tier": 5,
+          "fact": "Type 14: the server was removed from Discovery. REQUALIFIED is 15."
+        },
+        {
+          "name": "GUILD_DISCOVERY_REQUALIFIED",
+          "aliases": ["discovery requalified"],
+          "tier": 5,
+          "fact": "Type 15: the server qualifies for Discovery again."
+        },
+        {
+          "name": "GUILD_DISCOVERY_GRACE_PERIOD_INITIAL_WARNING",
+          "aliases": ["discovery initial warning"],
+          "tier": 5,
+          "fact": "Type 16: the first warning that a server's Discovery eligibility is at risk."
+        },
+        {
+          "name": "GUILD_DISCOVERY_GRACE_PERIOD_FINAL_WARNING",
+          "aliases": ["discovery final warning", "grace period warning"],
+          "tier": 5,
+          "fact": "Type 17, one of the longest enum names. Type 16 is the initial warning."
+        },
+        {
+          "name": "THREAD_CREATED",
+          "aliases": ["thread created"],
+          "tier": 2,
+          "fact": "Type 18: \"X started a thread\"."
+        },
+        {
+          "name": "CHAT_INPUT_COMMAND",
+          "aliases": ["slash command", "slash command response"],
+          "tier": 2,
+          "fact": "Type 20: a response to a slash command."
+        },
+        {
+          "name": "THREAD_STARTER_MESSAGE",
+          "aliases": ["thread starter"],
+          "tier": 4,
+          "fact": "Type 21: the first message in a thread started from an existing message. It can't be deleted."
+        },
+        {
+          "name": "GUILD_INVITE_REMINDER",
+          "aliases": ["invite reminder"],
+          "tier": 3,
+          "fact": "Type 22: a reminder for a new server owner to invite friends."
+        },
+        {
+          "name": "CONTEXT_MENU_COMMAND",
+          "aliases": ["context menu command", "user command"],
+          "tier": 3,
+          "fact": "Type 23: a response to a right-click context menu command."
+        },
+        {
+          "name": "AUTO_MODERATION_ACTION",
+          "aliases": ["automod alert", "automod message"],
+          "tier": 2,
+          "fact": "Type 24, AutoMod's alert message. It can only be deleted by users with Manage Messages."
+        },
+        {
+          "name": "ROLE_SUBSCRIPTION_PURCHASE",
+          "aliases": ["role subscription purchase"],
+          "tier": 4,
+          "fact": "Type 25: someone bought a server role subscription."
+        },
+        {
+          "name": "INTERACTION_PREMIUM_UPSELL",
+          "aliases": ["premium upsell"],
+          "tier": 5,
+          "fact": "Type 26: an app's upsell for premium features."
+        },
+        {
+          "name": "STAGE_START",
+          "aliases": ["stage started"],
+          "tier": 3,
+          "fact": "Type 27: a Stage went live. STAGE_END is 28, STAGE_SPEAKER 29 and STAGE_TOPIC 31."
+        },
+        {
+          "name": "STAGE_END",
+          "aliases": ["stage ended"],
+          "tier": 3,
+          "fact": "Type 28: a Stage ended."
+        },
+        {
+          "name": "STAGE_SPEAKER",
+          "aliases": ["stage speaker", "became a speaker"],
+          "tier": 4,
+          "fact": "Type 29: someone became a speaker on a Stage."
+        },
+        {
+          "name": "STAGE_TOPIC",
+          "aliases": ["stage topic change"],
+          "tier": 4,
+          "fact": "Type 31. Number 30 is skipped in the public docs."
+        },
+        {
+          "name": "GUILD_APPLICATION_PREMIUM_SUBSCRIPTION",
+          "aliases": ["app subscription message"],
+          "tier": 5,
+          "fact": "Type 32: a server bought an app's premium subscription."
+        },
+        {
+          "name": "GUILD_INCIDENT_ALERT_MODE_ENABLED",
+          "aliases": ["incident alert", "security actions enabled", "lockdown"],
+          "tier": 4,
+          "fact": "Type 36: a server turned on incident actions, such as pausing invites or DMs, during a raid."
+        },
+        {
+          "name": "GUILD_INCIDENT_ALERT_MODE_DISABLED",
+          "aliases": ["incident actions disabled"],
+          "tier": 4,
+          "fact": "Type 37: incident actions were turned off again."
+        },
+        {
+          "name": "GUILD_INCIDENT_REPORT_FALSE_ALARM",
+          "aliases": ["false alarm"],
+          "tier": 4,
+          "fact": "Type 39: a reported raid turned out to be a false alarm."
+        },
+        {
+          "name": "GUILD_INCIDENT_REPORT_RAID",
+          "aliases": ["raid report"],
+          "tier": 4,
+          "fact": "Type 38: a raid was reported. Type 39 reports a false alarm."
+        },
+        {
+          "name": "PURCHASE_NOTIFICATION",
+          "aliases": ["purchase notification"],
+          "tier": 4,
+          "fact": "Type 44: an announcement that someone bought a server product."
+        },
+        {
+          "name": "POLL_RESULT",
+          "aliases": ["poll result", "poll results", "poll ended"],
+          "tier": 2,
+          "fact": "Type 46: the summary posted when a poll ends."
+        },
+        {
+          "name": "STAGE_RAISE_HAND",
+          "aliases": ["raise hand", "requested to speak"],
+          "tier": 4,
+          "fact": "Undocumented type 30, shown as \"{user} requested to speak.\" on a Stage."
+        },
+        {
+          "name": "PREMIUM_REFERRAL",
+          "aliases": ["nitro referral", "referral"],
+          "tier": 5,
+          "fact": "Undocumented type 35, used for Nitro referral messages."
+        },
+        {
+          "name": "GUILD_DEADCHAT_REVIVE_PROMPT",
+          "aliases": ["dead chat prompt", "deadchat revive"],
+          "tier": 5,
+          "fact": "Undocumented type 40, a prompt that tries to revive a quiet chat."
+        },
+        {
+          "name": "CUSTOM_GIFT",
+          "aliases": ["gift message"],
+          "tier": 5,
+          "fact": "Undocumented type 41, a gift rendered from an embed and gift info."
+        },
+        {
+          "name": "GUILD_GAMING_STATS_PROMPT",
+          "aliases": ["gaming stats prompt", "gaming stats"],
+          "tier": 6,
+          "fact": "Undocumented type 42, a prompt about members' gaming stats."
+        },
+        {
+          "name": "CHANGELOG",
+          "aliases": ["changelog message", "whats new"],
+          "tier": 5,
+          "fact": "Undocumented type 47, used for changelog posts."
+        },
+        {
+          "name": "NITRO_NOTIFICATION",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented type 48, a special Nitro notice rendered from the message content."
+        },
+        {
+          "name": "CHANNEL_LINKED_TO_LOBBY",
+          "aliases": ["linked to lobby", "lobby link"],
+          "tier": 6,
+          "fact": "Undocumented type 49, posted when a channel is linked to a game lobby."
+        },
+        {
+          "name": "GIFTING_PROMPT",
+          "aliases": [],
+          "tier": 5,
+          "fact": "Undocumented type 50, a special embed that nudges you to send a gift."
+        },
+        {
+          "name": "IN_GAME_MESSAGE_NUX",
+          "aliases": ["in game message", "messaged you from a game"],
+          "tier": 5,
+          "fact": "Undocumented type 51: \"{user} messaged you from {game}\", with a note that in-game chat may lack rich features."
+        },
+        {
+          "name": "GUILD_JOIN_REQUEST_ACCEPT_NOTIFICATION",
+          "aliases": ["application approved", "join request accepted"],
+          "tier": 5,
+          "fact": "Undocumented type 52, posted when a member's server application is approved."
+        },
+        {
+          "name": "GUILD_JOIN_REQUEST_REJECT_NOTIFICATION",
+          "aliases": ["application rejected", "join request rejected"],
+          "tier": 5,
+          "fact": "Undocumented type 53, posted when a server application is rejected."
+        },
+        {
+          "name": "GUILD_JOIN_REQUEST_WITHDRAWN_NOTIFICATION",
+          "aliases": ["application withdrawn", "join request withdrawn"],
+          "tier": 5,
+          "fact": "Undocumented type 54, posted when someone withdraws their server application."
+        },
+        {
+          "name": "HD_STREAMING_UPGRADED",
+          "aliases": ["hd splash potion", "hd streaming upgrade"],
+          "tier": 6,
+          "fact": "Undocumented type 55, shown as \"{user} activated HD Splash Potion\"."
+        },
+        {
+          "name": "REPORT_TO_MOD_DELETED_MESSAGE",
+          "aliases": ["report to mod deleted", "mod deleted the message"],
+          "tier": 5,
+          "fact": "Undocumented type 58, posted when a moderator deletes a reported message."
+        },
+        {
+          "name": "REPORT_TO_MOD_TIMEOUT_USER",
+          "aliases": ["report to mod timeout", "mod timed out"],
+          "tier": 5,
+          "fact": "Undocumented type 59, posted when a moderator times out a reported user."
+        },
+        {
+          "name": "REPORT_TO_MOD_KICK_USER",
+          "aliases": ["report to mod kick", "mod kicked"],
+          "tier": 5,
+          "fact": "Undocumented type 60, posted when a moderator kicks a reported user."
+        },
+        {
+          "name": "EPHEMERAL",
+          "aliases": ["only you can see this", "ephemeral message"],
+          "tier": 1,
+          "fact": "1 << 6: shown only to the user who invoked the interaction (\"Only you can see this\")."
+        },
+        {
+          "name": "SUPPRESS_EMBEDS",
+          "aliases": ["remove embeds", "no embeds"],
+          "tier": 2,
+          "fact": "1 << 2: the message is sent without embeds. It's set when you remove a link preview."
+        },
+        {
+          "name": "SUPPRESS_NOTIFICATIONS",
+          "aliases": ["silent message", "silent", "@silent"],
+          "tier": 2,
+          "fact": "1 << 12: no push or desktop notification. It's set by starting a message with @silent."
+        },
+        {
+          "name": "IS_VOICE_MESSAGE",
+          "aliases": ["voice message"],
+          "tier": 2,
+          "fact": "1 << 13 marks a voice message. Sending one needs the SEND_VOICE_MESSAGES permission."
+        },
+        {
+          "name": "CROSSPOSTED",
+          "aliases": ["published", "crosspost"],
+          "tier": 3,
+          "fact": "1 << 0: published to channels that follow this announcement channel."
+        },
+        {
+          "name": "IS_CROSSPOST",
+          "aliases": ["followed message"],
+          "tier": 3,
+          "fact": "1 << 1: the message came from another server's announcement channel."
+        },
+        {
+          "name": "SOURCE_MESSAGE_DELETED",
+          "aliases": ["source deleted"],
+          "tier": 4,
+          "fact": "1 << 3: the original of this crossposted message was deleted."
+        },
+        {
+          "name": "URGENT",
+          "aliases": ["urgent message", "system urgent"],
+          "tier": 4,
+          "fact": "1 << 4: sent by Discord's urgent message system, the official Trust & Safety notices."
+        },
+        {
+          "name": "HAS_THREAD",
+          "aliases": [],
+          "tier": 3,
+          "fact": "1 << 5: a thread hangs off this message and shares its id."
+        },
+        {
+          "name": "LOADING",
+          "aliases": ["thinking", "bot is thinking"],
+          "tier": 3,
+          "fact": "1 << 7: a deferred interaction response, shown as \"Bot is thinking...\"."
+        },
+        {
+          "name": "FAILED_TO_MENTION_SOME_ROLES_IN_THREAD",
+          "aliases": ["failed to mention roles"],
+          "tier": 5,
+          "fact": "1 << 8: some mentioned roles' members couldn't be added to the thread. It's the longest flag name."
+        },
+        {
+          "name": "HAS_SNAPSHOT",
+          "aliases": ["forwarded message", "forward", "snapshot"],
+          "tier": 3,
+          "fact": "1 << 14: the message holds a snapshot made by Message Forwarding."
+        },
+        {
+          "name": "IS_COMPONENTS_V2",
+          "aliases": ["components v2", "cv2"],
+          "tier": 4,
+          "fact": "1 << 15 turns on fully component-driven layouts. Once set, it can't be removed."
+        },
+        {
+          "name": "GUILD_FEED_HIDDEN",
+          "aliases": ["hidden from feed"],
+          "tier": 5,
+          "fact": "Undocumented flag for a message hidden from the server's feed."
+        },
+        {
+          "name": "SHOULD_SHOW_LINK_NOT_DISCORD_WARNING",
+          "aliases": ["link not discord warning", "fake discord link warning"],
+          "tier": 6,
+          "fact": "Undocumented flag for a message whose link pretends to be Discord, so a warning is shown."
+        },
+        {
+          "name": "SENT_BY_SOCIAL_LAYER_INTEGRATION",
+          "aliases": ["social layer", "sent by social layer"],
+          "tier": 6,
+          "fact": "Undocumented flag for a message triggered by the Social SDK integration."
+        },
+        {
+          "name": "HIDDEN_SUSPENDED_USER",
+          "aliases": ["suspended user", "hidden suspended"],
+          "tier": 5,
+          "fact": "Undocumented flag for a message hidden because its author is suspended."
+        },
+        {
+          "name": "IS_FIRST_BOOSTER",
+          "aliases": ["first booster", "first boost"],
+          "tier": 5,
+          "fact": "Undocumented flag that marks a boost message as the server's first booster."
+        },
+        {
+          "name": "IS_GUILD_OFFICIAL",
+          "aliases": ["guild official", "official message"],
+          "tier": 5,
+          "fact": "Undocumented flag for a message marked as official in a verified server."
+        }
+      ]
+    },
+    {
+      "id": "voice-tech",
+      "prompt": "Name something you can do or use in a Discord call",
+      "hint": "Buttons, settings and features, or the codecs and encryption behind them, past or present",
+      "answers": [
+        {
+          "name": "Opus",
+          "aliases": ["opus codec"],
+          "tier": 3,
+          "fact": "The audio codec for all Discord voice. The client lists it as \"opus\" next to its video codecs."
+        },
+        {
+          "name": "Krisp",
+          "aliases": ["krisp noise suppression"],
+          "tier": 2,
+          "fact": "Third-party machine-learning noise suppression that runs on your device. It removes sounds like barking dogs and vacuums."
+        },
+        {
+          "name": "DAVE",
+          "aliases": [
+            "dave protocol",
+            "audio video end to end encryption",
+            "discord audio and video e2ee"
+          ],
+          "tier": 4,
+          "fact": "Discord's audio and video end-to-end encryption protocol. It became mandatory for all DMs, voice channels and Go Live from 2 March 2026."
+        },
+        {
+          "name": "End-to-end encryption",
+          "aliases": ["e2ee", "end to end encryption"],
+          "tier": 3,
+          "fact": "Calls between updated clients are E2EE automatically. You can compare privacy codes out-of-band to verify someone."
+        },
+        {
+          "name": "MLS",
+          "aliases": ["messaging layer security", "rfc 9420"],
+          "tier": 5,
+          "fact": "DAVE exchanges keys in an MLS group (RFC 9420) and derives per-sender ratcheted media keys."
+        },
+        {
+          "name": "WebRTC",
+          "aliases": ["web rtc"],
+          "tier": 4,
+          "fact": "The real-time media stack Discord's voice and video are built on."
+        },
+        {
+          "name": "RTP",
+          "aliases": ["real time transport protocol", "rtp packets"],
+          "tier": 5,
+          "fact": "Voice packets are RTP. The current transport encryption modes end in _rtpsize."
+        },
+        {
+          "name": "UDP",
+          "aliases": ["user datagram protocol"],
+          "tier": 4,
+          "fact": "Voice data goes over UDP. Clients use IP discovery to find their external address and port."
+        },
+        {
+          "name": "AES-256-GCM",
+          "aliases": ["aead_aes256_gcm_rtpsize", "aes gcm", "aes 256"],
+          "tier": 5,
+          "fact": "aead_aes256_gcm_rtpsize is the preferred transport encryption mode for voice."
+        },
+        {
+          "name": "XChaCha20-Poly1305",
+          "aliases": ["aead_xchacha20_poly1305_rtpsize", "xchacha20", "chacha"],
+          "tier": 6,
+          "fact": "The required fallback voice encryption mode. It replaced the older xsalsa20_poly1305 modes."
+        },
+        {
+          "name": "XSalsa20-Poly1305",
+          "aliases": ["xsalsa20_poly1305", "xsalsa20", "salsa20"],
+          "tier": 6,
+          "fact": "The original libsodium voice encryption mode, now deprecated in favour of the AEAD _rtpsize modes."
+        },
+        {
+          "name": "H.264",
+          "aliases": ["h264", "avc"],
+          "tier": 4,
+          "fact": "A video codec the client supports for camera and Go Live."
+        },
+        {
+          "name": "H.265",
+          "aliases": ["h265", "hevc"],
+          "tier": 5,
+          "fact": "A video codec in the client's codec list, used for hardware-accelerated streams."
+        },
+        {
+          "name": "VP8",
+          "tier": 5,
+          "fact": "A video codec in the client's list. VP8 was WebRTC's original default.",
+          "aliases": []
+        },
+        {
+          "name": "VP9",
+          "tier": 5,
+          "fact": "A video codec in the client's list.",
+          "aliases": []
+        },
+        {
+          "name": "AV1",
+          "tier": 4,
+          "fact": "The newest video codec in the client's list.",
+          "aliases": []
+        },
+        {
+          "name": "Noise suppression",
+          "aliases": ["noise cancellation", "standard noise suppression"],
+          "tier": 2,
+          "fact": "A Voice & Video setting where you pick Krisp, Standard or None."
+        },
+        {
+          "name": "Echo cancellation",
+          "aliases": ["echo cancelation", "aec"],
+          "tier": 2,
+          "fact": "A Voice & Video toggle that stops your speakers echoing into your mic."
+        },
+        {
+          "name": "Automatic gain control",
+          "aliases": ["agc", "auto gain"],
+          "tier": 3,
+          "fact": "A Voice & Video toggle that evens out your mic volume."
+        },
+        {
+          "name": "Voice Activity Detection",
+          "aliases": ["vad", "voice activity", "input sensitivity"],
+          "tier": 2,
+          "fact": "The default input mode. Its permission bit is USE_VAD (1 << 25), and without it you must use push-to-talk."
+        },
+        {
+          "name": "Push to Talk",
+          "aliases": ["ptt", "push-to-talk"],
+          "tier": 1,
+          "fact": "The alternative to voice activity: your mic only sends while you hold a key."
+        },
+        {
+          "name": "Priority Speaker",
+          "aliases": ["priority speaker mode"],
+          "tier": 3,
+          "fact": "Permission 1 << 8. While a priority speaker talks, everyone else is lowered."
+        },
+        {
+          "name": "Attenuation",
+          "aliases": ["ducking", "volume ducking"],
+          "tier": 3,
+          "fact": "A setting that lowers other apps' volume while someone speaks."
+        },
+        {
+          "name": "Voice filters",
+          "aliases": ["voice changer", "voice filter"],
+          "tier": 4,
+          "fact": "Voice changer filters were tested with a small group, then rolled back from 19 August."
+        },
+        {
+          "name": "Quality of Service",
+          "aliases": ["qos", "high packet priority"],
+          "tier": 4,
+          "fact": "The \"Enable Quality of Service High Packet Priority\" setting marks Discord voice packets for routers."
+        },
+        {
+          "name": "Mute",
+          "aliases": ["mute mic", "mute yourself", "microphone mute"],
+          "tier": 1,
+          "fact": "The mic button next to your avatar mutes you so nobody hears you."
+        },
+        {
+          "name": "Deafen",
+          "aliases": ["deafen yourself", "headphones button"],
+          "tier": 1,
+          "fact": "Deafening stops you hearing anyone in the call, and also mutes you."
+        },
+        {
+          "name": "Screen share",
+          "aliases": ["share screen", "go live", "stream", "streaming"],
+          "tier": 1,
+          "fact": "Go Live and screen share let you stream a game, an app or your whole screen to the call."
+        },
+        {
+          "name": "Camera",
+          "aliases": ["video", "webcam", "turn on camera", "video call"],
+          "tier": 1,
+          "fact": "You can turn on your camera in a call to video chat."
+        },
+        {
+          "name": "Soundboard",
+          "aliases": ["soundboard sounds", "play a sound"],
+          "tier": 1,
+          "fact": "Soundboard lets people in a voice channel play short clips like the airhorn."
+        },
+        {
+          "name": "Activities",
+          "aliases": ["activity", "games in voice", "watch together", "launch an activity"],
+          "tier": 2,
+          "fact": "Activities are games and apps that everyone in a voice channel can play or watch together."
+        },
+        {
+          "name": "User volume",
+          "aliases": ["adjust volume", "user volume slider", "volume slider"],
+          "tier": 2,
+          "fact": "You can turn individual people up or down by right-clicking them in a voice channel."
+        },
+        {
+          "name": "Text chat in voice",
+          "aliases": ["voice chat text", "text in voice"],
+          "tier": 2,
+          "fact": "Every voice channel has its own text chat next to the call."
+        },
+        {
+          "name": "Voice channel status",
+          "aliases": ["channel status", "set a status"],
+          "tier": 3,
+          "fact": "Members with permission can set a short status on a voice channel to say what's going on."
+        },
+        {
+          "name": "Voice region",
+          "aliases": ["region override", "server region", "rtc region"],
+          "tier": 3,
+          "fact": "Each voice channel can be set to a voice region, or left on automatic."
+        },
+        {
+          "name": "Video backgrounds",
+          "aliases": ["video background", "background blur", "blur"],
+          "tier": 3,
+          "fact": "You can blur or replace the background behind your camera."
+        },
+        {
+          "name": "Clips",
+          "aliases": ["clip", "auto clips", "clipping"],
+          "tier": 3,
+          "fact": "Clips save the last few seconds of a stream or call as a video you can share."
+        },
+        {
+          "name": "Entrance sounds",
+          "aliases": ["entrance sound", "join sound"],
+          "tier": 3,
+          "fact": "Nitro members can pick a soundboard sound that plays when they join a voice channel."
+        },
+        {
+          "name": "Mic Test",
+          "aliases": ["mic check", "test mic", "lets check"],
+          "tier": 2,
+          "fact": "Voice & Video settings have a Mic Test that plays your microphone back so you hear how you sound."
+        },
+        {
+          "name": "Input and output device",
+          "aliases": ["input device", "output device", "microphone", "headset", "speakers"],
+          "tier": 2,
+          "fact": "Voice & Video settings let you choose which microphone and which speakers or headset Discord uses."
+        },
+        {
+          "name": "Game Overlay",
+          "aliases": ["overlay", "in game overlay"],
+          "tier": 2,
+          "fact": "The in-game overlay shows who's talking in your call on top of a game."
+        },
+        {
+          "name": "Multistream",
+          "aliases": ["watch multiple streams", "multiple streams"],
+          "tier": 4,
+          "fact": "You can watch more than one stream at a time in the same voice channel."
+        },
+        {
+          "name": "Mobile voice overlay",
+          "aliases": ["android voice overlay", "voice bubble"],
+          "tier": 4,
+          "fact": "On Android, a floating overlay keeps your call controls on screen while you use other apps."
+        },
+        {
+          "name": "Hang Status",
+          "aliases": ["hang", "chilling", "gaming status"],
+          "tier": 3,
+          "fact": "A voice-channel status like Chilling or Gaming that tells friends they can drop in."
+        },
+        {
+          "name": "Stage",
+          "aliases": ["stage channel", "request to speak", "raise hand"],
+          "tier": 2,
+          "fact": "Stage channels have speakers and an audience, who can raise a hand to ask to speak."
+        }
+      ]
+    },
+    {
+      "id": "user-settings",
+      "prompt": "Name something in your own Discord User Settings",
+      "hint": "Tabs, toggles and options behind the cog icon, on desktop or mobile",
+      "answers": [
+        {
+          "name": "Appearance",
+          "aliases": ["appearance tab", "appearance settings"],
+          "tier": 1,
+          "fact": "The Appearance tab holds the app theme, message display and other look-and-feel options."
+        },
+        {
+          "name": "Dark mode",
+          "aliases": ["dark theme", "light mode", "light theme", "theme"],
+          "tier": 1,
+          "fact": "You can switch Discord between dark and light themes in Appearance."
+        },
+        {
+          "name": "Notifications",
+          "aliases": ["notification settings", "notifications tab"],
+          "tier": 1,
+          "fact": "The Notifications tab controls desktop notifications and which sounds Discord plays."
+        },
+        {
+          "name": "Voice & Video",
+          "aliases": ["voice settings", "audio settings"],
+          "tier": 1,
+          "fact": "Voice & Video is where you pick your input and output devices and voice options."
+        },
+        {
+          "name": "My Account",
+          "aliases": ["account", "account settings"],
+          "tier": 1,
+          "fact": "The My Account tab holds your account details, with the Delete Account button at the bottom."
+        },
+        {
+          "name": "Profiles",
+          "aliases": ["edit profile", "profile settings", "user profile"],
+          "tier": 1,
+          "fact": "The Profiles settings let you edit your avatar, banner, display name and About Me."
+        },
+        {
+          "name": "Connections",
+          "aliases": ["connected accounts", "connections tab"],
+          "tier": 1,
+          "fact": "Connections lets you link accounts like Spotify, Xbox and PlayStation."
+        },
+        {
+          "name": "Language",
+          "aliases": ["language settings", "change language"],
+          "tier": 2,
+          "fact": "The Language tab changes the language the whole app uses."
+        },
+        {
+          "name": "Keybinds",
+          "aliases": ["keybind", "hotkeys", "shortcuts"],
+          "tier": 1,
+          "fact": "Keybinds lets you set your own keyboard shortcuts, such as push to talk or toggle mute."
+        },
+        {
+          "name": "Accessibility",
+          "aliases": ["accessibility tab", "accessibility settings"],
+          "tier": 2,
+          "fact": "The Accessibility tab gathers options like the saturation slider, sticker animation and text-to-speech."
+        },
+        {
+          "name": "Two-Factor Authentication",
+          "aliases": ["2fa", "mfa", "multi factor authentication", "authenticator app"],
+          "tier": 2,
+          "fact": "You can turn on multi-factor authentication with an authenticator app or SMS to protect your account."
+        },
+        {
+          "name": "Change Password",
+          "aliases": ["password", "reset password"],
+          "tier": 1,
+          "fact": "Your password can be changed from your account settings."
+        },
+        {
+          "name": "Delete Account",
+          "aliases": ["delete my account", "account deletion"],
+          "tier": 2,
+          "fact": "Delete Account sits at the bottom of My Account, and deletions take 15 days to process."
+        },
+        {
+          "name": "Push to Talk",
+          "aliases": ["ptt", "input mode"],
+          "tier": 2,
+          "fact": "Voice settings let you switch your input mode from Voice Activity to Push to Talk."
+        },
+        {
+          "name": "Privacy & Safety",
+          "aliases": ["privacy settings", "content and social"],
+          "tier": 2,
+          "fact": "The privacy settings control who can DM you, send friend requests and see your details."
+        },
+        {
+          "name": "Data & Privacy",
+          "aliases": ["how we use your data"],
+          "tier": 3,
+          "fact": "The data privacy controls decide how Discord uses your data, for example to personalize the app."
+        },
+        {
+          "name": "Streamer Mode",
+          "aliases": ["streamer mode settings"],
+          "tier": 2,
+          "fact": "Streamer Mode hides personal details like your email and invite links while you stream."
+        },
+        {
+          "name": "Developer Mode",
+          "aliases": ["dev mode", "copy id"],
+          "tier": 2,
+          "fact": "Turning on Developer Mode in User Settings lets you copy the ID of users, servers and messages."
+        },
+        {
+          "name": "Game Overlay",
+          "aliases": ["overlay", "in game overlay"],
+          "tier": 2,
+          "fact": "The game overlay settings turn on the in-game overlay and set its hotkey."
+        },
+        {
+          "name": "Compact mode",
+          "aliases": ["compact", "message display", "cozy mode"],
+          "tier": 3,
+          "fact": "Appearance lets you switch message display between Cozy and Compact."
+        },
+        {
+          "name": "Disable Account",
+          "aliases": ["disable my account", "deactivate account"],
+          "tier": 3,
+          "fact": "You can disable your account instead of deleting it, and come back later."
+        },
+        {
+          "name": "Nitro",
+          "aliases": ["subscriptions", "nitro tab", "subscription"],
+          "tier": 1,
+          "fact": "The Nitro and Subscriptions tabs in User Settings are where you subscribe or manage your plan."
+        },
+        {
+          "name": "Server Boost",
+          "aliases": ["server boosts", "boosts tab"],
+          "tier": 2,
+          "fact": "User Settings has a Server Boost tab for managing your boosts."
+        },
+        {
+          "name": "Billing",
+          "aliases": ["payment methods", "billing tab", "add payment method"],
+          "tier": 2,
+          "fact": "The Billing tab is where you add payment methods such as cards or Venmo."
+        },
+        {
+          "name": "Activity Privacy",
+          "aliases": ["activity sharing", "display current activity", "share my activity"],
+          "tier": 3,
+          "fact": "Activity settings decide whether others see what game you're playing or what you're listening to."
+        },
+        {
+          "name": "Noise Suppression",
+          "aliases": ["krisp", "noise cancellation"],
+          "tier": 2,
+          "fact": "Voice & Video lets you turn on Krisp noise suppression to filter background noise from your mic."
+        },
+        {
+          "name": "Switch Accounts",
+          "aliases": ["account switcher", "switch account", "add an account"],
+          "tier": 3,
+          "fact": "The account switcher lets you stay logged in to several accounts and swap between them."
+        },
+        {
+          "name": "Family Center",
+          "aliases": ["family centre", "parental controls"],
+          "tier": 3,
+          "fact": "Family Center lets a parent or guardian see who their teen talks to on Discord."
+        },
+        {
+          "name": "Clips",
+          "aliases": ["clips settings", "auto clips"],
+          "tier": 3,
+          "fact": "The Clips settings turn on clipping and set its keybind and length."
+        },
+        {
+          "name": "Reduced Motion",
+          "aliases": ["reduce motion", "reduced motion setting"],
+          "tier": 4,
+          "fact": "Reduced Motion cuts down animations in the app."
+        },
+        {
+          "name": "Text-to-Speech",
+          "aliases": ["tts"],
+          "tier": 3,
+          "fact": "Text-to-speech settings decide whether /tts messages are read out loud."
+        },
+        {
+          "name": "Spellcheck",
+          "aliases": ["spellchecker"],
+          "tier": 4,
+          "fact": "On Windows and macOS you can turn the system spellchecker on or off for what you type."
+        },
+        {
+          "name": "Request My Data",
+          "aliases": ["data package", "request data", "download my data"],
+          "tier": 4,
+          "fact": "You can request a copy of your data, which arrives as a data package."
+        },
+        {
+          "name": "Sensitive content filters",
+          "aliases": ["sensitive media", "explicit image filter", "content filter"],
+          "tier": 3,
+          "fact": "Sensitive content filters decide whether possibly sensitive images are blurred, blocked or shown."
+        },
+        {
+          "name": "Message Requests",
+          "aliases": ["message request", "dm requests"],
+          "tier": 3,
+          "fact": "DMs from people you don't share friends with can land in Message Requests."
+        },
+        {
+          "name": "Email notifications",
+          "aliases": ["email settings", "marketing emails"],
+          "tier": 4,
+          "fact": "You can choose which emails Discord sends you, such as marketing and activity emails."
+        },
+        {
+          "name": "Video Backgrounds",
+          "aliases": ["video background", "camera background"],
+          "tier": 3,
+          "fact": "Voice & Video lets you blur or replace your camera background."
+        },
+        {
+          "name": "Hardware Acceleration",
+          "aliases": ["hardware accel"],
+          "tier": 3,
+          "fact": "Hardware Acceleration uses your graphics card, and turning it off can fix laggy streams."
+        },
+        {
+          "name": "Custom App Icon",
+          "aliases": ["app icon", "app icons"],
+          "tier": 4,
+          "fact": "Nitro and Nitro Basic members can change the Discord app icon."
+        },
+        {
+          "name": "Passkeys",
+          "aliases": ["passkey", "security keys", "security key"],
+          "tier": 4,
+          "fact": "You can register passkeys or security keys to log in or confirm your identity."
+        },
+        {
+          "name": "Profile Privacy",
+          "aliases": ["profile privacy setting"],
+          "tier": 4,
+          "fact": "Profile Privacy decides who can see your profile details."
+        },
+        {
+          "name": "Country/Region",
+          "aliases": ["country", "region"],
+          "tier": 5,
+          "fact": "Country/Region sets the prices, currencies and payment methods you see in the store."
+        },
+        {
+          "name": "Language Filter",
+          "aliases": ["word filter", "hide words"],
+          "tier": 6,
+          "fact": "An experimental filter that hides certain words in messages you receive."
+        },
+        {
+          "name": "Personalize my experience",
+          "aliases": ["use data to personalize", "personalization"],
+          "tier": 5,
+          "fact": "A data setting that lets Discord tailor features and promotions to you."
+        },
+        {
+          "name": "Video upload quality",
+          "aliases": ["upload quality", "video quality"],
+          "tier": 5,
+          "fact": "On mobile you can choose the quality videos are uploaded at."
+        },
+        {
+          "name": "Saturation slider",
+          "aliases": ["saturation"],
+          "tier": 5,
+          "fact": "Accessibility settings include a saturation slider that tones down the app's colors."
+        },
+        {
+          "name": "Mic Test",
+          "aliases": ["mic check", "test mic", "lets check"],
+          "tier": 3,
+          "fact": "Voice & Video has a Mic Test that plays your microphone back to you."
+        },
+        {
+          "name": "Event Sound Pack",
+          "aliases": ["sound pack", "soundpack", "event sounds"],
+          "tier": 5,
+          "fact": "Notifications settings have an Event Sound Pack dropdown for seasonal sounds like Winter or Halloween."
+        }
+      ]
+    },
+    {
+      "id": "message-action",
+      "prompt": "Name something you can do with a Discord message",
+      "hint": "What you can send, or do to a message once it's in chat, from menus, buttons or the chat bar",
+      "answers": [
+        {
+          "name": "Reply",
+          "aliases": ["reply to a message", "reply to message"],
+          "tier": 1,
+          "fact": "You can reply to a message so yours shows a link back to it. The shortcut is r."
+        },
+        {
+          "name": "React",
+          "aliases": ["reaction", "add reaction", "emoji reaction"],
+          "tier": 1,
+          "fact": "Reactions put an emoji under someone's message."
+        },
+        {
+          "name": "Edit",
+          "aliases": ["edit message", "edit a message"],
+          "tier": 1,
+          "fact": "You can edit your own messages after sending them, and they get an (edited) label."
+        },
+        {
+          "name": "Delete",
+          "aliases": ["delete message", "delete a message", "unsend"],
+          "tier": 1,
+          "fact": "You can delete your own messages, and mods can delete other people's."
+        },
+        {
+          "name": "Pin",
+          "aliases": ["pin message", "pin a message", "pins"],
+          "tier": 1,
+          "fact": "Pinned messages are saved in the channel's pin list for everyone."
+        },
+        {
+          "name": "Forward",
+          "aliases": ["forward message", "forwarding"],
+          "tier": 1,
+          "fact": "Forwarding sends a copy of a message to another channel or DM."
+        },
+        {
+          "name": "Copy Text",
+          "aliases": ["copy message", "copy message text"],
+          "tier": 1,
+          "fact": "You can copy a message's text. In keyboard mode the shortcut is Ctrl+C."
+        },
+        {
+          "name": "Send a GIF",
+          "aliases": ["gif", "gifs", "gif picker"],
+          "tier": 1,
+          "fact": "The GIF picker in the chat bar lets you search for and send animated GIFs."
+        },
+        {
+          "name": "Upload a file",
+          "aliases": ["attach", "attachment", "upload", "send image", "send a picture"],
+          "tier": 1,
+          "fact": "The plus button or drag and drop attaches images, videos and other files."
+        },
+        {
+          "name": "Send a sticker",
+          "aliases": ["sticker", "stickers"],
+          "tier": 2,
+          "fact": "The sticker button in the chat bar lets you send stickers."
+        },
+        {
+          "name": "Mention",
+          "aliases": ["ping", "at someone", "mention someone"],
+          "tier": 1,
+          "fact": "Typing @ and a name mentions someone and pings them."
+        },
+        {
+          "name": "Create Thread",
+          "aliases": ["thread", "start a thread"],
+          "tier": 2,
+          "fact": "You can start a thread from a message to split off a side conversation."
+        },
+        {
+          "name": "Copy Message Link",
+          "aliases": ["message link", "copy link"],
+          "tier": 2,
+          "fact": "Copy Message Link gives a link that jumps straight to that message."
+        },
+        {
+          "name": "Mark Unread",
+          "aliases": ["mark as unread"],
+          "tier": 2,
+          "fact": "Mark Unread makes a channel unread again from that message. The keyboard shortcut is Alt+Enter."
+        },
+        {
+          "name": "Quote",
+          "aliases": ["quote message", "block quote"],
+          "tier": 3,
+          "fact": "Quoting puts the message in a block quote in your reply box. The keyboard shortcut is q."
+        },
+        {
+          "name": "Spoiler",
+          "aliases": ["spoiler tag", "mark as spoiler"],
+          "tier": 2,
+          "fact": "Spoiler tags hide text or images until someone clicks them."
+        },
+        {
+          "name": "Poll",
+          "aliases": ["create poll", "polls"],
+          "tier": 2,
+          "fact": "You can post a poll that people vote on in the channel."
+        },
+        {
+          "name": "Voice Message",
+          "aliases": ["voice messages", "voice note"],
+          "tier": 2,
+          "fact": "On mobile you can hold the mic button to send a recorded voice message."
+        },
+        {
+          "name": "Report",
+          "aliases": ["report message", "report to discord"],
+          "tier": 2,
+          "fact": "You can report a message that breaks the rules to Discord."
+        },
+        {
+          "name": "Super Reaction",
+          "aliases": ["super react", "burst reaction"],
+          "tier": 2,
+          "fact": "Super Reactions are animated reactions that burst on screen."
+        },
+        {
+          "name": "Bold text",
+          "aliases": ["bold", "italic", "underline", "markdown", "format text"],
+          "tier": 2,
+          "fact": "Markdown lets you make text bold, italic or underlined in a message."
+        },
+        {
+          "name": "Bookmark",
+          "aliases": ["save message", "save for later", "bookmarks"],
+          "tier": 4,
+          "fact": "You can bookmark a message to find it again later."
+        },
+        {
+          "name": "Remind Me",
+          "aliases": ["reminder", "message reminder", "remind me later"],
+          "tier": 4,
+          "fact": "You can set a reminder on a message so Discord brings it back to you later."
+        },
+        {
+          "name": "Copy Message ID",
+          "aliases": ["message id", "copy id"],
+          "tier": 3,
+          "fact": "With Developer Mode on, you can copy a message's ID."
+        },
+        {
+          "name": "Publish",
+          "aliases": ["crosspost", "publish message"],
+          "tier": 3,
+          "fact": "In an announcement channel you can publish a message so it goes out to every server following the channel."
+        },
+        {
+          "name": "Speak Message",
+          "aliases": ["text to speech", "tts", "read aloud"],
+          "tier": 3,
+          "fact": "Text-to-speech can read messages aloud, and /tts sends a message that is read to the channel."
+        },
+        {
+          "name": "Remove embed",
+          "aliases": ["suppress embeds", "remove embeds", "hide link preview"],
+          "tier": 3,
+          "fact": "Wrapping a link in < > stops it from showing a preview embed."
+        },
+        {
+          "name": "Send a gift",
+          "aliases": ["gift", "gift nitro"],
+          "tier": 3,
+          "fact": "The gift button in the chat bar lets you send a Nitro gift straight into the chat."
+        },
+        {
+          "name": "Emoji Confetti",
+          "aliases": ["confetti"],
+          "tier": 5,
+          "fact": "An experiment where you pick an emoji and it bursts as confetti on a message, yours or someone else's."
+        },
+        {
+          "name": "Summaries",
+          "aliases": ["conversation summaries", "summarize"],
+          "tier": 5,
+          "fact": "An experiment in a few servers that groups recent messages into conversation topics."
+        },
+        {
+          "name": "Silent message",
+          "aliases": ["@silent", "silent", "send silently"],
+          "tier": 3,
+          "fact": "A message can be sent silently with the SUPPRESS_NOTIFICATIONS flag, so it triggers no push or desktop notification."
+        },
+        {
+          "name": "Copy Media Link",
+          "aliases": ["copy image link", "media link"],
+          "tier": 6,
+          "fact": "Right-clicking a message with media gives a Copy Media Link option next to Copy Message Link."
+        }
+      ]
+    }
+  ]
+}

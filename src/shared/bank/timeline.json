@@ -1,0 +1,4264 @@
+{
+  "events": [
+    {
+      "date": "2015-05-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord launches publicly at discordapp.com. It comes from Hammer & Chisel, the game studio Jason Citron and Stanislav Vishnevskiy started in 2012."
+    },
+    {
+      "date": "2015-05-21",
+      "precision": "day",
+      "by": "community",
+      "text": "A week after launch, the Discord team runs a public AMA to answer questions from its first users."
+    },
+    {
+      "date": "2015-05-21",
+      "precision": "day",
+      "by": "discord",
+      "text": "The **Discord iOS app** appears on the App Store, about a week after the desktop launch."
+    },
+    {
+      "date": "2015-06-12",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord releases the **server widget**, an embeddable box that shows who is online and lets visitors join without an invite."
+    },
+    {
+      "date": "2015-06-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Voice chat** comes to the Discord iOS and Android apps, with push-to-talk or voice activity detection."
+    },
+    {
+      "date": "2015-06-23",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds **Final Fantasy XIV slash commands** that look things up on XIVDB and Gamer Escape from the chat box."
+    },
+    {
+      "date": "2015-06-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds **instant invite buttons**, making invite links easier to create and share."
+    },
+    {
+      "date": "2015-07-09",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds **channel mute**, so users can silence a busy text channel without leaving the server."
+    },
+    {
+      "date": "2015-07-10",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds **custom keybinds** to the desktop app."
+    },
+    {
+      "date": "2015-07-30",
+      "precision": "day",
+      "by": "dev",
+      "text": "izy521 creates **discord.io**, a small single-file library for Discord clients in Node.js and the browser."
+    },
+    {
+      "date": "2015-07-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's **status page** is created. It later becomes discordstatus.com, where outages are posted."
+    },
+    {
+      "date": "2015-08-04",
+      "precision": "day",
+      "by": "dev",
+      "text": "The `Discord.Net` repository is created, one of the first community API wrappers for the new platform."
+    },
+    {
+      "date": "2015-08-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord releases its **dark theme**. Until then the app had only one theme, the light one."
+    },
+    {
+      "date": "2015-08-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **discord.js** repository is created on GitHub."
+    },
+    {
+      "date": "2015-08-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **DiscordPHP** repository is created, bringing the unofficial Discord API to PHP."
+    },
+    {
+      "date": "2015-08-13",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Discord API** server is created, the gathering place for the people writing the first unofficial bots and libraries."
+    },
+    {
+      "date": "2015-08-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **DiscordSharp** repository is created, a second early .NET library for the Discord API."
+    },
+    {
+      "date": "2015-08-18",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **discordrb** repository is created, a Ruby library for the Discord API."
+    },
+    {
+      "date": "2015-08-21",
+      "precision": "day",
+      "by": "dev",
+      "text": "Rapptz creates the **discord.py** repository, which becomes the best-known Python library for Discord bots."
+    },
+    {
+      "date": "2015-08-25",
+      "precision": "day",
+      "by": "mods",
+      "text": "Jiiks creates the `BetterDiscordApp` repository. BetterDiscord is one of the first Discord client mods, with themes and plugins."
+    },
+    {
+      "date": "2015-08-29",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord** gets its first GitHub release, v0.1.0, labelled \"pretest\"."
+    },
+    {
+      "date": "2015-09-10",
+      "precision": "day",
+      "by": "discord",
+      "text": "VentureBeat covers Hammer & Chisel's pivot from its mobile MOBA Fates Forever to Discord, a voice chat app for gamers."
+    },
+    {
+      "date": "2015-09-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord change log adds **native Windows 10 notifications** along with a long list of smaller features."
+    },
+    {
+      "date": "2015-09-22",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **discord-linux** repository is created, an unofficial Electron wrapper that runs Discord on Linux before an official client exists."
+    },
+    {
+      "date": "2015-09-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "Community developers start **unofficial Discord API documentation** on GitHub, since Discord has no public API docs yet."
+    },
+    {
+      "date": "2015-10-01",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces a collaboration with Technic, the Minecraft modpack platform and an early fan of the app."
+    },
+    {
+      "date": "2015-10-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Hammer & Chisel shuts down **Fates Forever**, the iPad MOBA it made before Discord. The app and its community site go offline."
+    },
+    {
+      "date": "2015-10-05",
+      "precision": "day",
+      "by": "drama",
+      "text": "A **DNS provider outage** cuts off Discord users in London, São Paulo, Frankfurt and other cities. About 1.5% of users are affected."
+    },
+    {
+      "date": "2015-10-06",
+      "precision": "day",
+      "by": "community",
+      "text": "chalda creates **DiscordBot**, an early general-purpose chat bot built on discord.js."
+    },
+    {
+      "date": "2015-10-08",
+      "precision": "day",
+      "by": "dev",
+      "text": "qeled creates **discordie**, a JavaScript library for the Discord API."
+    },
+    {
+      "date": "2015-10-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "Reactiflux creates **discord-irc**, a bridge that relays messages between Discord and IRC channels."
+    },
+    {
+      "date": "2015-10-15",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord has server trouble for over an hour when its host **Linode** has network problems in its Newark data center."
+    },
+    {
+      "date": "2015-10-16",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds **role colors**, so members' names show the color of their role."
+    },
+    {
+      "date": "2015-10-16",
+      "precision": "day",
+      "by": "discord",
+      "text": "The same update adds **Twitch integration** to Discord."
+    },
+    {
+      "date": "2015-10-17",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Gravebot** repository is created. Discord later features it as an example bot on its blog."
+    },
+    {
+      "date": "2015-10-19",
+      "precision": "day",
+      "by": "community",
+      "text": "**Reactiflux**, the React community chat, moves from Slack to Discord after Slack stops invites at 7,500 members."
+    },
+    {
+      "date": "2015-10-21",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds **compact mode**, a denser chat layout."
+    },
+    {
+      "date": "2015-10-27",
+      "precision": "day",
+      "by": "mods",
+      "text": "BetterDiscord v0.1.51 beta adds **macOS support**."
+    },
+    {
+      "date": "2015-11-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "bwmarrin creates **discordgo**, a Go library for the Discord API."
+    },
+    {
+      "date": "2015-11-03",
+      "precision": "day",
+      "by": "community",
+      "text": "vegeta897 creates **D-Zone**, an ambient life simulation driven by what people do in a Discord server."
+    },
+    {
+      "date": "2015-11-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord starts **localizing** its app into other languages."
+    },
+    {
+      "date": "2015-11-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Users can now **hide muted channels** from the channel list."
+    },
+    {
+      "date": "2015-11-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "The Discord **mobile apps get dark themes**, three months after the desktop dark theme."
+    },
+    {
+      "date": "2015-11-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Discord4J** repository is created, a Java library for the Discord API."
+    },
+    {
+      "date": "2015-11-13",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord servers on the US West and East coasts have trouble when a data center provider hits a network traffic anomaly."
+    },
+    {
+      "date": "2015-11-14",
+      "precision": "day",
+      "by": "community",
+      "text": "meew0 creates **Lethe**, a simple YouTube playback bot used mostly for music."
+    },
+    {
+      "date": "2015-11-15",
+      "precision": "day",
+      "by": "community",
+      "text": "The **discordlist** repository is created, a curated list of public Discord servers from before server discovery existed."
+    },
+    {
+      "date": "2015-11-22",
+      "precision": "day",
+      "by": "drama",
+      "text": "Users trying to open a fresh connection cannot reach Discord for about 15 minutes."
+    },
+    {
+      "date": "2015-11-27",
+      "precision": "day",
+      "by": "dev",
+      "text": "SpaceManiac creates **discord-rs**, a Rust library for the Discord API."
+    },
+    {
+      "date": "2015-11-30",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord v0.2.0** is released."
+    },
+    {
+      "date": "2015-12-08",
+      "precision": "day",
+      "by": "drama",
+      "text": "A **DDoS attack** hits Discord's London voice servers, then spreads to several voice regions for over two hours."
+    },
+    {
+      "date": "2015-12-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **JDA** (Java Discord API) repository is created."
+    },
+    {
+      "date": "2015-12-13",
+      "precision": "day",
+      "by": "community",
+      "text": "TheSharks create **WildBeast**, a feature-rich Discord bot framework."
+    },
+    {
+      "date": "2015-12-15",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces the **Discord Partner program** in its change log, along with more app languages."
+    },
+    {
+      "date": "2015-12-16",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord open-sources **erlpack**, a fast packer for the Erlang term format its gateway uses."
+    },
+    {
+      "date": "2015-12-19",
+      "precision": "day",
+      "by": "community",
+      "text": "Rapptz, the author of discord.py, creates **R. Danny**, a bot for servers he likes."
+    },
+    {
+      "date": "2015-12-21",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord's blog post \"The Robot Revolution Has Unofficially Begun\" lists community API libraries and says an official API is in development."
+    },
+    {
+      "date": "2015-12-25",
+      "precision": "day",
+      "by": "drama",
+      "text": "On Christmas Day someone finds an **exploit to disconnect users** from public servers. Discord patches it that evening."
+    },
+    {
+      "date": "2015-12-27",
+      "precision": "day",
+      "by": "drama",
+      "text": "A **large DDoS** on Discord's data center provider takes the app offline. Discord promises a move to several data centers in January."
+    },
+    {
+      "date": "2015-12-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Just-Some-Bots **MusicBot** repository is created, an early self-hosted music bot."
+    },
+    {
+      "date": "2015-12-31",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Javacord** repository is created, another Java library for Discord bots."
+    },
+    {
+      "date": "2016-01-02",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Red-DiscordBot** repository is created. Red becomes a popular self-hosted, modular bot."
+    },
+    {
+      "date": "2016-01-10",
+      "precision": "day",
+      "by": "community",
+      "text": "The **DiscordSRV** repository is created. The plugin bridges Minecraft server chat with Discord channels."
+    },
+    {
+      "date": "2016-01-22",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds the **Public Test Build** (PTB), transferring server ownership, and more interface languages."
+    },
+    {
+      "date": "2016-01-26",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord raises almost $20 million and says more than three million people have tried the app, with about a million new people joining each month."
+    },
+    {
+      "date": "2016-01-31",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js 6.0.0** is published on npm."
+    },
+    {
+      "date": "2016-02-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "bwmarrin creates **dca**, the Discord Audio file format and tool that many bot libraries use to stream audio."
+    },
+    {
+      "date": "2016-02-09",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds **game detection**, showing the game a user is playing as their status, along with user profiles."
+    },
+    {
+      "date": "2016-02-10",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord 0.2.6** ships a Windows installer. The release is required to keep working with Discord build 0.0.284."
+    },
+    {
+      "date": "2016-02-14",
+      "precision": "day",
+      "by": "community",
+      "text": "**discord-cli**, a minimal command-line client for Discord, gets its GitHub repository."
+    },
+    {
+      "date": "2016-02-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds **per-channel bitrate** settings for voice channels and drag-and-drop image uploads."
+    },
+    {
+      "date": "2016-02-22",
+      "precision": "day",
+      "by": "community",
+      "text": "The **DiscordSoundboard** repository is created, a Java bot that plays sound clips into voice channels."
+    },
+    {
+      "date": "2016-03-04",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord releases its **in-game overlay** for voice chat. It is Windows-only, has no text chat yet, and supports 17 whitelisted games at launch."
+    },
+    {
+      "date": "2016-03-04",
+      "precision": "day",
+      "by": "community",
+      "text": "The repository for **FredBoat** is created. The music bot later says it plays music in over 3 million servers."
+    },
+    {
+      "date": "2016-03-05",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates the **airhornbot** repository, its own open-source bot that plays an airhorn sound in voice channels."
+    },
+    {
+      "date": "2016-03-08",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord blog post lays out \"three phases\" to get everyone to uninstall Skype, starting with a friends list."
+    },
+    {
+      "date": "2016-03-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "**passport-discord** is created, a Passport strategy for logging in with Discord on websites."
+    },
+    {
+      "date": "2016-03-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds the **Friends List** and better usernames, the first of the three planned phases."
+    },
+    {
+      "date": "2016-03-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates the `discord-api-docs` repository, publishing its API documentation on GitHub."
+    },
+    {
+      "date": "2016-04-01",
+      "precision": "day",
+      "by": "community",
+      "text": "April Fools: Discord announces **Airhorn Solutions**, a preview of official bots. Airhorn bot is used over 500,000 times in 8,000 servers in its first week."
+    },
+    {
+      "date": "2016-04-08",
+      "precision": "day",
+      "by": "dev",
+      "text": "Official **bot accounts** arrive. Bots now join servers through OAuth2 instead of accepting invites like users."
+    },
+    {
+      "date": "2016-04-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "User accounts become limited to joining **100 servers**. Public bots must now use official bot accounts and OAuth2."
+    },
+    {
+      "date": "2016-04-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds the **@here** mention."
+    },
+    {
+      "date": "2016-04-18",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Discordia** repository is created, a Discord library for Lua on the Luvit runtime."
+    },
+    {
+      "date": "2016-04-19",
+      "precision": "day",
+      "by": "community",
+      "text": "The **discord-linux-bugs** repository is created to track bugs in Discord's Linux canary builds."
+    },
+    {
+      "date": "2016-04-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord unveils **StreamKit** for streamers, with Nightbot and Muxy integrations and bots like **MEE6**, Airhorn Solutions and Septapus."
+    },
+    {
+      "date": "2016-04-26",
+      "precision": "day",
+      "by": "community",
+      "text": "The **NotSoBot** repository is created, home of a popular image-manipulation bot."
+    },
+    {
+      "date": "2016-04-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs announce a rate limit of **5 message deletes per second**, with deletes of messages under 10 seconds old not counted."
+    },
+    {
+      "date": "2016-04-29",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Server nicknames** arrive. Users can set a per-server name with `/nick` if the server allows it. Role mentions and a right-click menu also ship."
+    },
+    {
+      "date": "2016-05-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "The window to convert old user-account bots into official **bot accounts** closes, and the conversion guide is removed from the docs."
+    },
+    {
+      "date": "2016-05-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds the **/shrug** command and better voice quality."
+    },
+    {
+      "date": "2016-05-06",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord 0.2.8** requires themes to be named `*.theme.css` and plugins `*.plugin.js`."
+    },
+    {
+      "date": "2016-05-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API gains a **bulk delete** endpoint for bots, removing up to 100 messages in one request."
+    },
+    {
+      "date": "2016-05-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord publishes **discord-oauth2-example**, a sample app for logging in with Discord."
+    },
+    {
+      "date": "2016-05-13",
+      "precision": "day",
+      "by": "community",
+      "text": "A year after launch, PC Gamer calls Discord \"the best VoIP service available.\""
+    },
+    {
+      "date": "2016-05-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "The gateway docs add **sharding**, letting large bots split their servers across several connections."
+    },
+    {
+      "date": "2016-05-19",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds **server sorting** to the server list."
+    },
+    {
+      "date": "2016-05-24",
+      "precision": "day",
+      "by": "community",
+      "text": "jagrosh creates **Spectra**, a multi-purpose fun and utility bot."
+    },
+    {
+      "date": "2016-05-29",
+      "precision": "day",
+      "by": "community",
+      "text": "The **MEE6** documentation repository is created on GitHub."
+    },
+    {
+      "date": "2016-06-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds **two-factor authentication** for accounts."
+    },
+    {
+      "date": "2016-06-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds a server region in **Brazil**."
+    },
+    {
+      "date": "2016-06-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs document **Gateway v5**, with the Hello and Heartbeat ACK opcodes."
+    },
+    {
+      "date": "2016-06-18",
+      "precision": "day",
+      "by": "community",
+      "text": "The **matrix-appservice-discord** repository is created, a bridge between Matrix and Discord."
+    },
+    {
+      "date": "2016-06-21",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **ClearVision** theme repository is created, an auto-updating, customizable Discord theme."
+    },
+    {
+      "date": "2016-06-23",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Pinned messages** launch, along with shorter invite links."
+    },
+    {
+      "date": "2016-06-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 0.10.0** is released on PyPI with asyncio support."
+    },
+    {
+      "date": "2016-06-30",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Eris** library for Node.js is created."
+    },
+    {
+      "date": "2016-07-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Discord adds a **GameWisp** integration that syncs a streamer's subscribers to server roles, and puts up a **Discord Partner** page."
+    },
+    {
+      "date": "2016-07-07",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord passes **11 million** registered players a little over a year after launch."
+    },
+    {
+      "date": "2016-07-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds **Recent Mentions**, a tab that collects every message that mentions the user."
+    },
+    {
+      "date": "2016-07-12",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord 0.2.81** fixes the mod after Discord renames its `node_modules` folder to `modules`."
+    },
+    {
+      "date": "2016-07-18",
+      "precision": "day",
+      "by": "community",
+      "text": "The **YAGPDB** (\"Yet another general purpose Discord bot\") repository is created."
+    },
+    {
+      "date": "2016-07-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Direct calls** and **group DMs** of up to 10 people arrive, so friends can talk without a server."
+    },
+    {
+      "date": "2016-07-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord releases **StreamKit Overlay**, which puts voice and chat widgets into OBS and XSplit streams."
+    },
+    {
+      "date": "2016-07-30",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 0.11.0** is released on PyPI, moving to **Gateway v6**."
+    },
+    {
+      "date": "2016-08-02",
+      "precision": "day",
+      "by": "dev",
+      "text": "b1naryth1ef creates **disco**, a Python Discord library."
+    },
+    {
+      "date": "2016-08-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "jagrosh creates the **JMusicBot** repository, a widely self-hosted Java music bot."
+    },
+    {
+      "date": "2016-08-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs explain the new **rate limit** system: HTTP 429 responses, per-route limits and a global limit for bots."
+    },
+    {
+      "date": "2016-08-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "The docs explain **dynamic rate limits**: bots should read limits from response headers, and those that ignore them risk being blocked."
+    },
+    {
+      "date": "2016-08-24",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds **GIFV** support, pin notifications and quick-send for invites."
+    },
+    {
+      "date": "2016-08-24",
+      "precision": "day",
+      "by": "community",
+      "text": "The **blargbot** repository is created, a multi-purpose bot."
+    },
+    {
+      "date": "2016-08-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord publishes **sample-game-integration**, an example of adding Discord voice and text chat to a game through a local RPC socket."
+    },
+    {
+      "date": "2016-08-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **nostrum** repository is created, an Elixir library for Discord."
+    },
+    {
+      "date": "2016-08-31",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs add the **USE_EXTERNAL_EMOJIS** permission."
+    },
+    {
+      "date": "2016-09-02",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **DSharpPlus** C# library repository is created."
+    },
+    {
+      "date": "2016-09-08",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds keyboard shortcuts, **emoji autocomplete** and friend suggestions."
+    },
+    {
+      "date": "2016-09-08",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Mantaro** bot repository is created, a multi-purpose Java bot."
+    },
+    {
+      "date": "2016-09-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Commando**, the official command framework for discord.js, gets its repository."
+    },
+    {
+      "date": "2016-09-22",
+      "precision": "day",
+      "by": "mods",
+      "text": "leovoel creates **BeautifulDiscord**, a tool that adds custom CSS support to the Discord client."
+    },
+    {
+      "date": "2016-09-26",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Custom emoji** arrive. Each server can upload up to 50 emoji for its members to use."
+    },
+    {
+      "date": "2016-09-26",
+      "precision": "day",
+      "by": "discord",
+      "text": "Users can now set their status to **Idle**, **Do Not Disturb** or **Invisible**."
+    },
+    {
+      "date": "2016-09-27",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs add **group DM** endpoints, limited to whitelisted bots."
+    },
+    {
+      "date": "2016-10-02",
+      "precision": "day",
+      "by": "dev",
+      "text": "sedmelluq creates **LavaPlayer**, an audio player library for Discord bots."
+    },
+    {
+      "date": "2016-10-07",
+      "precision": "day",
+      "by": "community",
+      "text": "b1naryth1ef creates **Rowboat**, a moderation bot for large communities modelled on reddit's AutoModerator."
+    },
+    {
+      "date": "2016-10-12",
+      "precision": "day",
+      "by": "community",
+      "text": "The **TediCross** repository is created, a bot that bridges Telegram and Discord chats."
+    },
+    {
+      "date": "2016-10-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs announce **GET /gateway/bot**, which tells a bot how many shards it should use."
+    },
+    {
+      "date": "2016-10-17",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Webhooks** are documented in the API, along with rich embed fields such as footer, author and fields."
+    },
+    {
+      "date": "2016-10-22",
+      "precision": "day",
+      "by": "community",
+      "text": "chylex creates **Discord History Tracker**, a script that saves Discord chat history to a file."
+    },
+    {
+      "date": "2016-10-25",
+      "precision": "day",
+      "by": "community",
+      "text": "jagrosh creates **Vortex**, a moderation bot."
+    },
+    {
+      "date": "2016-11-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update adds **message reactions**, more bot APIs and speed improvements."
+    },
+    {
+      "date": "2016-11-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **serenity** Rust library repository is created."
+    },
+    {
+      "date": "2016-11-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Reactions** get REST endpoints, so bots can add and read emoji reactions."
+    },
+    {
+      "date": "2016-11-22",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord explains its voice backend work, including a \"curator\" that finds unhealthy voice servers and moves users off them."
+    },
+    {
+      "date": "2016-11-22",
+      "precision": "day",
+      "by": "discord",
+      "text": "A Discord update increases server capacity and ships a **new embed design**."
+    },
+    {
+      "date": "2016-11-23",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 0.15.0** is released on PyPI with rich embed support."
+    },
+    {
+      "date": "2016-12-05",
+      "precision": "day",
+      "by": "community",
+      "text": "Dragory creates **Modmail Bot**, which lets members message a server's moderators through a bot."
+    },
+    {
+      "date": "2016-12-08",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord introduces GameBridge, an SDK for in-game text and voice integration."
+    },
+    {
+      "date": "2016-12-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord writes about handling push notification bursts of over a million per minute with Elixir's **GenStage**."
+    },
+    {
+      "date": "2016-12-14",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Carl-bot** repository is created."
+    },
+    {
+      "date": "2016-12-15",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord says **25 million** people now use it, and teases search, screen share, video chat, audit logs and channel categories."
+    },
+    {
+      "date": "2016-12-21",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The **Discord-Datamining** repository is created. It commits a diff of client code with each build and becomes the main source for upcoming-feature leaks."
+    },
+    {
+      "date": "2016-12-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js v11** is released, with faster websockets through uws and ETF encoding support."
+    },
+    {
+      "date": "2017-01-03",
+      "precision": "day",
+      "by": "dev",
+      "text": "The gateway gets close code 4011, **\"sharding required\"**: a session with too many servers must shard to connect."
+    },
+    {
+      "date": "2017-01-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord engineering explains how it stores billions of messages in Cassandra."
+    },
+    {
+      "date": "2017-01-23",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Discord Nitro** launches at $4.99/month with animated avatars, global custom emoji and bigger uploads."
+    },
+    {
+      "date": "2017-02-02",
+      "precision": "day",
+      "by": "community",
+      "text": "**Avrae**, a bot for running Dungeons & Dragons 5e games over Discord, gets its GitHub repository."
+    },
+    {
+      "date": "2017-02-06",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord has connection problems that its status page traces to Google's infrastructure. Most users are back within about an hour."
+    },
+    {
+      "date": "2017-02-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates the repositories for **Manifold**, **FastGlobal** and **Semaphore**, Elixir libraries for fast message passing, globals and semaphores."
+    },
+    {
+      "date": "2017-02-24",
+      "precision": "day",
+      "by": "community",
+      "text": "**Discord Spoiler Bot** appears on GitHub. It hides spoilers behind GIFs that reveal the text on hover."
+    },
+    {
+      "date": "2017-02-27",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Bastion** bot gets its GitHub repository."
+    },
+    {
+      "date": "2017-03-02",
+      "precision": "day",
+      "by": "community",
+      "text": "**DTel** starts on GitHub, a bot that works like a telephone network between Discord servers."
+    },
+    {
+      "date": "2017-03-16",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord engineering explains how message search works: Elasticsearch clusters holding about 26 billion messages, with each server indexed the first time someone searches it."
+    },
+    {
+      "date": "2017-03-17",
+      "precision": "day",
+      "by": "community",
+      "text": "**Guilded**, a chat app for gaming teams, launches. It later becomes one of Discord's main rivals."
+    },
+    {
+      "date": "2017-03-20",
+      "precision": "day",
+      "by": "drama",
+      "text": "A fault in a Google Cloud hypervisor sets off a chain of failures. Discord restarts its realtime services and turns off message sending for a while."
+    },
+    {
+      "date": "2017-03-20",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Java library **JDA** releases version 3.0.0."
+    },
+    {
+      "date": "2017-03-25",
+      "precision": "day",
+      "by": "community",
+      "text": "**GiveawayBot** by jagrosh gets its GitHub repository. It lets servers hold giveaways quickly."
+    },
+    {
+      "date": "2017-03-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "JDA and Discord4J developers create **discord.jar**, \"the single best Discord API java wrapper\", as an April Fools joke."
+    },
+    {
+      "date": "2017-03-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's help center adds an article on **safer messaging**, covering filters for unwanted explicit images in direct messages."
+    },
+    {
+      "date": "2017-03-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's help center adds an article on the **Quick Switcher**, which jumps to any server, channel or DM from the keyboard."
+    },
+    {
+      "date": "2017-04-10",
+      "precision": "day",
+      "by": "mods",
+      "text": "**DiscordInjections** appears. It picks up where BeautifulDiscord stopped and loads custom JavaScript as well as CSS into the desktop client."
+    },
+    {
+      "date": "2017-04-15",
+      "precision": "day",
+      "by": "community",
+      "text": "**purple-discord** starts, a plugin that lets Pidgin and other libpurple chat apps connect to Discord."
+    },
+    {
+      "date": "2017-04-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's help center adds an article on **NSFW channels**, which ask members to confirm they are over 18 before entering."
+    },
+    {
+      "date": "2017-04-26",
+      "precision": "day",
+      "by": "drama",
+      "text": "A short outage happens because Discord created a database index in foreground mode, which locked the users table. The status page ends with \"Whoops.\""
+    },
+    {
+      "date": "2017-04-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Discord4J** 2.8.0 adds audio receive, so Java bots can hear voice channels."
+    },
+    {
+      "date": "2017-05-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js** 11.1 adds voice broadcasts, message search and `User.tag` for the username#1234 form."
+    },
+    {
+      "date": "2017-05-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Discord reaches **45 million** registered users in May, roughly a third of the total it reports a year later."
+    },
+    {
+      "date": "2017-05-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Node library **Eris** 0.7.0 adds support for the explicit content filter, NSFW channels, join system messages and multiple attachments per message."
+    },
+    {
+      "date": "2017-05-17",
+      "precision": "day",
+      "by": "community",
+      "text": "**AutoDelete** starts on GitHub, a bot that deletes messages in a channel once they pass a set age or count."
+    },
+    {
+      "date": "2017-05-20",
+      "precision": "day",
+      "by": "dev",
+      "text": "**JDA** 3.1.0 rewrites its permission system and cache and switches IDs to plain longs."
+    },
+    {
+      "date": "2017-06-02",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs add reaction gateway events and the **View Audit Log** permission."
+    },
+    {
+      "date": "2017-06-07",
+      "precision": "day",
+      "by": "discord",
+      "text": "TechCrunch reports that Discord quietly raised about $50 million in January at a $725 million pre-money valuation, led by Index Ventures."
+    },
+    {
+      "date": "2017-06-09",
+      "precision": "day",
+      "by": "mods",
+      "text": "**Not Another Anime Theme** is published, a customizable Discord theme that updates itself."
+    },
+    {
+      "date": "2017-06-12",
+      "precision": "day",
+      "by": "community",
+      "text": "**Crocodile**, a Discord client for TempleOS, is uploaded to GitHub."
+    },
+    {
+      "date": "2017-06-12",
+      "precision": "day",
+      "by": "community",
+      "text": "**VitaCord** starts, a homebrew Discord client for the PlayStation Vita."
+    },
+    {
+      "date": "2017-06-18",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Flathub** repository for a Discord Flatpak package is created, for installing Discord on Linux."
+    },
+    {
+      "date": "2017-06-22",
+      "precision": "day",
+      "by": "drama",
+      "text": "A failure in one of Discord's primary data stores causes an extensive outage with connection and message errors."
+    },
+    {
+      "date": "2017-06-23",
+      "precision": "day",
+      "by": "dev",
+      "text": "**An Idiot's Guide** publishes guidebot, a starter discord.js bot with a command handler."
+    },
+    {
+      "date": "2017-06-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "The C# library **Discord.Net** reaches version 1.0."
+    },
+    {
+      "date": "2017-07-05",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **discord.js guide** repository is created, a beginner's guide written by the library's maintainers."
+    },
+    {
+      "date": "2017-07-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord engineering describes scaling Elixir to 5,000,000 concurrent users."
+    },
+    {
+      "date": "2017-07-12",
+      "precision": "day",
+      "by": "community",
+      "text": "**DiscordChatExporter** starts, a tool that saves Discord chat logs to files."
+    },
+    {
+      "date": "2017-07-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates the `discord-rpc` repository, the SDK for Rich Presence in games."
+    },
+    {
+      "date": "2017-07-16",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Lavalink** repository is created, a standalone audio sending node based on Lavaplayer."
+    },
+    {
+      "date": "2017-07-19",
+      "precision": "day",
+      "by": "dev",
+      "text": "API **v6** brings breaking changes: channel types become integers, `recipient` becomes `recipients` and messages get a `type` for system messages."
+    },
+    {
+      "date": "2017-07-24",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Audit logs** get API documentation, so bots can read who changed what in a server."
+    },
+    {
+      "date": "2017-08-01",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **BetterDiscordAddons** repository by mwittrien is created, a series of BetterDiscord plugins and themes."
+    },
+    {
+      "date": "2017-08-03",
+      "precision": "day",
+      "by": "dev",
+      "text": "New servers no longer get a default channel that shares the server's ID. Each member's default channel becomes the top one they can see."
+    },
+    {
+      "date": "2017-08-05",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Dank Memer** team creates imgen, the image-manipulation server behind the bot's meme commands."
+    },
+    {
+      "date": "2017-08-10",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord starts testing **video chat and screen share** with 5 percent of users, in groups of up to 10."
+    },
+    {
+      "date": "2017-08-10",
+      "precision": "day",
+      "by": "community",
+      "text": "Twitch fully launches its desktop app with servers, voice and video calls, a direct move against Discord."
+    },
+    {
+      "date": "2017-08-14",
+      "precision": "day",
+      "by": "drama",
+      "text": "After the Charlottesville rally, Discord shuts down an alt-right server and bans accounts tied to it."
+    },
+    {
+      "date": "2017-08-17",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's help center adds an article on **new member messages**: owners pick a text channel where welcome messages appear when people join."
+    },
+    {
+      "date": "2017-09-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "`discord-rpc` 1.0.0 is released, the SDK games use for Rich Presence."
+    },
+    {
+      "date": "2017-09-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API adds **emoji endpoints**, so bots can manage a server's custom emoji."
+    },
+    {
+      "date": "2017-09-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "The developer docs replace the Libraries page with **Community Resources**, adding permission calculators and an embed visualizer."
+    },
+    {
+      "date": "2017-09-12",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's help center adds an article on **custom invite links**, memorable discord.gg addresses that replace random invite codes."
+    },
+    {
+      "date": "2017-09-13",
+      "precision": "day",
+      "by": "community",
+      "text": "**.fmbot** starts, a bot that shows Last.fm music stats in Discord."
+    },
+    {
+      "date": "2017-09-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's help center adds an article on **game invites**, letting friends spectate or ask to join a game from a profile or chat."
+    },
+    {
+      "date": "2017-09-16",
+      "precision": "day",
+      "by": "mods",
+      "text": "**DiscordNight**, a dark theme for Discord and BetterDiscord, is published."
+    },
+    {
+      "date": "2017-09-19",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord's GitHub organization moves from `hammerandchisel` to `discordapp`, and the API docs update their links."
+    },
+    {
+      "date": "2017-09-20",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Channel categories** reach the API docs: channels get a `parent_id` field and a new category channel type."
+    },
+    {
+      "date": "2017-10-01",
+      "precision": "day",
+      "by": "mods",
+      "text": "The current `BetterDiscord/BetterDiscord` repository is created, home of the maintained BetterDiscord rewrite."
+    },
+    {
+      "date": "2017-10-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Video calls and screen sharing roll out to everyone, ending years of `screensharewhen` requests."
+    },
+    {
+      "date": "2017-10-08",
+      "precision": "day",
+      "by": "community",
+      "text": "**Modmail** starts, a bot that turns DMs to staff into a shared inbox, like Reddit's modmail."
+    },
+    {
+      "date": "2017-10-12",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord launches Verified servers for game developers and publishers."
+    },
+    {
+      "date": "2017-10-16",
+      "precision": "day",
+      "by": "dev",
+      "text": "API and gateway versions below **v6** are discontinued. Version 6 becomes the default."
+    },
+    {
+      "date": "2017-10-17",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord's help center states that self-bots, user accounts automated outside the bot API, are forbidden and can get accounts terminated."
+    },
+    {
+      "date": "2017-11-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Rich Presence** opens to all developers, so games can show details, party invites and Ask to Join on profiles."
+    },
+    {
+      "date": "2017-11-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord open-sources **Lilliput**, the Go and C library its media proxy uses to resize about 150 million images a day."
+    },
+    {
+      "date": "2017-11-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "**jishaku**, a debugging cog for discord.py bots, gets its repository."
+    },
+    {
+      "date": "2017-11-18",
+      "precision": "day",
+      "by": "drama",
+      "text": "Networking problems in Google Cloud cause two days of major outages with offline servers. Discord opens a top-priority ticket with Google."
+    },
+    {
+      "date": "2017-11-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's help center explains **Spotify auto pause**: Spotify stops after 30 seconds of open mic in voice chat to follow Spotify's terms."
+    },
+    {
+      "date": "2017-11-23",
+      "precision": "day",
+      "by": "community",
+      "text": "**discord-vscode** appears, showing what someone is editing in Visual Studio Code as Rich Presence."
+    },
+    {
+      "date": "2017-12-07",
+      "precision": "day",
+      "by": "discord",
+      "text": "In its 2017 recap, Discord reports 87 million registered players. Search, audit logs, channel categories, video chat and screen share all shipped that year."
+    },
+    {
+      "date": "2018-01-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "Discord starts banning **deepfakes** servers for sharing non-consensual AI-edited porn, in the same week Gfycat removes the clips."
+    },
+    {
+      "date": "2018-01-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "The Daily Beast reports Discord servers dedicated to spreading revenge porn and harassing the people in it."
+    },
+    {
+      "date": "2018-01-03",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord adds extra sharding rules for **very large bots** in over 100,000 servers, which must change their shard counts."
+    },
+    {
+      "date": "2018-01-10",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **JsSucks/BetterDiscordApp** repository is created. It later hosts the test builds of BetterDiscord 2.0."
+    },
+    {
+      "date": "2018-01-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js 11.3** adds support for channel categories and activity types, and deprecates `setGame` in favour of `setActivity`."
+    },
+    {
+      "date": "2018-01-19",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Material-Discord** theme repository is created, bringing a Material Design look to the Discord client."
+    },
+    {
+      "date": "2018-01-21",
+      "precision": "day",
+      "by": "drama",
+      "text": "Two session nodes fail late at night, and Discord restarts its core services, taking the whole app offline for a short time. Google Cloud networking is the suspected cause."
+    },
+    {
+      "date": "2018-01-22",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs remove the **GameBridge** page and every reference to it."
+    },
+    {
+      "date": "2018-01-23",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Accept Invite** API endpoint is deprecated and will stop working on March 23. Add Guild Member replaces it."
+    },
+    {
+      "date": "2018-02-01",
+      "precision": "day",
+      "by": "discord",
+      "text": "The **Spotify** integration goes live. Everyone can show what they are listening to, and Premium users can Listen Along together."
+    },
+    {
+      "date": "2018-02-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "**Verified servers** expand to esports teams such as Team Liquid, Cloud9, Echo Fox, EnVyUs and 100 Thieves, plus most Overwatch League teams."
+    },
+    {
+      "date": "2018-02-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "Discord shuts down far-right servers including **Atomwaffen Division**, Nordic Resistance Movement and Iron March, though some reappear soon after."
+    },
+    {
+      "date": "2018-02-03",
+      "precision": "day",
+      "by": "community",
+      "text": "The **OwO bot** repository is created. The bot tracks how often people say OwO."
+    },
+    {
+      "date": "2018-02-03",
+      "precision": "day",
+      "by": "community",
+      "text": "**Python Discord** creates the repository for its own community bot."
+    },
+    {
+      "date": "2018-02-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs add a **Get Guild Vanity URL** endpoint."
+    },
+    {
+      "date": "2018-02-11",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **EnhancedDiscord** client mod repository is created. It describes itself as a lightweight Discord client mod."
+    },
+    {
+      "date": "2018-02-11",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Discord.Net 2.0** enters beta with a reworked design for the C# library."
+    },
+    {
+      "date": "2018-03-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord launches a site listing **open source communities** on Discord, such as Reactiflux, Vue Land and Yarn. Projects add themselves by pull request."
+    },
+    {
+      "date": "2018-03-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **pypresence** repository is created, a Python library for Discord Rich Presence and IPC."
+    },
+    {
+      "date": "2018-03-17",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord has trouble connecting for about three hours after a slow MongoDB cluster and a failing Redis machine."
+    },
+    {
+      "date": "2018-03-22",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord documents **Certified Devices**, letting hardware makers report headsets and other audio devices to the client, which shows a CERTIFIED badge."
+    },
+    {
+      "date": "2018-03-27",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord explains how its Android app renders markdown and open-sources the parser, **SimpleAST**."
+    },
+    {
+      "date": "2018-04-11",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Powercord** client mod repository is created."
+    },
+    {
+      "date": "2018-04-19",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord raises **$50 million** at a $1.65 billion valuation, first reported by Cheddar from a Delaware filing."
+    },
+    {
+      "date": "2018-04-24",
+      "precision": "day",
+      "by": "discord",
+      "text": "Microsoft announces Discord support for Xbox Live users."
+    },
+    {
+      "date": "2018-05-13",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord turns three. The HypeSquad shares favourite memories under #discordmemories."
+    },
+    {
+      "date": "2018-05-18",
+      "precision": "day",
+      "by": "mods",
+      "text": "Zerebos creates **BDPluginLibrary**, a shared plugin library for BetterDiscord."
+    },
+    {
+      "date": "2018-05-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "OAuth2 user objects gain a **locale** field with the user's chosen language."
+    },
+    {
+      "date": "2018-06-11",
+      "precision": "day",
+      "by": "dev",
+      "text": "RPC member lists and online counts are deprecated and now return empty, since clients may hold only part of a server's member list."
+    },
+    {
+      "date": "2018-06-17",
+      "precision": "day",
+      "by": "community",
+      "text": "The **PlayStationDiscord** repository is created, showing PS4, PS3 and Vita games as Rich Presence."
+    },
+    {
+      "date": "2018-06-21",
+      "precision": "day",
+      "by": "discord",
+      "text": "The **Games tab** arrives with an activity feed of what friends play, game news and patch notes, and a quick launcher."
+    },
+    {
+      "date": "2018-06-21",
+      "precision": "day",
+      "by": "discord",
+      "text": "A **Colorblind Mode** adds shapes to status icons so online, idle and do not disturb no longer rely on color alone."
+    },
+    {
+      "date": "2018-07-01",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Zeppelin** moderation bot repository is created, built for large servers."
+    },
+    {
+      "date": "2018-07-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "The **r/FFXIV** server loses partner status after one lolicon image in an NSFW channel. Discord calls it final and later admits the rule was poorly documented."
+    },
+    {
+      "date": "2018-07-03",
+      "precision": "day",
+      "by": "community",
+      "text": "The **PreMiD** repository is created. The app shows activity from websites as Discord Rich Presence."
+    },
+    {
+      "date": "2018-07-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "**JDA 3.7** adds better Opus library support and new voice encryption modes for Java bots."
+    },
+    {
+      "date": "2018-07-17",
+      "precision": "day",
+      "by": "drama",
+      "text": "A Google Cloud networking outage knocks Discord offline for close to two hours."
+    },
+    {
+      "date": "2018-07-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord explains why it keeps **React Native** for iOS: two engineers built an app with millions of daily users. Android stays native."
+    },
+    {
+      "date": "2018-08-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord explains how code splitting keeps the desktop app's startup bundle near 700 KB as features grow."
+    },
+    {
+      "date": "2018-08-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Priority Speaker** permission appears in the API docs."
+    },
+    {
+      "date": "2018-08-06",
+      "precision": "day",
+      "by": "drama",
+      "text": "A judge rules Discord must reveal the identity of user \"kristall.night\" in the lawsuit over the Charlottesville **Unite the Right** rally."
+    },
+    {
+      "date": "2018-08-09",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord opens the beta of its own game storefront."
+    },
+    {
+      "date": "2018-08-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js 11.4** fixes bugs from 11.3 and backports Rich Presence support."
+    },
+    {
+      "date": "2018-08-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "Docs for the **Game SDK** and the **Dispatch** build tool go public, covering lobbies, networking, overlay and store listings."
+    },
+    {
+      "date": "2018-08-24",
+      "precision": "day",
+      "by": "dev",
+      "text": "Get Gateway Bot now returns a **session_start_limit** object, showing how many gateway sessions a bot may still start."
+    },
+    {
+      "date": "2018-09-07",
+      "precision": "day",
+      "by": "drama",
+      "text": "**Direct messages** break several times in one day, and Discord disables DMs for several minutes to restart the system behind them."
+    },
+    {
+      "date": "2018-09-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord describes its voice stack: over 2.6 million concurrent voice users on 850+ servers in 13 regions, built on WebRTC with its own SFU."
+    },
+    {
+      "date": "2018-09-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Game SDK gains a **Store manager** for DLC, in-app purchases and entitlements, plus an Application Test Mode toggle."
+    },
+    {
+      "date": "2018-09-16",
+      "precision": "day",
+      "by": "dev",
+      "text": "**JDA 3.8** brings a new shard startup system, easier bulk delete and cache flags."
+    },
+    {
+      "date": "2018-09-17",
+      "precision": "day",
+      "by": "dev",
+      "text": "Game SDK lobbies get built-in **networking**, so games can send data between players through a lobby."
+    },
+    {
+      "date": "2018-09-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord names its first seven **First on Discord** store exclusives, including Bad North, Minion Masters, Mad Machines and At Sundown."
+    },
+    {
+      "date": "2018-10-03",
+      "precision": "day",
+      "by": "dev",
+      "text": "Channels gain `rate_limit_per_user` in the API for **slowmode**, up to 120 seconds between messages."
+    },
+    {
+      "date": "2018-10-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "Nitro becomes $9.99/month with a library of free games. The original $4.99 tier is renamed Nitro Classic."
+    },
+    {
+      "date": "2018-10-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "Presence Update events gain an **activities** array listing all of a user's current activities."
+    },
+    {
+      "date": "2018-10-16",
+      "precision": "day",
+      "by": "discord",
+      "text": "The Discord Store global beta goes live."
+    },
+    {
+      "date": "2018-10-16",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord publishes changes to its Terms of Service, including an arbitration clause users can opt out of by email."
+    },
+    {
+      "date": "2018-10-29",
+      "precision": "day",
+      "by": "mods",
+      "text": "zerebos creates an installer for **BandagedBD**, a fork of BetterDiscord."
+    },
+    {
+      "date": "2018-11-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Discord launches its own **Early Access** program with Descenders, Kynseed, Parkasaurus, Visage and Mad Machines."
+    },
+    {
+      "date": "2018-11-01",
+      "precision": "month",
+      "by": "datamining",
+      "text": "Android beta 7.9.9 tests **game detection**, showing the mobile game you are playing as your status."
+    },
+    {
+      "date": "2018-11-17",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Game SDK adds a **voice overlay** for lobby voice chat."
+    },
+    {
+      "date": "2018-11-19",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Discord-CustomRP** repository is created, a Windows tool for setting a custom Playing status."
+    },
+    {
+      "date": "2018-11-25",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Unicord** repository is created, a third-party Discord client for Windows 10 and Windows Phone 10."
+    },
+    {
+      "date": "2018-11-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates **sorted_set_nif**, an Elixir sorted set backed by Rust code."
+    },
+    {
+      "date": "2018-11-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Game SDK adds **dynamic pricing**, letting a game's backend give a player a discount on their next purchase."
+    },
+    {
+      "date": "2018-11-30",
+      "precision": "day",
+      "by": "dev",
+      "text": "User objects gain `premium_type` and `flags`, so apps can see a user's Nitro status and **HypeSquad house**."
+    },
+    {
+      "date": "2018-11-30",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Game SDK gets a **Voice manager** for controlling Discord voice from inside a game."
+    },
+    {
+      "date": "2018-12-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates **zen_monitor**, an Elixir replacement for Process.monitor."
+    },
+    {
+      "date": "2018-12-11",
+      "precision": "day",
+      "by": "dev",
+      "text": "Store pages move fully into the **Developer Portal**, and the Dispatch docs for store listings are removed."
+    },
+    {
+      "date": "2018-12-14",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord says self-publishing developers will keep 90% of store revenue, undercutting the usual 70/30 split."
+    },
+    {
+      "date": "2018-12-21",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord raises $150 million at a valuation above $2 billion."
+    },
+    {
+      "date": "2018-12-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Discord.Net 2.0** is released as a stable major version."
+    },
+    {
+      "date": "2019-01-03",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary changes the **spoiler** markdown from `{{text}}` to `||text||`, the syntax spoilers still use."
+    },
+    {
+      "date": "2019-01-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "The **GIF picker** and the Nitro gift button in the chat bar reach every user on all desktop builds."
+    },
+    {
+      "date": "2019-01-04",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Android strings show **Spotify status** coming to mobile, as long as Device Broadcast Status is on in the Spotify app."
+    },
+    {
+      "date": "2019-01-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Ask to Join** no longer needs approval or whitelisting, and all requests now go through the Discord overlay."
+    },
+    {
+      "date": "2019-01-28",
+      "precision": "day",
+      "by": "datamining",
+      "text": "An `ACTIVITY_FEED_REHAUL` experiment shows a rebuilt **Activity Feed** with game news cards and new column layouts."
+    },
+    {
+      "date": "2019-02-01",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**Server Discovery** appears on Canary: a list of verified game servers that can be previewed in lurker mode without joining."
+    },
+    {
+      "date": "2019-02-01",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary's Text & Images settings gain **spoiler** options: show spoilers on click, on servers you moderate, or always."
+    },
+    {
+      "date": "2019-02-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "After complaints that it allowed \"cub\" porn, Discord bans sexualizing underage-looking animal and mythological characters and promises transparency reports."
+    },
+    {
+      "date": "2019-02-12",
+      "precision": "day",
+      "by": "drama",
+      "text": "Throughput problems on Discord's redis cache cluster cause errors and slow API responses during peak hours."
+    },
+    {
+      "date": "2019-02-14",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary adds **Thai** and **Vietnamese** to its language options."
+    },
+    {
+      "date": "2019-02-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "The developer docs add the first documentation for **Teams**, which let several developers share apps."
+    },
+    {
+      "date": "2019-02-20",
+      "precision": "day",
+      "by": "mods",
+      "text": "The first **BetterDiscord 2.0.0** beta build is published in the JsSucks repository."
+    },
+    {
+      "date": "2019-02-22",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**Copy Message Link** moves into the right-click menu on Canary. Before, it was only in the three-dot menu."
+    },
+    {
+      "date": "2019-02-25",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new channel type, `GUILD_NEWS: 5`, shows up in the client along with support for store pre-orders."
+    },
+    {
+      "date": "2019-03-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "Unicorn Riot publishes the contents of a Discord server used by Identity Evropa members who also served in the US armed forces."
+    },
+    {
+      "date": "2019-03-05",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Discord4J 3.0.0** is released after two years of work, rebuilt from the ground up."
+    },
+    {
+      "date": "2019-03-08",
+      "precision": "day",
+      "by": "dev",
+      "text": "A `GUILD_NEWS` channel type is added to the API docs for **News Channels**."
+    },
+    {
+      "date": "2019-03-22",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord quietly shelves its curated game storefront to focus on direct sales from developers' servers."
+    },
+    {
+      "date": "2019-03-28",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Server **screen share** slips out on Canary before it was meant to, and the build is reverted."
+    },
+    {
+      "date": "2019-03-30",
+      "precision": "day",
+      "by": "datamining",
+      "text": "An `APRIL_FOOLS_2019` experiment lands in the client ahead of April 1. The dataminer's note: \"you don't need to wear your sunglasses.\""
+    },
+    {
+      "date": "2019-04-08",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 1.0.0** is published on PyPI."
+    },
+    {
+      "date": "2019-04-08",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 1.0** is released. Its docs call it one of the biggest breaking changes in the library, a complete redesign."
+    },
+    {
+      "date": "2019-04-09",
+      "precision": "day",
+      "by": "datamining",
+      "text": "On Canary, **slowmode** can now be set as high as 6 hours per message."
+    },
+    {
+      "date": "2019-04-12",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new **Stream** permission appears: \"Members with this permission can stream to the channel.\""
+    },
+    {
+      "date": "2019-04-21",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary tests a **UI refresh** with new icons from the Nova icon pack and a reworked server and channel list."
+    },
+    {
+      "date": "2019-04-23",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A `NEWS_FOLLOWING` experiment lets servers follow a news channel to get its posts in their own channel."
+    },
+    {
+      "date": "2019-04-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord deprecates the standalone `discord-rpc` Rich Presence SDK in favour of the GameSDK."
+    },
+    {
+      "date": "2019-05-11",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js 11.5.0** deprecates all user-account-only methods ahead of v12."
+    },
+    {
+      "date": "2019-05-13",
+      "precision": "day",
+      "by": "community",
+      "text": "Around its fourth birthday, Discord passes **250 million** registered users and 56 million monthly actives."
+    },
+    {
+      "date": "2019-05-15",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary lets **voice channels** be mentioned in chat like text channels."
+    },
+    {
+      "date": "2019-05-17",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord engineering explains how it uses Rust to scale Elixir to 11 million concurrent users."
+    },
+    {
+      "date": "2019-05-21",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Invites on Canary now tell you when you are **banned** from the server."
+    },
+    {
+      "date": "2019-05-29",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The developer docs add notes on a **Nitro Boosting experiment** a week before Server Boosts launch."
+    },
+    {
+      "date": "2019-06-02",
+      "precision": "day",
+      "by": "drama",
+      "text": "A **Google Cloud** outage hits Discord along with Gmail, YouTube and Snapchat, mostly in the US and Europe."
+    },
+    {
+      "date": "2019-06-04",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Server Boosting** launches. Nitro users can boost servers to unlock perks like better audio and more emoji slots."
+    },
+    {
+      "date": "2019-06-11",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new activity type, `CUSTOM_STATUS: 4`, hints at custom statuses months before they launch."
+    },
+    {
+      "date": "2019-06-19",
+      "precision": "day",
+      "by": "dev",
+      "text": "The API docs add **Teams**, and the current application endpoint now returns a team object for team-owned apps."
+    },
+    {
+      "date": "2019-06-20",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary lets users **remove embeds** from their own messages, or anyone's with Manage Messages."
+    },
+    {
+      "date": "2019-06-21",
+      "precision": "day",
+      "by": "dev",
+      "text": "**serenity 0.6.0**, the Rust library's biggest release so far, comes out."
+    },
+    {
+      "date": "2019-06-22",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A **recommended bots** experiment rolls out to new servers, next to early looking-for-group listing work."
+    },
+    {
+      "date": "2019-06-24",
+      "precision": "day",
+      "by": "drama",
+      "text": "A route leak hitting **Cloudflare** knocks Discord offline around the world. The status page signs off with \"Pet your cats\"."
+    },
+    {
+      "date": "2019-07-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "The `X-RateLimit-Bucket` header is documented, letting bots group routes that share a rate limit."
+    },
+    {
+      "date": "2019-07-02",
+      "precision": "day",
+      "by": "drama",
+      "text": "A second **Cloudflare** outage in two weeks takes Discord and dozens of other sites down for about half an hour."
+    },
+    {
+      "date": "2019-07-18",
+      "precision": "day",
+      "by": "dev",
+      "text": "Bot tokens can now authorize calls to the **Achievements** HTTP API."
+    },
+    {
+      "date": "2019-07-19",
+      "precision": "day",
+      "by": "drama",
+      "text": "Hackers publish a list of about 2,500 **phished Discord logins**, sorted into working and dead accounts."
+    },
+    {
+      "date": "2019-07-24",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**Block quotes** arrive on Canary: `>` quotes a line and `>>>` quotes everything after it."
+    },
+    {
+      "date": "2019-07-25",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Server Folders** launch. Drag one server icon onto another to group them, then name and color the folder."
+    },
+    {
+      "date": "2019-08-11",
+      "precision": "day",
+      "by": "dev",
+      "text": "**JDA 4.0.0** ships with breaking changes, including the `core` to `api` package rename and the end of GuildController."
+    },
+    {
+      "date": "2019-08-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "A new response header gives bots **more precise rate limit** reset times."
+    },
+    {
+      "date": "2019-08-12",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord publishes its first **Transparency Report**, covering January to April 2019."
+    },
+    {
+      "date": "2019-08-15",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Go Live** starts rolling out on desktop, letting you stream a game to up to 10 people in a voice channel."
+    },
+    {
+      "date": "2019-08-19",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary adds a **Server Insights** section and a permission to view a server's analytics."
+    },
+    {
+      "date": "2019-08-22",
+      "precision": "day",
+      "by": "dev",
+      "text": "**News Channels** are renamed **Announcement Channels**. The channel type number stays the same."
+    },
+    {
+      "date": "2019-09-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **twilight** repository is created, a set of Rust libraries for the Discord API."
+    },
+    {
+      "date": "2019-09-04",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord and **Samsung** formally announce their partnership: Discord features in Game Launcher on the Galaxy Note10, other Galaxy phones to follow."
+    },
+    {
+      "date": "2019-09-09",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord publishes \"Light Theme, Redeemed\", a redesign of its light theme."
+    },
+    {
+      "date": "2019-09-11",
+      "precision": "day",
+      "by": "datamining",
+      "text": "On Canary, opening **Twitch Studio** now turns on Discord's Streamer Mode automatically."
+    },
+    {
+      "date": "2019-09-14",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces the end of the Nitro games library, its game subscription perk."
+    },
+    {
+      "date": "2019-10-09",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary tests a **Dark Sidebar** accessibility option for light theme users."
+    },
+    {
+      "date": "2019-10-11",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Dataminers find the full ladder of **booster badges** that change as a member keeps boosting longer."
+    },
+    {
+      "date": "2019-10-13",
+      "precision": "day",
+      "by": "datamining",
+      "text": "An experiment forces joins to very large servers into **lurker mode** and adds a \"This server can't fit any more people\" message."
+    },
+    {
+      "date": "2019-10-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Eris 0.11.0** adds guild subscription support and drops built-in zlib gateway compression."
+    },
+    {
+      "date": "2019-10-21",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A `CUSTOM_STATUS_ROLLOUT` experiment is added, the switch for rolling out **custom status** to users."
+    },
+    {
+      "date": "2019-10-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "Nitro now includes **2 Server Boosts**, extra boosts get 30% off, and Level 2 and 3 need 15 and 30 boosts."
+    },
+    {
+      "date": "2019-11-01",
+      "precision": "month",
+      "by": "datamining",
+      "text": "Canary search can now find messages by **user ID**, and volume sliders switch from linear to decibels."
+    },
+    {
+      "date": "2019-11-06",
+      "precision": "day",
+      "by": "datamining",
+      "text": "On Canary, right-clicking a message now offers **Mark Unread**, which used to need Alt+click."
+    },
+    {
+      "date": "2019-11-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord engineering explains how it gets native iOS performance out of **React Native**."
+    },
+    {
+      "date": "2019-11-08",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary adds **YouTube** live stream statuses next to Twitch."
+    },
+    {
+      "date": "2019-11-09",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**Twemoji** is updated on Canary from version 2.1 (2016) to 12.1.3 (September 2019)."
+    },
+    {
+      "date": "2019-11-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "**GameSDK 2.5.5** adds Linux support and Unity's IL2CPP backend."
+    },
+    {
+      "date": "2019-11-14",
+      "precision": "day",
+      "by": "discord",
+      "text": "At X019, Xbox gives Game Pass Ultimate members **3 months of Discord Nitro** as a holiday perk."
+    },
+    {
+      "date": "2019-11-19",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**System DMs**, a thread \"reserved for official Discord notifications\", swap their ADMIN tag for a SYSTEM tag."
+    },
+    {
+      "date": "2019-11-19",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**Twitter embeds** on Canary can now show multiple images from one tweet."
+    },
+    {
+      "date": "2019-12-04",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A Game Awards experiment features game servers in Server Discovery, following one for Xbox's X019."
+    },
+    {
+      "date": "2019-12-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord updates the voice **IP discovery** packet format and deprecates the old one."
+    },
+    {
+      "date": "2019-12-07",
+      "precision": "day",
+      "by": "drama",
+      "text": "A Google Cloud disk problem starves Discord's database clusters of IO, causing hours of errors and lag until users are let back in."
+    },
+    {
+      "date": "2019-12-07",
+      "precision": "day",
+      "by": "datamining",
+      "text": "iOS code adds **contact sync**, matching phone contacts to suggest friends."
+    },
+    {
+      "date": "2019-12-10",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The **rich chat box** reaches Canary, showing markdown formatting while you type, plus a character counter."
+    },
+    {
+      "date": "2019-12-13",
+      "precision": "day",
+      "by": "datamining",
+      "text": "An iOS experiment tests **QR code login**: scan a code on the PC with the phone app to sign in."
+    },
+    {
+      "date": "2019-12-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds a month to **grandfathered Nitro**, keeping old subscribers' perks at the Classic price until February 1, 2020."
+    },
+    {
+      "date": "2019-12-23",
+      "precision": "day",
+      "by": "dev",
+      "text": "**JDA 4.1.0** adds lazy loading of members and lets bots turn off guild subscriptions."
+    },
+    {
+      "date": "2020-01-03",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A **Reply** option shows up in the message menu on Canary. For now it only quotes the message into the text box."
+    },
+    {
+      "date": "2020-01-11",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **discord-player** repository is created. It is a music framework for Discord bots."
+    },
+    {
+      "date": "2020-01-14",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The new rich chat box gets a small **formatting toolbar** with bold, italic, strikethrough, code, quote and spoiler buttons."
+    },
+    {
+      "date": "2020-01-22",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A refreshed Friends tab, renamed **People**, goes into A/B testing."
+    },
+    {
+      "date": "2020-01-25",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 1.3** is released after a long development cycle, adding Go Live voice states, following announcement channels and a new Opus audio source."
+    },
+    {
+      "date": "2020-01-28",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary adds a **noise cancellation** button to voice calls and a Krisp link, months before the feature launches."
+    },
+    {
+      "date": "2020-01-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord removes the **Activity Feed** and the game **Library** launcher, ending its time as a game platform."
+    },
+    {
+      "date": "2020-02-04",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord explains why it is rewriting its Read States service from Go to Rust."
+    },
+    {
+      "date": "2020-02-08",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Users can now **suppress role mentions** so they no longer notify."
+    },
+    {
+      "date": "2020-02-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Nitro subscribers in the U.S. and Canada get 30 free days of **Funimation Premium Plus**."
+    },
+    {
+      "date": "2020-02-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Gateway Intents** arrive, letting bots choose which events they receive."
+    },
+    {
+      "date": "2020-02-14",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The **Merch** store link disappears from the Discord website."
+    },
+    {
+      "date": "2020-02-18",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The **OAuth authorization screen**, shown when adding a bot or app, gets a new look."
+    },
+    {
+      "date": "2020-02-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "The Rich Presence **Spectate** feature no longer needs approval from Discord."
+    },
+    {
+      "date": "2020-03-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js v12** is released, with breaking changes and a minimum of Node 10.2."
+    },
+    {
+      "date": "2020-03-02",
+      "precision": "day",
+      "by": "dev",
+      "text": "Bots get **Invite Create** and **Invite Delete** gateway events, plus an endpoint to remove all reactions of one emoji."
+    },
+    {
+      "date": "2020-03-03",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **Allowed Mentions** object lets bots control exactly who a message pings. Legacy mention behavior is removed 60 days later, on May 11."
+    },
+    {
+      "date": "2020-03-11",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary tests an **age gate** that asks for your birthday at registration."
+    },
+    {
+      "date": "2020-03-16",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord goes down worldwide for about two hours in the evening (GMT). It blames a surge in traffic from people staying home."
+    },
+    {
+      "date": "2020-03-17",
+      "precision": "day",
+      "by": "discord",
+      "text": "During the pandemic, Discord temporarily raises the Go Live viewer limit from 10 to 50 to help teachers and classes."
+    },
+    {
+      "date": "2020-03-27",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**Lurker mode** strings appear: \"You are currently lurking. Join this Discord to start chatting!\""
+    },
+    {
+      "date": "2020-04-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord announces the **Verified Bots** program: verified bots get a checkmark, and developers get six months before verification becomes required."
+    },
+    {
+      "date": "2020-04-08",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Server Templates** launch, letting anyone copy a server's channels, roles and permissions from one link."
+    },
+    {
+      "date": "2020-04-09",
+      "precision": "day",
+      "by": "drama",
+      "text": "A new version of the **AnarchyGrabber** malware edits Discord's own client files to steal tokens on every login."
+    },
+    {
+      "date": "2020-04-10",
+      "precision": "day",
+      "by": "discord",
+      "text": "Krisp-powered **noise suppression** rolls out in beta to all desktop users."
+    },
+    {
+      "date": "2020-04-12",
+      "precision": "day",
+      "by": "datamining",
+      "text": "An **avatar cropper** arrives, so profile pictures and server icons can be cropped before upload."
+    },
+    {
+      "date": "2020-04-24",
+      "precision": "day",
+      "by": "dev",
+      "text": "Guild Members Chunk events gain **chunk_index** and **chunk_count**, so bots know how many chunks are left."
+    },
+    {
+      "date": "2020-04-25",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The emoji picker merges with the **GIF picker** on Canary. It becomes resizable and shows server icons to jump between emoji."
+    },
+    {
+      "date": "2020-05-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Discord moves its main domain from discordapp.com to **discord.com**."
+    },
+    {
+      "date": "2020-05-01",
+      "precision": "month",
+      "by": "community",
+      "text": "For its **5th birthday**, Discord opens a temporary server that gives away hoodies, shirts and jackets to members who react."
+    },
+    {
+      "date": "2020-05-11",
+      "precision": "day",
+      "by": "dev",
+      "text": "The legacy mention behaviour for bots is removed. Bots now use Allowed Mentions to control pings."
+    },
+    {
+      "date": "2020-05-12",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Bot profiles now list the **mutual servers** you share with them, like user profiles do."
+    },
+    {
+      "date": "2020-05-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "The docs add the **invalid request limit**: IPs making over 10,000 invalid requests in 10 minutes are temporarily restricted from the API."
+    },
+    {
+      "date": "2020-05-14",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Server Video** reaches everyone on desktop, web and iOS, with the call limit raised from 10 to 25 people."
+    },
+    {
+      "date": "2020-06-01",
+      "precision": "day",
+      "by": "community",
+      "text": "The **Pokétwo** repository is created. It describes itself as a Pokécord clone, built after the original Pokécord bot shut down."
+    },
+    {
+      "date": "2020-06-09",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The desktop app jumps from **Electron 7** to Electron 9."
+    },
+    {
+      "date": "2020-06-25",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord shuts down **Citizens of Liberty**, one of the largest Boogaloo servers, after a Vice report. Its 2,258 members are removed."
+    },
+    {
+      "date": "2020-06-25",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The **Emoji Upsell Popout** experiment for custom emoji goes live."
+    },
+    {
+      "date": "2020-06-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "\"Your Place to Talk\": Discord moves away from gaming-only branding and announces $100 million in new funding."
+    },
+    {
+      "date": "2020-07-11",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**GitHub** shows up as a new account connection in Canary."
+    },
+    {
+      "date": "2020-07-17",
+      "precision": "day",
+      "by": "drama",
+      "text": "A **Cloudflare** outage takes Discord offline for about 25 minutes, along with League of Legends, Shopify and Politico."
+    },
+    {
+      "date": "2020-07-24",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new channel type, **THREAD: 9**, appears in the client code, a year before threads ship."
+    },
+    {
+      "date": "2020-07-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "Krisp-powered noise suppression comes to Discord's mobile app."
+    },
+    {
+      "date": "2020-07-28",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The old **legacy screen share** is removed from the client."
+    },
+    {
+      "date": "2020-07-31",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Community Servers** launch with a Welcome Screen, Server Discovery for 10,000+ member servers, and Server Insights."
+    },
+    {
+      "date": "2020-08-03",
+      "precision": "day",
+      "by": "community",
+      "text": "The Partner and Verified server programs reopen for applications."
+    },
+    {
+      "date": "2020-08-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 1.4** is released with Allowed Mentions, a rebuilt AutoShardedClient and server template support."
+    },
+    {
+      "date": "2020-08-12",
+      "precision": "day",
+      "by": "datamining",
+      "text": "The **Server Discovery** sidebar is reshuffled: Content Creator, Anime & Manga and Movies & TV are replaced by Entertainment."
+    },
+    {
+      "date": "2020-08-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **hikari** Python library repository is created."
+    },
+    {
+      "date": "2020-08-27",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord's **transparency report** for early 2020 shows 235,000 user reports, nearly double the previous period."
+    },
+    {
+      "date": "2020-09-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "Endpoints to **crosspost** announcements and follow announcement channels are documented."
+    },
+    {
+      "date": "2020-09-09",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new activity type, **Competing**, is added to the client."
+    },
+    {
+      "date": "2020-09-11",
+      "precision": "day",
+      "by": "community",
+      "text": "The **AutoMuteUs** repository is created. The bot mutes Among Us players in voice chat between rounds as the game takes off."
+    },
+    {
+      "date": "2020-09-15",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new server feature, **MEMBER_VERIFICATION_GATE_ENABLED**, points to what becomes Membership Screening."
+    },
+    {
+      "date": "2020-09-22",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **GooseMod** client mod repository is created."
+    },
+    {
+      "date": "2020-09-24",
+      "precision": "day",
+      "by": "dev",
+      "text": "API and Gateway **v8** are released."
+    },
+    {
+      "date": "2020-09-25",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A **permission preview** tool arrives on Canary."
+    },
+    {
+      "date": "2020-09-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 1.5** adds gateway intents, ahead of the October 7 deadline when bots lose member and presence data by default."
+    },
+    {
+      "date": "2020-10-05",
+      "precision": "day",
+      "by": "datamining",
+      "text": "**Hindi** language support appears in Discord Canary."
+    },
+    {
+      "date": "2020-10-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "Bot verification deadline: unverified bots in 100+ servers can no longer join new servers. Owners verify their identity through Stripe."
+    },
+    {
+      "date": "2020-10-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Server Templates** get API documentation."
+    },
+    {
+      "date": "2020-10-13",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A **Halloween ringtone**, call_ringing_halloween.mp3, is added to the client."
+    },
+    {
+      "date": "2020-10-16",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Discord starts testing **stickers** with users in Canada before a wider rollout."
+    },
+    {
+      "date": "2020-10-23",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new OAuth2 scope, **applications.commands**, shows up, hinting at slash commands for bots."
+    },
+    {
+      "date": "2020-10-27",
+      "precision": "day",
+      "by": "dev",
+      "text": "Gateway v6 starts enforcing intents. Bots stop receiving privileged events they have not enabled in the developer portal."
+    },
+    {
+      "date": "2020-10-27",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Emoji can be **favorited** in the picker with Alt + Click."
+    },
+    {
+      "date": "2020-10-29",
+      "precision": "day",
+      "by": "datamining",
+      "text": "A new message flag, **EPHEMERAL**, appears, used for Clyde system messages."
+    },
+    {
+      "date": "2020-11-03",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **BetterDiscord Installer** repository is created, a standalone app to install, repair and remove BetterDiscord."
+    },
+    {
+      "date": "2020-11-13",
+      "precision": "day",
+      "by": "drama",
+      "text": "Netskope reports **TroubleGrabber**, malware posing as a Nitro generator that steals tokens and passwords through Discord webhooks."
+    },
+    {
+      "date": "2020-11-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Stickers** are documented as part of the message object."
+    },
+    {
+      "date": "2020-11-16",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **ArmCord** repository is created. The lightweight custom client is later renamed Legcord."
+    },
+    {
+      "date": "2020-11-16",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Inline replies** start rolling out gradually, showing the quoted message above the reply. Bots can reply through the API with a `message_reference`."
+    },
+    {
+      "date": "2020-11-20",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Discord shares a preview of **in-app party games** played inside the app."
+    },
+    {
+      "date": "2020-12-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates the **discord-interactions-js** repository with Node helpers for Interactions, a week before slash commands launch."
+    },
+    {
+      "date": "2020-12-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Slash Commands** and Interactions launch for developers."
+    },
+    {
+      "date": "2020-12-15",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Canary shows the **Partner Program** application as closed, four months after it reopened."
+    },
+    {
+      "date": "2020-12-16",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Mobile screen share** rolls out on iOS and Android, with up to 50 viewers per stream."
+    },
+    {
+      "date": "2020-12-16",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Three new channel types first named **HTTPS_COLON_SLASH_SLASH**, DIS_DOT_GD_SLASH and THREADS are renamed to announcement, public and private threads."
+    },
+    {
+      "date": "2020-12-17",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord raises $100 million in a Series H round at a reported $7 billion valuation, with 140 million monthly users."
+    },
+    {
+      "date": "2020-12-18",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Routes for the **Discord Moderator Academy** appear at /moderation."
+    },
+    {
+      "date": "2020-12-22",
+      "precision": "day",
+      "by": "community",
+      "text": "Snowsgiving 2020 was the biggest yet: 200,000 people joined the server and it raised over $200,000 for charity."
+    },
+    {
+      "date": "2021-01-08",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord bans the pro-Trump server \"The Donald\", two days after the attack on the U.S. Capitol."
+    },
+    {
+      "date": "2021-01-27",
+      "precision": "day",
+      "by": "drama",
+      "text": "At the height of the GameStop squeeze, Discord bans the r/WallStreetBets server for hateful content. A day later it lets the server return and offers moderation help."
+    },
+    {
+      "date": "2021-02-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Slash commands** start working in DMs with bots, not only inside servers."
+    },
+    {
+      "date": "2021-02-27",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Aliucord** repository is created, a mod for the Android app."
+    },
+    {
+      "date": "2021-03-12",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord** v1.0.0 is released, installed through a new standalone installer."
+    },
+    {
+      "date": "2021-03-12",
+      "precision": "day",
+      "by": "mods",
+      "text": "BetterDiscord publishes **v1.0.0** of its restructured client on GitHub, tagged as a beta."
+    },
+    {
+      "date": "2021-03-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord hires its first CFO, Tomasz Marcinkowski."
+    },
+    {
+      "date": "2021-03-23",
+      "precision": "day",
+      "by": "discord",
+      "text": "Bloomberg reports that Microsoft is in talks to buy Discord for more than $10 billion."
+    },
+    {
+      "date": "2021-03-31",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Stage Channels** launch: audio-only event rooms for Community servers."
+    },
+    {
+      "date": "2021-04-01",
+      "precision": "day",
+      "by": "community",
+      "text": "April Fools: Discord adds notification **Sound Packs**, including one voiced by Lil Yachty, available until April 9."
+    },
+    {
+      "date": "2021-04-05",
+      "precision": "day",
+      "by": "dev",
+      "text": "Application commands get **permissions**, so apps can limit commands to certain users or roles."
+    },
+    {
+      "date": "2021-04-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord ends sale talks with Microsoft and stays independent."
+    },
+    {
+      "date": "2021-04-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "API **v9** is released, adding support for threads."
+    },
+    {
+      "date": "2021-05-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "Sony invests in Discord and plans to integrate it with PlayStation Network."
+    },
+    {
+      "date": "2021-05-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "On its sixth birthday Discord rebrands. Clyde the logo loses its speech bubble, blurple gets brighter and the new tagline is \"Imagine a Place\"."
+    },
+    {
+      "date": "2021-05-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Stage Discovery** launches as a feed of public Stage events."
+    },
+    {
+      "date": "2021-05-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Buttons** and message components arrive for apps."
+    },
+    {
+      "date": "2021-06-27",
+      "precision": "day",
+      "by": "mods",
+      "text": "**EnhancedDiscord** is archived. Its README announces the mod is shutting down and will get no more updates."
+    },
+    {
+      "date": "2021-06-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "Profiles get an **About Me** section, and Nitro users get profile banners."
+    },
+    {
+      "date": "2021-06-30",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Select menus** join buttons as the second kind of message component for apps."
+    },
+    {
+      "date": "2021-07-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord acquires **Sentropy**, an AI company that detects harassment."
+    },
+    {
+      "date": "2021-08-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "**Threads**, Discord's most requested feature, roll out to servers."
+    },
+    {
+      "date": "2021-08-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js v13** is released."
+    },
+    {
+      "date": "2021-08-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "User and message **context-menu commands** are added to application commands."
+    },
+    {
+      "date": "2021-08-24",
+      "precision": "day",
+      "by": "dev",
+      "text": "Groovy, one of the biggest music bots, gets a cease-and-desist from YouTube and announces it will go offline on August 30."
+    },
+    {
+      "date": "2021-08-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "Rapptz posts \"The Future of dpy\", announcing that **discord.py** development is ending."
+    },
+    {
+      "date": "2021-08-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "The same day, the forks **disnake**, **nextcord** and **Pycord** each create their repositories."
+    },
+    {
+      "date": "2021-09-02",
+      "precision": "day",
+      "by": "mods",
+      "text": "**Cumcord** gets an installer repository, Impregnate, written in Go."
+    },
+    {
+      "date": "2021-09-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Rythm**, the most popular music bot, shuts down after a cease-and-desist from Google."
+    },
+    {
+      "date": "2021-09-15",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord closes a $500 million Series I led by Dragoneer at a reported $15 billion valuation, with over 150 million monthly users."
+    },
+    {
+      "date": "2021-09-22",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord starts testing **Watch Together**, a YouTube integration, weeks after the music bot shutdowns."
+    },
+    {
+      "date": "2021-10-01",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord ends Stage Discovery but says Stage Channels themselves are doing well."
+    },
+    {
+      "date": "2021-10-26",
+      "precision": "day",
+      "by": "discord",
+      "text": "Nitro subscribers get two free months of Xbox Game Pass Ultimate."
+    },
+    {
+      "date": "2021-10-27",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Autocomplete** arrives for slash commands, letting apps suggest option values as users type."
+    },
+    {
+      "date": "2021-11-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "CEO Jason Citron posts mockups of crypto and NFT integration. After user backlash he says Discord has no plans to ship it."
+    },
+    {
+      "date": "2021-11-23",
+      "precision": "day",
+      "by": "dev",
+      "text": "Apps get API access to **Scheduled Events**, the new feature for announcing server events."
+    },
+    {
+      "date": "2021-12-07",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord starts piloting **Premium Memberships**, letting a few communities put channels behind a paid subscription, with Discord taking 10%."
+    },
+    {
+      "date": "2021-12-09",
+      "precision": "day",
+      "by": "mods",
+      "text": "The GooseMod team creates **OpenAsar**, an open-source replacement for Discord desktop's app.asar."
+    },
+    {
+      "date": "2021-12-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord names Elizabeth Hamren as COO."
+    },
+    {
+      "date": "2021-12-20",
+      "precision": "day",
+      "by": "dev",
+      "text": "Member **timeouts** are documented for apps, after moderators got the feature to mute members for a set time."
+    },
+    {
+      "date": "2021-12-25",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Aliucord** Installer v1.0.0 is released for the Android mod."
+    },
+    {
+      "date": "2022-01-10",
+      "precision": "day",
+      "by": "community",
+      "text": "Snowsgiving 2021 ends. Its server becomes the largest Discord server of its time."
+    },
+    {
+      "date": "2022-02-08",
+      "precision": "day",
+      "by": "dev",
+      "text": "Apps get **modals** and an attachment option for commands."
+    },
+    {
+      "date": "2022-02-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "API **v10** ships. Verified bots in 75+ servers will need the message content intent from August 31."
+    },
+    {
+      "date": "2022-02-25",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord says it may act on serious harmful behaviour by users even when it happens off the platform."
+    },
+    {
+      "date": "2022-03-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "The last of the Discord Store's game-selling features are sunset."
+    },
+    {
+      "date": "2022-03-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "Rapptz posts development plans, and **discord.py** comes back with slash command support."
+    },
+    {
+      "date": "2022-03-08",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Enmity** iOS client mod repository is created."
+    },
+    {
+      "date": "2022-04-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "A new `GUILD_FORUM` channel type appears in the API docs, marked as an unreleased feature where only threads can be posted."
+    },
+    {
+      "date": "2022-04-11",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord** ships v1.5.3, an injection fix for the latest Canary and an upcoming change to stable Discord."
+    },
+    {
+      "date": "2022-04-27",
+      "precision": "day",
+      "by": "dev",
+      "text": "Command permissions are reworked, giving server admins finer control over who can use each app command."
+    },
+    {
+      "date": "2022-05-18",
+      "precision": "day",
+      "by": "drama",
+      "text": "New York's attorney general opens an investigation into Twitch, Discord and 4chan after the Buffalo supermarket shooting."
+    },
+    {
+      "date": "2022-06-01",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Text chat in voice channels** starts rolling out, with every server set to have it by June 29."
+    },
+    {
+      "date": "2022-06-16",
+      "precision": "day",
+      "by": "discord",
+      "text": "**AutoMod** launches and blocks harmful messages before they are posted."
+    },
+    {
+      "date": "2022-07-12",
+      "precision": "day",
+      "by": "community",
+      "text": "Midjourney opens its beta to everyone. Images are made through its Discord bot, and its server becomes one of the largest on Discord."
+    },
+    {
+      "date": "2022-07-17",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.js v14** is released."
+    },
+    {
+      "date": "2022-07-25",
+      "precision": "day",
+      "by": "mods",
+      "text": "Powercord merges its end-of-life changes. It will get no new features, only bug and security fixes."
+    },
+    {
+      "date": "2022-07-25",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Replugged** repository is created the same day as the successor to Powercord."
+    },
+    {
+      "date": "2022-08-18",
+      "precision": "day",
+      "by": "dev",
+      "text": "**discord.py 2.0** is released, five months after the library's development resumed."
+    },
+    {
+      "date": "2022-08-22",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Slash command mentions** roll out, so messages can link straight to an app's command."
+    },
+    {
+      "date": "2022-08-22",
+      "precision": "day",
+      "by": "community",
+      "text": "**Dank Memer** relaunches as a rewrite in TypeScript, switching from prefix commands to slash commands."
+    },
+    {
+      "date": "2022-08-24",
+      "precision": "day",
+      "by": "mods",
+      "text": "Vendicated creates the **Vencord** repository. The \"Rewrite\" commit follows on August 29."
+    },
+    {
+      "date": "2022-08-29",
+      "precision": "day",
+      "by": "discord",
+      "text": "Every server can now add up to 5 **custom stickers** for free."
+    },
+    {
+      "date": "2022-08-30",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Vendetta** mobile client mod repository is created."
+    },
+    {
+      "date": "2022-09-01",
+      "precision": "day",
+      "by": "dev",
+      "text": "Message Content becomes a **privileged intent**. Verified bots without approval now get empty message text, except in DMs and mentions."
+    },
+    {
+      "date": "2022-09-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord voice chat opens to all **Xbox** One and Series X|S owners after a summer Insider beta. Calls move to the console with \"Join on Xbox\"."
+    },
+    {
+      "date": "2022-09-14",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Forum Channels** launch for organised, Reddit-style topic posts."
+    },
+    {
+      "date": "2022-09-27",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **GooseMod** repository is archived and becomes read-only."
+    },
+    {
+      "date": "2022-09-28",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **shelter** client mod repository is created."
+    },
+    {
+      "date": "2022-10-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Discord opens its European headquarters in Amsterdam."
+    },
+    {
+      "date": "2022-10-17",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord launches $2.99/month **Nitro Basic** and opens Activities like Watch Together and Putt Party to everyone."
+    },
+    {
+      "date": "2022-10-24",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Vencord Installer** repository is created, a GUI and CLI app for installing Vencord."
+    },
+    {
+      "date": "2022-10-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "The **App Directory** launches, a place to find and add apps and bots."
+    },
+    {
+      "date": "2022-11-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "France's privacy regulator CNIL fines Discord €800,000 under GDPR."
+    },
+    {
+      "date": "2022-11-09",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord deprecates GameSDK achievements, lobbies and storage, and plans to decommission them on May 2, 2023."
+    },
+    {
+      "date": "2022-12-01",
+      "precision": "day",
+      "by": "discord",
+      "text": "**gg sans** starts replacing Whitney as Discord's font across the apps, website and blog."
+    },
+    {
+      "date": "2022-12-01",
+      "precision": "day",
+      "by": "discord",
+      "text": "Premium Memberships become **Server Subscriptions** and open to all eligible U.S. servers, priced from $2.99 to $199.99 a month."
+    },
+    {
+      "date": "2022-12-05",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord publishes updated safety policies alongside its Community Guidelines."
+    },
+    {
+      "date": "2022-12-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Linked Roles** launch, letting apps give out roles based on accounts users connect."
+    },
+    {
+      "date": "2022-12-17",
+      "precision": "day",
+      "by": "mods",
+      "text": "**Enmity**, the iOS client mod, releases v1.0.0."
+    },
+    {
+      "date": "2022-12-22",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord recaps Snowsgiving 2022, its yearly winter event."
+    },
+    {
+      "date": "2023-01-17",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord acquires **Gas**, a compliments-based social app for teens."
+    },
+    {
+      "date": "2023-01-18",
+      "precision": "day",
+      "by": "dev",
+      "text": "A new gateway event, `GUILD_AUDIT_LOG_ENTRY_CREATE`, lets bots react to moderation actions as they happen."
+    },
+    {
+      "date": "2023-02-16",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Users spot an unreleased \"burst reactions\" feature. It later ships as Super Reactions."
+    },
+    {
+      "date": "2023-02-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Starting a message with **@silent** now sends it without push or desktop notifications."
+    },
+    {
+      "date": "2023-02-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds **AV1** streaming, so RTX 40 series owners can stream in 4K at 8 Mbps."
+    },
+    {
+      "date": "2023-03-06",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord engineering explains its move to ScyllaDB, which now stores trillions of messages."
+    },
+    {
+      "date": "2023-03-09",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord starts testing an AI-powered **Clyde** chatbot, plus AI conversation summaries."
+    },
+    {
+      "date": "2023-03-29",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Vesktop** repository is created, a custom desktop client with Vencord built in."
+    },
+    {
+      "date": "2023-04-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Nitro adds **Super Reactions**, the **Soundboard** and colour themes."
+    },
+    {
+      "date": "2023-04-07",
+      "precision": "day",
+      "by": "drama",
+      "text": "The New York Times reports on leaked classified U.S. documents. The trail leads back to a small Discord server."
+    },
+    {
+      "date": "2023-04-13",
+      "precision": "day",
+      "by": "drama",
+      "text": "The FBI arrests a member of the Air National Guard over the document leak."
+    },
+    {
+      "date": "2023-05-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces the end of #0000 discriminators. Everyone moves to unique lowercase usernames plus display names."
+    },
+    {
+      "date": "2023-05-04",
+      "precision": "day",
+      "by": "community",
+      "text": "May the 4th: in the \"Find the Force\" Quest, players screen share Fortnite to a friend to earn an in-game Wrap."
+    },
+    {
+      "date": "2023-05-15",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord's 8th birthday brings free Activities, birthday avatar decorations and a month of Nitro perks for everyone."
+    },
+    {
+      "date": "2023-06-21",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Media Channels** launch, and Discord tests a Server Shop for creators."
+    },
+    {
+      "date": "2023-06-22",
+      "precision": "day",
+      "by": "discord",
+      "text": "Every **Activity** becomes free for all users, after they were opened up for Discord's 8th birthday."
+    },
+    {
+      "date": "2023-06-29",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord creates `discord-api-spec`, an OpenAPI description of its HTTP API."
+    },
+    {
+      "date": "2023-07-05",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Remix** launches for turning images in chat into memes."
+    },
+    {
+      "date": "2023-07-11",
+      "precision": "day",
+      "by": "drama",
+      "text": "**Family Center** launches. Parents can see who their teen talks to without seeing the messages."
+    },
+    {
+      "date": "2023-08-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord cuts 4% of its staff, about 40 people, in a reorganisation."
+    },
+    {
+      "date": "2023-08-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord releases an **Embed Debugger** that shows how a link's metadata will render in chat."
+    },
+    {
+      "date": "2023-08-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord says it is experimenting with end-to-end encryption for voice and video."
+    },
+    {
+      "date": "2023-09-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Xbox players can stream their games straight to Discord voice channels."
+    },
+    {
+      "date": "2023-09-18",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Moonlight** client mod repository is created."
+    },
+    {
+      "date": "2023-09-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "Premium App Subscriptions open to developers in the US, so apps can charge inside Discord."
+    },
+    {
+      "date": "2023-10-12",
+      "precision": "day",
+      "by": "discord",
+      "text": "Avatar Decorations return and Profile Effects debut, sold in the new **Shop**."
+    },
+    {
+      "date": "2023-10-19",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces **Teen Safety Assist**, the pure-black **Midnight** theme, Clips in Nitro early access, and voice messages."
+    },
+    {
+      "date": "2023-10-25",
+      "precision": "day",
+      "by": "dev",
+      "text": "\"Maxjourney\": Discord engineering explains how one server, Midjourney's, passed a million users online at once."
+    },
+    {
+      "date": "2023-11-06",
+      "precision": "day",
+      "by": "drama",
+      "text": "An authentication outage locks many users out. Discord later publishes a postmortem."
+    },
+    {
+      "date": "2023-11-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "The Shop opens to all users on desktop and web."
+    },
+    {
+      "date": "2023-12-01",
+      "precision": "day",
+      "by": "discord",
+      "text": "The Clyde AI chatbot is shut down after about eight months in testing. Discord gives no reason."
+    },
+    {
+      "date": "2023-12-05",
+      "precision": "day",
+      "by": "discord",
+      "text": "A **redesigned mobile app** rolls out with tabs for Servers, Messages, Notifications and You, plus Midnight mode. Many users push back."
+    },
+    {
+      "date": "2023-12-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Community servers can sell subscriptions, files and roles in a **Server Shop**."
+    },
+    {
+      "date": "2024-01-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord lays off 17% of its employees, about 170 people."
+    },
+    {
+      "date": "2024-01-31",
+      "precision": "day",
+      "by": "drama",
+      "text": "Jason Citron testifies with other tech CEOs at a U.S. Senate Judiciary hearing on child safety online."
+    },
+    {
+      "date": "2024-02-06",
+      "precision": "day",
+      "by": "mods",
+      "text": "Vendetta posts its archival notice and the mobile mod is discontinued."
+    },
+    {
+      "date": "2024-02-07",
+      "precision": "day",
+      "by": "mods",
+      "text": "A day later the **Revenge** fork of Vendetta starts."
+    },
+    {
+      "date": "2024-02-08",
+      "precision": "day",
+      "by": "mods",
+      "text": "**Bunny** (first called Pyoncord), another Vendetta successor, gets its repository."
+    },
+    {
+      "date": "2024-02-16",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord explains how it changed its safety systems for the EU's Digital Services Act."
+    },
+    {
+      "date": "2024-03-07",
+      "precision": "day",
+      "by": "discord",
+      "text": "After a year of tests, Discord opens **Quests** to more games and opens the Shop to game developers."
+    },
+    {
+      "date": "2024-03-13",
+      "precision": "day",
+      "by": "drama",
+      "text": "Wired reports on 764, a predatory network that targeted minors across several platforms, Discord among them."
+    },
+    {
+      "date": "2024-03-18",
+      "precision": "day",
+      "by": "dev",
+      "text": "Developer preview of the **Embedded App SDK** for building Activities, along with a preview of user-installable apps."
+    },
+    {
+      "date": "2024-04-01",
+      "precision": "day",
+      "by": "community",
+      "text": "April Fools: desktop users can open \"100% Real\" digital **Loot Boxes**."
+    },
+    {
+      "date": "2024-04-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Native **Polls** roll out to everyone, with up to 10 answers each."
+    },
+    {
+      "date": "2024-04-02",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord's April Fools' video gets more views in half a day than the GTA 6 trailer. IGN reports the count likely came from the video looping inside the app."
+    },
+    {
+      "date": "2024-04-17",
+      "precision": "day",
+      "by": "drama",
+      "text": "404 Media reports on Spy Pet, a site that scraped public servers and sold access to users' messages."
+    },
+    {
+      "date": "2024-04-17",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Equicord** repository is created, a Vencord fork with extra plugins."
+    },
+    {
+      "date": "2024-04-24",
+      "precision": "day",
+      "by": "dev",
+      "text": "Premium apps can sell one-time purchases through an app store."
+    },
+    {
+      "date": "2024-04-26",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord bans accounts linked to Spy Pet and says it is considering legal action."
+    },
+    {
+      "date": "2024-05-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "Activities can be played in server **text channels** without joining voice, launched from a new Shapes button on mobile."
+    },
+    {
+      "date": "2024-05-29",
+      "precision": "day",
+      "by": "discord",
+      "text": "\"Discord's Next Chapter\": Citron refocuses the company on gaming and promises a faster app with a new look."
+    },
+    {
+      "date": "2024-05-31",
+      "precision": "day",
+      "by": "dev",
+      "text": "AutoMod gets a **member profile** rule and a new action that quarantines members whose profiles break it."
+    },
+    {
+      "date": "2024-06-11",
+      "precision": "day",
+      "by": "community",
+      "text": "**Rythm**, shut down in 2021, returns to Discord with an optional subscription that shares profits with labels and publishers."
+    },
+    {
+      "date": "2024-06-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "PS5 owners can join Discord voice calls directly from the console."
+    },
+    {
+      "date": "2024-06-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Nitro members can give up to three friends a free two-week **Nitro** pass."
+    },
+    {
+      "date": "2024-06-27",
+      "precision": "day",
+      "by": "dev",
+      "text": "**User-installed apps** become generally available, so you can use an app's commands anywhere."
+    },
+    {
+      "date": "2024-07-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Message forwarding** starts rolling out."
+    },
+    {
+      "date": "2024-07-18",
+      "precision": "day",
+      "by": "dev",
+      "text": "Apps can upload their own **application emoji** and use them anywhere on Discord."
+    },
+    {
+      "date": "2024-07-26",
+      "precision": "day",
+      "by": "discord",
+      "text": "Desktop **profiles** are redesigned, with custom status shown as a thought bubble above the avatar."
+    },
+    {
+      "date": "2024-07-31",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord comes to Xbox consoles, so players can see and join servers and DMs from the console."
+    },
+    {
+      "date": "2024-08-05",
+      "precision": "day",
+      "by": "dev",
+      "text": "Voice states can now be read over the HTTP API."
+    },
+    {
+      "date": "2024-08-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord deprecates the old `xsalsa20_poly1305` voice encryption modes, to be shut off on November 18."
+    },
+    {
+      "date": "2024-08-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "Apps with Activities get **Entry Point commands** and can launch an Activity in response to an interaction."
+    },
+    {
+      "date": "2024-08-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "An **Amazon Music** Listening Party Activity lets friends listen to music and podcasts together in calls."
+    },
+    {
+      "date": "2024-08-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "Xbox players can now call Discord friends directly and watch Discord streams on their console."
+    },
+    {
+      "date": "2024-09-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "An FTC staff report on the data practices of major social media and streaming services includes Discord."
+    },
+    {
+      "date": "2024-09-17",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord introduces **DAVE**, its end-to-end encryption protocol for audio and video calls."
+    },
+    {
+      "date": "2024-09-20",
+      "precision": "day",
+      "by": "dev",
+      "text": "A **Soundboard API** opens to developers."
+    },
+    {
+      "date": "2024-09-24",
+      "precision": "day",
+      "by": "discord",
+      "text": "Apps and Activities can now be used anywhere on Discord, including DMs."
+    },
+    {
+      "date": "2024-09-26",
+      "precision": "day",
+      "by": "dev",
+      "text": "Activities built with the Embedded App SDK become generally available."
+    },
+    {
+      "date": "2024-10-08",
+      "precision": "day",
+      "by": "drama",
+      "text": "Russia blocks Discord."
+    },
+    {
+      "date": "2024-10-09",
+      "precision": "day",
+      "by": "drama",
+      "text": "A Turkish court ruling blocks Discord in Turkey."
+    },
+    {
+      "date": "2024-10-25",
+      "precision": "day",
+      "by": "dev",
+      "text": "Apps can subscribe to outgoing **webhook events** over HTTP instead of keeping a gateway connection."
+    },
+    {
+      "date": "2024-11-18",
+      "precision": "day",
+      "by": "community",
+      "text": "An **Arcane** Shop collection with Jinx, Vi and Ekko decorations arrives for the show's final season."
+    },
+    {
+      "date": "2024-11-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "**TikTok** videos shared in chat now play directly inside Discord on desktop."
+    },
+    {
+      "date": "2024-12-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "Premium apps can offer **multiple subscription tiers** of the same type."
+    },
+    {
+      "date": "2024-12-16",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord changes the default file upload limit."
+    },
+    {
+      "date": "2025-01-30",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord** v1.12.0 adds a built-in Addon Store and a slash command API for plugins."
+    },
+    {
+      "date": "2025-02-03",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord engineering rewrites its **Media Proxy** from Go to Rust, cutting upload latency by about 22%."
+    },
+    {
+      "date": "2025-02-03",
+      "precision": "day",
+      "by": "discord",
+      "text": "**AVIF** images are now supported on every platform."
+    },
+    {
+      "date": "2025-02-09",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Enmity** repository for the iOS client mod is archived and becomes read-only."
+    },
+    {
+      "date": "2025-02-10",
+      "precision": "day",
+      "by": "discord",
+      "text": "For Safer Internet Day, Discord adds **Ignore**, a quiet way to hide someone's messages and profile without them knowing."
+    },
+    {
+      "date": "2025-03-17",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord announces the **Social SDK**, which brings friends lists, chat and lobbies into games on any platform."
+    },
+    {
+      "date": "2025-03-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Quests come to mobile, Discord's first mobile ad format."
+    },
+    {
+      "date": "2025-03-25",
+      "precision": "day",
+      "by": "discord",
+      "text": "A desktop **visual refresh** adds free Ash and Onyx themes, three UI density options and a rebuilt game overlay."
+    },
+    {
+      "date": "2025-04-01",
+      "precision": "day",
+      "by": "community",
+      "text": "April Fools: Discord announces Big Wump Games and its \"AAAA\" game **The Last Meadow**."
+    },
+    {
+      "date": "2025-04-17",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord starts testing age checks by face scan or ID for some users in the UK and Australia."
+    },
+    {
+      "date": "2025-04-17",
+      "precision": "day",
+      "by": "drama",
+      "text": "New Jersey's attorney general sues Discord over its child safety features."
+    },
+    {
+      "date": "2025-04-22",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Components V2** launch, letting apps build messages from containers, sections, galleries and text blocks."
+    },
+    {
+      "date": "2025-04-22",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Nameplates** arrive in the Shop as a new profile cosmetic."
+    },
+    {
+      "date": "2025-04-23",
+      "precision": "day",
+      "by": "discord",
+      "text": "Former Activision Blizzard and King executive **Humam Sakhnini** is named CEO. Jason Citron stays on the board."
+    },
+    {
+      "date": "2025-05-13",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord turns ten and says it has more than 200 million monthly users."
+    },
+    {
+      "date": "2025-05-17",
+      "precision": "day",
+      "by": "mods",
+      "text": "**Bunny** posts its archival notice, weeks after halting development of the mobile mod."
+    },
+    {
+      "date": "2025-05-28",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Orbs**, a new reward earned from Quests and spent in the Shop, start rolling out to a small group of users."
+    },
+    {
+      "date": "2025-06-12",
+      "precision": "day",
+      "by": "drama",
+      "text": "A Google Cloud outage takes down large parts of the internet, and Discord is disrupted with it."
+    },
+    {
+      "date": "2025-06-16",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Server Tags** and gradient Enhanced Role Styles become perks that servers can buy with Boosts."
+    },
+    {
+      "date": "2025-06-25",
+      "precision": "day",
+      "by": "dev",
+      "text": "New paginated **pin** endpoints arrive for channels with many pinned messages, and the old pin routes are deprecated."
+    },
+    {
+      "date": "2025-06-30",
+      "precision": "day",
+      "by": "community",
+      "text": "Typing `/wordle` starts the New York Times **Wordle** as an Activity inside Discord."
+    },
+    {
+      "date": "2025-07-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "Age verification becomes mandatory for UK users under the Online Safety Act."
+    },
+    {
+      "date": "2025-07-14",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Orbs** launch globally, earned from Quests and spent on Shop items and Nitro credit."
+    },
+    {
+      "date": "2025-07-21",
+      "precision": "day",
+      "by": "dev",
+      "text": "ROOST announces Coop and Osprey, free open-source trust and safety tools Discord helped build."
+    },
+    {
+      "date": "2025-07-28",
+      "precision": "day",
+      "by": "dev",
+      "text": "Apps can no longer create servers. The endpoints are removed from the docs after a deprecation in April."
+    },
+    {
+      "date": "2025-08-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "Social SDK chat and voice features for games become generally available."
+    },
+    {
+      "date": "2025-08-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "Requesting all members of a server over the gateway is limited to once per server every 30 seconds per bot."
+    },
+    {
+      "date": "2025-08-20",
+      "precision": "day",
+      "by": "dev",
+      "text": "Pinning messages gets its own **PIN_MESSAGES** permission, split out of Manage Messages."
+    },
+    {
+      "date": "2025-08-25",
+      "precision": "day",
+      "by": "dev",
+      "text": "Modals get a new **Label** component and support for select menus."
+    },
+    {
+      "date": "2025-09-02",
+      "precision": "day",
+      "by": "dev",
+      "text": "DAVE comes to browsers, consoles and the Social SDK. Clients without it will lose calls after March 1, 2026."
+    },
+    {
+      "date": "2025-09-09",
+      "precision": "day",
+      "by": "community",
+      "text": "In Nepal, Gen Z protesters use a Discord server to organise and debate during the country's social media ban."
+    },
+    {
+      "date": "2025-09-16",
+      "precision": "day",
+      "by": "drama",
+      "text": "After Charlie Kirk is killed, Discord says it suspended an account linked to the suspect and is cooperating with the FBI."
+    },
+    {
+      "date": "2025-09-28",
+      "precision": "day",
+      "by": "community",
+      "text": "Gen Z protests in Morocco, organised largely on Discord, become some of the country's largest in years."
+    },
+    {
+      "date": "2025-10-02",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord launches a new Quest ad format and partners with AppsFlyer and Gamesight for ad measurement."
+    },
+    {
+      "date": "2025-10-03",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord discloses a breach at a third-party customer service vendor. It later says ID photos of about 70,000 users, sent for age appeals, may have been exposed."
+    },
+    {
+      "date": "2025-10-15",
+      "precision": "day",
+      "by": "dev",
+      "text": "Modals can now include a **File Upload** component for up to 10 files."
+    },
+    {
+      "date": "2025-11-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Emoji uploads no longer need resizing first. Images can be cropped on upload and added straight from the emoji picker."
+    },
+    {
+      "date": "2025-11-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Nameplates** can now be set differently for each server."
+    },
+    {
+      "date": "2025-11-20",
+      "precision": "day",
+      "by": "dev",
+      "text": "New **Create Expressions** and **Create Events** permissions become available to bots."
+    },
+    {
+      "date": "2025-11-24",
+      "precision": "day",
+      "by": "dev",
+      "text": "A **BYPASS_SLOWMODE** permission is split out, with the permission changes taking full effect in February 2026."
+    },
+    {
+      "date": "2025-11-27",
+      "precision": "day",
+      "by": "mods",
+      "text": "**BetterDiscord** v1.13 moves to Bun and TypeScript and adds a canary release channel."
+    },
+    {
+      "date": "2025-12-01",
+      "precision": "month",
+      "by": "discord",
+      "text": "Discord admits its Windows app can use too much memory and tests restarting it when it passes 4 GB while the user is idle."
+    },
+    {
+      "date": "2025-12-02",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord adds a commerce experience so game studios can sell in-game items inside their servers."
+    },
+    {
+      "date": "2025-12-04",
+      "precision": "day",
+      "by": "community",
+      "text": "**Checkpoint 2025**, a private year-in-review with a matching avatar decoration, rolls out."
+    },
+    {
+      "date": "2025-12-09",
+      "precision": "day",
+      "by": "drama",
+      "text": "As Australia's under-16 social media law takes effect, Discord makes teen settings the default for Australian users."
+    },
+    {
+      "date": "2026-01-06",
+      "precision": "day",
+      "by": "discord",
+      "text": "Bloomberg reports that Discord has filed confidentially for a U.S. IPO."
+    },
+    {
+      "date": "2026-01-13",
+      "precision": "day",
+      "by": "dev",
+      "text": "New invite endpoints let invites grant roles and limit who can accept them."
+    },
+    {
+      "date": "2026-02-09",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord announces a teen-default experience worldwide. Full access would need age assurance, and the plan meets heavy user backlash."
+    },
+    {
+      "date": "2026-02-19",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord open-sources **Osprey**, its safety rules engine, with ROOST."
+    },
+    {
+      "date": "2026-02-24",
+      "precision": "day",
+      "by": "drama",
+      "text": "CTO Stanislav Vishnevskiy says Discord got the rollout wrong. Global age assurance is delayed to the second half of 2026."
+    },
+    {
+      "date": "2026-03-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "Game developers can claim their game's profile and verify their server as \"Discord Official\"."
+    },
+    {
+      "date": "2026-03-19",
+      "precision": "day",
+      "by": "dev",
+      "text": "Bots get a **Search Guild Messages** endpoint, which needs the message content intent."
+    },
+    {
+      "date": "2026-03-24",
+      "precision": "day",
+      "by": "discord",
+      "text": "The desktop app gets **Back and Forward** buttons, and screen shares can now be zoomed and panned."
+    },
+    {
+      "date": "2026-03-25",
+      "precision": "day",
+      "by": "drama",
+      "text": "A configuration change takes down about 17% of session servers, and voice calls fail for hours."
+    },
+    {
+      "date": "2026-04-01",
+      "precision": "day",
+      "by": "community",
+      "text": "April Fools: **Last Meadow Online**, a multiplayer sequel to The Last Meadow, is playable inside Discord for a week."
+    },
+    {
+      "date": "2026-04-14",
+      "precision": "day",
+      "by": "dev",
+      "text": "Apps must now be able to read a message's content before they can forward it."
+    },
+    {
+      "date": "2026-05-05",
+      "precision": "day",
+      "by": "drama",
+      "text": "Nevada's attorney general sues Discord over child safety."
+    },
+    {
+      "date": "2026-05-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Nitro Rewards** launches, and Nitro now includes an Xbox Game Pass tier plus monthly Orbs."
+    },
+    {
+      "date": "2026-05-13",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord turns 11 and releases a set of birthday emoji and wallpapers."
+    },
+    {
+      "date": "2026-05-18",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord says every voice and video call except Stage channels has been end-to-end encrypted by default since early March."
+    },
+    {
+      "date": "2026-05-22",
+      "precision": "day",
+      "by": "drama",
+      "text": "Texas's attorney general sues Discord over child safety."
+    },
+    {
+      "date": "2026-06-08",
+      "precision": "day",
+      "by": "discord",
+      "text": "The **You Bar** starts rolling out, a new mobile navigation meant to bring desktop and mobile closer together."
+    },
+    {
+      "date": "2026-06-10",
+      "precision": "day",
+      "by": "dev",
+      "text": "Discord tightens the requirements for apps to access server data and privileged intents."
+    },
+    {
+      "date": "2026-06-22",
+      "precision": "day",
+      "by": "drama",
+      "text": "Arkansas's attorney general announces a lawsuit against Roblox and Discord over child safety."
+    },
+    {
+      "date": "2026-06-25",
+      "precision": "day",
+      "by": "discord",
+      "text": "DMs and channels can now be **pinned** to the top of their lists."
+    },
+    {
+      "date": "2026-06-30",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord launches on the Meta Horizon store, bringing servers, DMs and calls to Quest headsets."
+    },
+    {
+      "date": "2026-07-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "A Texas judge signs an agreed injunction. Discord must bring its UK-style age checks and teen safety defaults to Texas within 90 days."
+    },
+    {
+      "date": "2026-07-07",
+      "precision": "day",
+      "by": "dev",
+      "text": "Riot Games connections move to the Social SDK and stop being returned by the user connections endpoint."
+    },
+    {
+      "date": "2026-07-22",
+      "precision": "day",
+      "by": "community",
+      "text": "Discord runs its first real-world Quest event, for Sony's **Resident Evil** film, in San Diego."
+    },
+    {
+      "date": "2026-07-29",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Profile Frames** arrive, decorative borders for profiles."
+    },
+    {
+      "date": "2026-08-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Private profiles** arrive: users can limit their profile to everyone, smaller servers only, or friends only."
+    },
+    {
+      "date": "2026-08-12",
+      "precision": "day",
+      "by": "drama",
+      "text": "Brazil's data protection authority orders Discord to suspend livestreaming over child safety. On August 17 Discord switches off screen sharing and video calls in Brazil."
+    },
+    {
+      "date": "2026-08-12",
+      "precision": "day",
+      "by": "dev",
+      "text": "**Channel obfuscation**: users and bots stop getting details of channels they cannot view. It becomes mandatory for bots on November 16."
+    },
+    {
+      "date": "2026-08-13",
+      "precision": "day",
+      "by": "discord",
+      "text": "The free **upload limit** doubles from 10 MB to 20 MB."
+    },
+    {
+      "date": "2026-08-20",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces **Play Quest+**, a Quest format that rewards in-game actions like finishing a match."
+    },
+    {
+      "date": "2026-08-26",
+      "precision": "day",
+      "by": "drama",
+      "text": "Brazil's government files a federal lawsuit against Discord over child protection."
+    },
+    {
+      "date": "2026-09-22",
+      "precision": "day",
+      "by": "drama",
+      "text": "Discord's new age assurance estimates age groups from account signals. It says more than 90% of users will not be asked to confirm their age."
+    },
+    {
+      "date": "2026-09-24",
+      "precision": "day",
+      "by": "drama",
+      "text": "The Philippines restricts access to Discord. The ban is lifted the same day."
+    },
+    {
+      "date": "2026-09-25",
+      "precision": "day",
+      "by": "community",
+      "text": "Protesting the age checks, users on X flood Discord's replies with increasingly grim art of the mascot Wumpus."
+    },
+    {
+      "date": "2026-09-29",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord opens advertising to brands of all sizes with Ads Manager and Video Quests."
+    },
+    {
+      "date": "2026-10-01",
+      "precision": "month",
+      "by": "drama",
+      "text": "Florida's attorney general sues Discord over child safety."
+    },
+    {
+      "date": "2026-10-06",
+      "precision": "day",
+      "by": "datamining",
+      "text": "Dataminers spot GTA VI references in a Canary build. A day later Discord strips them from the code."
+    },
+    {
+      "date": "2026-10-07",
+      "precision": "day",
+      "by": "drama",
+      "text": "Attackers steal millions of Discord IDs and email addresses from Double Counter, a third-party verification bot."
+    },
+    {
+      "date": "2026-10-27",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces that discussions in Discoverable Servers will become findable through web search, with opt-out controls for admins and members."
+    },
+    {
+      "date": "2026-11-01",
+      "precision": "month",
+      "by": "datamining",
+      "text": "An early build of a Discord client rewritten in Rust surfaces, using about 290 MB of RAM."
+    },
+    {
+      "date": "2026-11-11",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord opens a Lisbon office, its first engineering hub in Europe."
+    },
+    {
+      "date": "2026-11-12",
+      "precision": "day",
+      "by": "discord",
+      "text": "A year of Linux upgrades: a new updater, faster screen sharing, Wayland support and Steam Deck fixes."
+    },
+    {
+      "date": "2026-11-16",
+      "precision": "day",
+      "by": "community",
+      "text": "A Vice City theme for Discord arrives ahead of GTA VI."
+    },
+    {
+      "date": "2026-11-23",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Auto Clips** launch: Discord saves your gameplay highlights automatically."
+    },
+    {
+      "date": "2026-12-03",
+      "precision": "day",
+      "by": "drama",
+      "text": "A Brazilian court allows Discord to restart livestreams for users 18 and over."
+    },
+    {
+      "date": "2026-12-08",
+      "precision": "day",
+      "by": "community",
+      "text": "**Checkpoint 2026** recaps your year and lets you build a character to share until January 15."
+    },
+    {
+      "date": "2026-12-09",
+      "precision": "day",
+      "by": "discord",
+      "text": "Discord announces **Multi-Quests**, linked Quest campaigns that debut with The Game Awards."
+    },
+    {
+      "date": "2026-12-10",
+      "precision": "day",
+      "by": "discord",
+      "text": "**Discord Phoenix**, the Rust rewrite of the desktop and mobile clients, opens to Nitro Early Access."
+    },
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "by": "dev",
+      "text": "New message components for apps: overflow menus, collapsibles, colour pickers and thumbnail sizes."
+    },
+    {
+      "date": "2026-12-17",
+      "precision": "day",
+      "by": "mods",
+      "text": "The **Replugged** repository, Powercord's successor, is archived by its owner."
+    }
+  ]
+}

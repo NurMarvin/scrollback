@@ -1,0 +1,2344 @@
+{
+  "pack": "History & drama",
+  "prompts": [
+    {
+      "id": "controversies",
+      "prompt": "Name a Discord controversy: a change, blunder or ruling that brought backlash or bad press",
+      "hint": "Unpopular makeovers, paywalls, rule and privacy changes, dropped ideas, regulator findings, PR missteps",
+      "answers": [
+        {
+          "name": "Username change",
+          "aliases": [
+            "unique usernames",
+            "discriminator removal",
+            "removing discriminators",
+            "new usernames",
+            "tags removed"
+          ],
+          "tier": 1,
+          "fact": "In May 2023, Discord said everyone must drop their #0000 tag for a unique username. A feedback post against it drew about 13k upvotes."
+        },
+        {
+          "name": "Age verification",
+          "aliases": [
+            "age checks",
+            "face scan",
+            "id verification",
+            "teen by default",
+            "age verification backlash",
+            "age assurance",
+            "global age verification",
+            "face scans",
+            "id checks"
+          ],
+          "tier": 1,
+          "fact": "Mandatory in the UK from July 2025. A global rollout announced in February 2026 was delayed after backlash."
+        },
+        {
+          "name": "Sponsored Quests ads",
+          "aliases": [
+            "quests",
+            "ads",
+            "sponsored quests",
+            "quest ads",
+            "advertising",
+            "adverts",
+            "video quests"
+          ],
+          "tier": 1,
+          "fact": "Sponsored Quests began reaching users in April 2024, bringing ads to Discord, and gamers were already planning to block them."
+        },
+        {
+          "name": "Upload limit cut",
+          "aliases": ["upload limit", "10mb limit", "file size limit", "10mb"],
+          "tier": 2,
+          "fact": "In September 2024, free uploads dropped from 25MB to 10MB. Discord raised the limit to 20MB in August 2026."
+        },
+        {
+          "name": "Mobile app redesign",
+          "aliases": [
+            "mobile redesign",
+            "new mobile layout",
+            "mobile layout",
+            "mobile ui",
+            "mobile update",
+            "2023 mobile update",
+            "new mobile app"
+          ],
+          "tier": 2,
+          "fact": "A new mobile layout rolled out on December 5, 2023 with no way to switch back, and users called on Discord to undo it."
+        },
+        {
+          "name": "2021 logo and rebrand",
+          "aliases": ["logo change", "rebrand", "new logo", "imagine a place", "blurple change"],
+          "tier": 2,
+          "fact": "The May 2021 sixth-birthday rebrand changed the logo, the blurple shade and the slogan, and users pushed back."
+        },
+        {
+          "name": "NFT and crypto tease",
+          "aliases": [
+            "nft",
+            "nfts",
+            "crypto",
+            "web3",
+            "nft integration",
+            "probably nothing",
+            "metamask"
+          ],
+          "tier": 2,
+          "fact": "In November 2021, Citron teased MetaMask and WalletConnect support. After backlash he said there were no plans to ship it."
+        },
+        {
+          "name": "Clyde AI chatbot",
+          "aliases": [
+            "clyde ai",
+            "ai clyde",
+            "grandma exploit",
+            "Clyde grandma exploit",
+            "clyde jailbreak",
+            "clyde ai jailbreak"
+          ],
+          "tier": 2,
+          "fact": "An OpenAI-powered bot launched in 2023. Users tricked it into giving napalm instructions, and it shut down on December 1, 2023."
+        },
+        {
+          "name": "Music bot shutdowns",
+          "aliases": ["groovy", "rythm", "music bots", "groovy and rythm"],
+          "tier": 2,
+          "fact": "In 2021, YouTube's owner Google sent cease-and-desist letters that shut down the popular Groovy and Rythm music bots."
+        },
+        {
+          "name": "Desktop visual refresh",
+          "aliases": [
+            "visual refresh",
+            "desktop redesign",
+            "2025 redesign",
+            "ui refresh",
+            "new desktop ui",
+            "march 2025 update",
+            "2025 ui update"
+          ],
+          "tier": 3,
+          "fact": "After the March 25, 2025 desktop refresh, feedback threads called it a downgrade and asked for a legacy UI option."
+        },
+        {
+          "name": "gg sans font",
+          "aliases": ["gg sans", "new font", "font change", "whitney", "ggsans"],
+          "tier": 3,
+          "fact": "Discord's own font replaced the old one from December 1, 2022. Users reported eye strain and asked for a way to switch back."
+        },
+        {
+          "name": "Super Reactions",
+          "aliases": ["super reacts", "super reaction", "burst reactions", "super react"],
+          "tier": 3,
+          "fact": "The 2023 Nitro reactions took the spot of the normal react button, so users fired them by accident and asked for a way to turn them off."
+        },
+        {
+          "name": "Messages on Google",
+          "aliases": [
+            "google indexing",
+            "messages on google",
+            "search engine indexing",
+            "google search"
+          ],
+          "tier": 3,
+          "fact": "Announced late 2026: messages in Discoverable Servers would appear in web search from mid-December, with an opt-out."
+        },
+        {
+          "name": "Loot Boxes April Fools video",
+          "aliases": ["loot boxes", "april fools 2024", "april fools", "viewbot", "loot box video"],
+          "tier": 3,
+          "fact": "In 2024, a bug looped the April Fools trailer in a pop-up, and it briefly passed 1.4B views, beating the GTA 6 trailer record."
+        },
+        {
+          "name": "Persona age-check test",
+          "aliases": ["persona", "peter thiel", "palantir", "persona test", "thiel"],
+          "tier": 4,
+          "fact": "For some UK age checks Discord used Persona, a vendor with Peter Thiel funding. After protests in February 2026 it ended the test."
+        },
+        {
+          "name": "Wumpus massacre",
+          "aliases": ["killing wumpus", "wumpus murder", "murdering wumpus"],
+          "tier": 4,
+          "fact": "In September 2026, users protesting age verification made memes 'ritualistically murdering' the mascot Wumpus."
+        },
+        {
+          "name": "2024 layoffs",
+          "aliases": ["layoffs", "job cuts", "2023 layoffs", "staff cuts"],
+          "tier": 4,
+          "fact": "Laid off 17% of its staff (about 170 people) in January 2024, after a 4% cut in August 2023."
+        },
+        {
+          "name": "iOS NSFW server block",
+          "aliases": [
+            "ios nsfw ban",
+            "nsfw ios block",
+            "apple nsfw ban",
+            "nsfw servers on ios",
+            "ios nsfw"
+          ],
+          "tier": 4,
+          "fact": "In April 2021 Discord blocked every iOS user from NSFW servers to satisfy Apple's rules, then partly walked it back within a week."
+        },
+        {
+          "name": "2023 privacy policy change",
+          "aliases": [
+            "privacy policy",
+            "privacy policy change",
+            "ai privacy policy",
+            "call recording policy",
+            "privacy policy ai"
+          ],
+          "tier": 4,
+          "fact": "In March 2023, as AI features arrived, Discord dropped lines saying it did not store call or stream content. It restored them after complaints."
+        },
+        {
+          "name": "discord.py shutdown",
+          "aliases": ["discord.py", "dpy", "discord py discontinued", "rapptz", "danny"],
+          "tier": 4,
+          "fact": "In August 2021 its maintainer Danny quit, saying Discord's slash command push ended 'grassroots hacking'. The library was revived in 2022."
+        },
+        {
+          "name": "Message content intent",
+          "aliases": [
+            "message content",
+            "privileged intents",
+            "message content privileged intent",
+            "forced slash commands",
+            "slash command mandate"
+          ],
+          "tier": 4,
+          "fact": "Locking message content behind a privileged intent pushed bots towards slash commands, and a petition called the plan bot-killing."
+        },
+        {
+          "name": "Android React Native switch",
+          "aliases": [
+            "react native",
+            "android react native",
+            "react native android",
+            "android rewrite"
+          ],
+          "tier": 5,
+          "fact": "Discord moved its Android app to React Native in 2022. After complaints about speed it rebuilt parts, such as the emoji picker, natively."
+        },
+        {
+          "name": "Windows memory auto-restart",
+          "aliases": [
+            "ram usage",
+            "memory usage",
+            "auto restart",
+            "4gb restart",
+            "resource hog",
+            "memory hog"
+          ],
+          "tier": 5,
+          "fact": "In December 2025 Discord admitted its Windows app can use too much memory and tested restarting it past 4 GB while the user is idle."
+        },
+        {
+          "name": "Your place to talk rebrand",
+          "aliases": [
+            "your place to talk",
+            "2020 rebrand",
+            "dropping gaming",
+            "gaming branding",
+            "moving away from gaming"
+          ],
+          "tier": 5,
+          "fact": "In 2020 Discord ditched its gaming branding for the tagline 'Your place to talk' and toned down the in-app gaming jokes."
+        },
+        {
+          "name": "Partner Program pause",
+          "aliases": [
+            "partner program",
+            "partner applications",
+            "partner program closed",
+            "verified server pause",
+            "partner pause"
+          ],
+          "tier": 4,
+          "fact": "Discord stopped taking Partner and Verified Server applications for nearly a year, and a feedback thread said the closure cost it trust."
+        },
+        {
+          "name": "Inactive account deletion",
+          "aliases": [
+            "inactive accounts",
+            "account deletion",
+            "two year deletion",
+            "2 year inactivity",
+            "inactivity deletion"
+          ],
+          "tier": 5,
+          "fact": "Accounts unused for two years or more may be scheduled for deletion, a rule users have asked Discord to rethink."
+        },
+        {
+          "name": "Arbitration clause",
+          "aliases": [
+            "arbitration",
+            "2018 terms of service",
+            "tos arbitration",
+            "terms of service arbitration",
+            "class action waiver"
+          ],
+          "tier": 5,
+          "fact": "The October 2018 Terms of Service added an arbitration clause and class action waiver. After pushback the opt-out window grew from 30 to 90 days."
+        },
+        {
+          "name": "Cub content rule",
+          "aliases": ["cub porn", "cub content", "cub", "cub ban"],
+          "tier": 5,
+          "fact": "After complaints that staff allowed 'cub' content, Discord banned it in February 2019 and promised regular transparency reports."
+        },
+        {
+          "name": "CNIL fine",
+          "aliases": ["gdpr fine", "cnil", "france fine", "france"],
+          "tier": 5,
+          "fact": "France's privacy regulator fined Discord €800,000 for GDPR violations in November 2022."
+        },
+        {
+          "name": "r/FFXIV partner removal",
+          "aliases": [
+            "ffxiv",
+            "r/ffxiv",
+            "ffxiv partner",
+            "final fantasy xiv server",
+            "ffxiv server"
+          ],
+          "tier": 6,
+          "fact": "In July 2018 the r/FFXIV server lost partner status over one image in an NSFW channel. Discord later admitted the rule was poorly documented."
+        },
+        {
+          "name": "FTC data practices report",
+          "aliases": ["ftc", "ftc report", "federal trade commission", "6b report"],
+          "tier": 6,
+          "fact": "A September 2024 FTC staff report on nine companies, Discord among them, said their data practices exposed users to harm."
+        }
+      ]
+    },
+    {
+      "id": "child-safety",
+      "prompt": "Name a safety tool, law, lawsuit or regulator from Discord's child-safety story",
+      "hint": "Protections for under-18s, companies that check ages, charity partners, places whose officials took Discord to court",
+      "answers": [
+        {
+          "name": "Age verification",
+          "aliases": [
+            "age checks",
+            "age check",
+            "face scan",
+            "facial age estimation",
+            "id check",
+            "id verification",
+            "id scan",
+            "age assurance",
+            "selfie check"
+          ],
+          "tier": 1,
+          "fact": "Discord began testing face scans and ID checks in the UK and Australia in April 2025. Its global rollout started in late September 2026."
+        },
+        {
+          "name": "Age-restricted channels",
+          "aliases": [
+            "nsfw channels",
+            "nsfw",
+            "nsfw channel",
+            "18+ channels",
+            "age restricted",
+            "age-restricted channel",
+            "nsfw gate"
+          ],
+          "tier": 1,
+          "fact": "Adult content has to sit in channels labeled age-restricted, and users under 18 may not open sexually explicit content."
+        },
+        {
+          "name": "Minimum age of 13",
+          "aliases": [
+            "13+",
+            "13",
+            "age 13",
+            "minimum age",
+            "13 year old rule",
+            "under 13 ban",
+            "age gate",
+            "date of birth"
+          ],
+          "tier": 1,
+          "fact": "Users must be at least 13, or older where local law says so. Accounts reported as younger are deleted and need an ID to appeal."
+        },
+        {
+          "name": "Family Center",
+          "aliases": [
+            "family centre",
+            "parental controls",
+            "parent dashboard",
+            "parental oversight"
+          ],
+          "tier": 2,
+          "fact": "Launched in July 2023. Parents can see who their teen talks to, but not what the messages say."
+        },
+        {
+          "name": "Teen-by-default settings",
+          "aliases": [
+            "teen by default",
+            "teen defaults",
+            "teen default",
+            "teen mode",
+            "teen settings"
+          ],
+          "tier": 2,
+          "fact": "Announced for every country in February 2026: accounts get teen settings unless age assurance shows an adult."
+        },
+        {
+          "name": "UK Online Safety Act",
+          "aliases": [
+            "online safety act",
+            "osa",
+            "uk",
+            "united kingdom",
+            "britain",
+            "uk age checks",
+            "uk law"
+          ],
+          "tier": 2,
+          "fact": "Under this law, age verification became mandatory for Discord's British users in July 2025."
+        },
+        {
+          "name": "AutoMod",
+          "aliases": ["auto mod", "automoderator", "auto moderation", "automod filter"],
+          "tier": 2,
+          "fact": "A tool that lets community moderators filter unwanted messages automatically."
+        },
+        {
+          "name": "Teen Safety Assist",
+          "aliases": ["teen safety", "safety assist"],
+          "tier": 3,
+          "fact": "Announced on October 24, 2023: protections that are on by default for teens, starting with safety alerts and sensitive content filters."
+        },
+        {
+          "name": "Sensitive content filters",
+          "aliases": [
+            "sensitive content filter",
+            "content filter",
+            "blur filter",
+            "sensitive media filter",
+            "image blur"
+          ],
+          "tier": 3,
+          "fact": "They blur media that may be sensitive in a teen's DMs, group DMs and servers, adding a step before it can be viewed."
+        },
+        {
+          "name": "Message Requests",
+          "aliases": ["message request", "dm requests", "message requests inbox", "dm request"],
+          "tier": 3,
+          "fact": "DMs from new contacts go to a separate inbox and need approval before that person can message again."
+        },
+        {
+          "name": "Ignore",
+          "aliases": ["ignore user", "ignore button", "ignoring"],
+          "tier": 3,
+          "fact": "Added for Safer Internet Day 2025: a quiet way to hide someone's messages and profile without them knowing."
+        },
+        {
+          "name": "k-ID",
+          "aliases": ["kid", "k id", "kid age check"],
+          "tier": 3,
+          "fact": "Discord's main age-assurance vendor. It runs the facial age estimation, the ID scan with selfie and the credit card check."
+        },
+        {
+          "name": "NCMEC reports",
+          "aliases": [
+            "ncmec",
+            "national center for missing and exploited children",
+            "national center for missing & exploited children",
+            "csam reports"
+          ],
+          "tier": 3,
+          "fact": "Child abuse imagery that Discord finds is reported to the US National Center for Missing & Exploited Children."
+        },
+        {
+          "name": "Australia's under-16 law",
+          "aliases": [
+            "australia",
+            "australian social media ban",
+            "under 16 ban",
+            "under-16 social media ban",
+            "social media minimum age"
+          ],
+          "tier": 3,
+          "fact": "As the law took effect in December 2025, Discord made teen settings the default for Australian users."
+        },
+        {
+          "name": "New Jersey lawsuit",
+          "aliases": ["new jersey", "nj", "nj lawsuit", "new jersey attorney general"],
+          "tier": 3,
+          "fact": "In April 2025 New Jersey's attorney general became the first to sue Discord over its child safety features."
+        },
+        {
+          "name": "Senate Judiciary hearing",
+          "aliases": [
+            "senate hearing",
+            "senate",
+            "congress hearing",
+            "big tech hearing",
+            "citron testimony",
+            "jason citron testimony",
+            "us senate"
+          ],
+          "tier": 3,
+          "fact": "On January 31, 2024, Jason Citron testified beside other tech CEOs at a US Senate hearing on child sexual exploitation online."
+        },
+        {
+          "name": "Brazil livestream suspension",
+          "aliases": [
+            "brazil",
+            "brasil",
+            "brazil lawsuit",
+            "brazil block",
+            "brazil ban",
+            "anpd",
+            "brazil livestream ban",
+            "brazil data protection authority"
+          ],
+          "tier": 3,
+          "fact": "A regulator ordered Discord livestreams suspended on August 12, 2026. A court allowed them again for adults in December 2026."
+        },
+        {
+          "name": "Texas lawsuit",
+          "aliases": ["texas", "ken paxton", "paxton", "scope act", "texas injunction"],
+          "tier": 4,
+          "fact": "Texas sued in May 2026. In July a judge signed an agreed injunction giving Discord 90 days to bring UK-style age checks to the state."
+        },
+        {
+          "name": "Age inference model",
+          "aliases": [
+            "age inference",
+            "age estimation model",
+            "behavioral age estimation",
+            "age prediction",
+            "account signals"
+          ],
+          "tier": 4,
+          "fact": "Since September 2026 a model estimates age groups from account signals. Discord says over 90% of users will never be asked to confirm their age."
+        },
+        {
+          "name": "Warning System",
+          "aliases": ["account standing", "warnings", "in-app warnings"],
+          "tier": 4,
+          "fact": "Since October 2023 it tells users about rule violations with an in-app message and an Account Standing tab in settings."
+        },
+        {
+          "name": "Safety alerts",
+          "aliases": [
+            "safety alert",
+            "safety alerts on senders",
+            "dm safety alert",
+            "sender alerts",
+            "alerts"
+          ],
+          "tier": 4,
+          "fact": "When a teen gets a first DM from someone, an alert asks them to think twice and offers to block the sender."
+        },
+        {
+          "name": "PhotoDNA",
+          "aliases": ["photo dna", "image hashing", "hash matching"],
+          "tier": 4,
+          "fact": "Discord scans uploaded images with PhotoDNA to detect child sexual abuse material."
+        },
+        {
+          "name": "Teen dating server ban",
+          "aliases": ["teen dating", "teen dating servers", "dating servers", "ai csam ban"],
+          "tier": 4,
+          "fact": "In July 2023, after an NBC News investigation, Discord banned teen dating servers and AI-generated child abuse imagery."
+        },
+        {
+          "name": "Transparency reports",
+          "aliases": ["transparency report", "safety transparency report", "transparency hub"],
+          "tier": 4,
+          "fact": "Promised in February 2019, after the complaints about 'cub' content, to communicate better with users."
+        },
+        {
+          "name": "Roblox and Discord grooming lawsuits",
+          "aliases": [
+            "roblox lawsuits",
+            "roblox",
+            "grooming lawsuits",
+            "private lawsuits",
+            "victim lawsuits"
+          ],
+          "tier": 4,
+          "fact": "At least 180 lawsuits come from people who say adults groomed them on Roblox and Discord."
+        },
+        {
+          "name": "Nevada lawsuit",
+          "aliases": ["nevada", "aaron ford", "nevada attorney general"],
+          "tier": 5,
+          "fact": "Attorney General Aaron Ford sued on May 5, 2026, calling Discord a haven for child predators."
+        },
+        {
+          "name": "Florida lawsuit",
+          "aliases": ["florida", "james uthmeier", "uthmeier", "florida attorney general"],
+          "tier": 5,
+          "fact": "Attorney General James Uthmeier sued in October 2026 after a six-month investigation into the app."
+        },
+        {
+          "name": "Arkansas lawsuit",
+          "aliases": ["arkansas", "tim griffin", "arkansas attorney general"],
+          "tier": 5,
+          "fact": "Attorney General Tim Griffin announced a joint lawsuit against Roblox and Discord on June 22, 2026."
+        },
+        {
+          "name": "Indiana lawsuit",
+          "aliases": ["indiana", "indiana attorney general"],
+          "tier": 5,
+          "fact": "Indiana sued in May 2026, one of several states alleging Discord was marketed as safe for children."
+        },
+        {
+          "name": "Louisiana lawsuit",
+          "aliases": ["louisiana", "louisiana attorney general"],
+          "tier": 5,
+          "fact": "Louisiana joined the state lawsuits over child safety in August 2026."
+        },
+        {
+          "name": "NBC News investigation",
+          "aliases": ["nbc", "nbc news", "nbc investigation", "nbc report"],
+          "tier": 5,
+          "fact": "In June 2023 NBC News identified 35 adults charged with kidnapping, grooming or sexual assault in cases that involved Discord."
+        },
+        {
+          "name": "Digital Services Act",
+          "aliases": ["dsa", "eu digital services act", "european union", "eu"],
+          "tier": 5,
+          "fact": "In February 2024 Discord explained how it changed its safety systems to meet this EU law."
+        },
+        {
+          "name": "Security Actions",
+          "aliases": ["raid alerts", "pause invites", "pause dms", "server lockdown"],
+          "tier": 5,
+          "fact": "Since 2023, moderators get alerts about raids or unusual DM activity and can quickly lock a server down."
+        },
+        {
+          "name": "ROOST",
+          "aliases": ["osprey", "coop", "roost tools"],
+          "tier": 5,
+          "fact": "A non-profit for open-source safety tools. In 2026 Discord open-sourced its safety rules engine, Osprey, with it."
+        },
+        {
+          "name": "Thorn",
+          "aliases": ["thorn nonprofit"],
+          "tier": 5,
+          "fact": "The technology non-profit that designed the Teen Safety Assist features together with Discord."
+        },
+        {
+          "name": "Tech Coalition",
+          "aliases": ["technology coalition"],
+          "tier": 5,
+          "fact": "Discord joined this industry alliance against online child sexual exploitation together with MEGA, Pinterest and TikTok."
+        },
+        {
+          "name": "Lantern",
+          "aliases": ["lantern program", "lantern signal sharing"],
+          "tier": 5,
+          "fact": "A Tech Coalition program for sharing child-safety signals between platforms, launched on November 7, 2023 with Discord in the first group."
+        },
+        {
+          "name": "ConnectSafely",
+          "aliases": ["connect safely", "parent's guide to discord", "parents guide"],
+          "tier": 5,
+          "fact": "Publishes the Parent's Guide to Discord, which Discord points families to."
+        },
+        {
+          "name": "National PTA",
+          "aliases": ["pta", "parent teacher association"],
+          "tier": 5,
+          "fact": "Discord names the US parent-teacher association among its child-safety partners."
+        },
+        {
+          "name": "Crisis Text Line",
+          "aliases": ["crisis text"],
+          "tier": 5,
+          "fact": "Listed under 'Our Partnerships' in Discord's safety library."
+        },
+        {
+          "name": "INHOPE",
+          "aliases": ["trusted reporter network"],
+          "tier": 6,
+          "fact": "Discord is expanding its Trusted Reporter Network together with this global group of hotlines."
+        },
+        {
+          "name": "Family Online Safety Institute",
+          "aliases": ["fosi"],
+          "tier": 6,
+          "fact": "One of the organizations Discord lists as an industry partner on child safety."
+        },
+        {
+          "name": "ECPAT",
+          "aliases": ["ecpat international"],
+          "tier": 6,
+          "fact": "Three 2026 Discord safety articles carry the label 'ECPAT x Discord', such as 'The Trust Factor' for parents."
+        },
+        {
+          "name": "Veratad",
+          "tier": 6,
+          "fact": "Checks ID documents for Discord's age assurance, as a subprocessor of k-ID."
+        }
+      ]
+    },
+    {
+      "id": "news-stories",
+      "prompt": "Name a news story where a Discord server played a part, or a country that blocked Discord",
+      "hint": "Secrets spilled in small servers, street movements, extremist groups, attacks traced back to chats, governments cutting off access",
+      "answers": [
+        {
+          "name": "Pentagon documents leak",
+          "aliases": [
+            "pentagon leak",
+            "pentagon leaks",
+            "classified documents leak",
+            "discord leaks 2023",
+            "jack teixeira",
+            "teixeira",
+            "thug shaker central"
+          ],
+          "tier": 1,
+          "fact": "In 2023, classified US documents first spread in a small Discord server. The leaker was sentenced to 15 years in November 2024."
+        },
+        {
+          "name": "Charlie Kirk shooting testimony",
+          "aliases": [
+            "charlie kirk",
+            "house oversight testimony",
+            "congress testimony",
+            "charlie kirk shooting",
+            "tyler robinson",
+            "charlie kirk assassination",
+            "house oversight hearing"
+          ],
+          "tier": 1,
+          "fact": "In September 2025, the suspect appeared to confess on Discord. The House Oversight Committee called Discord's CEO to testify."
+        },
+        {
+          "name": "Russia block",
+          "aliases": [
+            "russia",
+            "russian federation",
+            "russia fine",
+            "russia block",
+            "russia ban",
+            "roskomnadzor"
+          ],
+          "tier": 1,
+          "fact": "Roskomnadzor blocked Discord on October 8, 2024, after it refused to delete almost 1,000 posts."
+        },
+        {
+          "name": "WallStreetBets server ban",
+          "aliases": [
+            "wallstreetbets",
+            "wsb",
+            "wsb ban",
+            "gamestop",
+            "GameStop short squeeze",
+            "gme"
+          ],
+          "tier": 2,
+          "fact": "Discord banned the r/WallStreetBets server on January 27, 2021, at the height of the GameStop squeeze."
+        },
+        {
+          "name": "Nepal Gen Z protests",
+          "aliases": [
+            "nepal",
+            "nepal protests",
+            "sushila karki",
+            "nepal prime minister poll",
+            "nepal pm vote",
+            "nepal ban",
+            "nepal social media ban"
+          ],
+          "tier": 2,
+          "fact": "In September 2025, protesters held a Discord poll to choose interim prime minister Sushila Karki."
+        },
+        {
+          "name": "China block",
+          "aliases": [
+            "china",
+            "prc",
+            "mainland china",
+            "great firewall",
+            "china block",
+            "china ban"
+          ],
+          "tier": 2,
+          "fact": "Blocked for years by the Great Firewall."
+        },
+        {
+          "name": "Turkey block",
+          "aliases": ["turkey", "turkiye", "türkiye", "turkey block", "turkey ban"],
+          "tier": 3,
+          "fact": "A court in Ankara ordered Discord blocked in October 2024, hours after Russia's block."
+        },
+        {
+          "name": "Charlottesville Unite the Right rally",
+          "aliases": [
+            "charlottesville",
+            "unite the right",
+            "unite the right rally",
+            "alt-right servers",
+            "unicorn riot",
+            "discordleaks",
+            "charlottesville leak",
+            "charlottesville chat leak"
+          ],
+          "tier": 3,
+          "fact": "The 2017 rally was partly organized on Discord. Afterwards Discord banned alt-right servers, and the leaked chats became evidence."
+        },
+        {
+          "name": "Buffalo shooting",
+          "aliases": [
+            "buffalo",
+            "buffalo shooting diary",
+            "payton gendron",
+            "new york attorney general investigation"
+          ],
+          "tier": 3,
+          "fact": "The 2022 Buffalo shooter kept a diary on Discord, and New York's attorney general investigated the platform."
+        },
+        {
+          "name": "Trump rally shooting",
+          "aliases": [
+            "trump shooting",
+            "trump assassination attempt",
+            "thomas crooks",
+            "butler shooting",
+            "butler rally"
+          ],
+          "tier": 3,
+          "fact": "After the July 2024 attempt on Donald Trump's life, Discord removed a rarely used account linked to the gunman and said it saw no sign of planning there."
+        },
+        {
+          "name": "The Donald server ban",
+          "aliases": [
+            "the donald",
+            "thedonald",
+            "US Capitol attack",
+            "january 6",
+            "jan 6",
+            "capitol riot",
+            "the donald server"
+          ],
+          "tier": 4,
+          "fact": "Discord deleted the pro-Trump 'The Donald' server in January 2021, after the attack on the US Capitol."
+        },
+        {
+          "name": "764 network",
+          "aliases": ["764", "764 group", "com network"],
+          "tier": 4,
+          "fact": "In March 2024, the Washington Post and Wired reported that the predatory group 764 used platforms including Discord."
+        },
+        {
+          "name": "Morocco GenZ 212 protests",
+          "aliases": ["morocco", "genz 212", "gen z 212", "morocco protests"],
+          "tier": 4,
+          "fact": "In late September 2025, protest locations went up on Discord about 30 minutes before each rally."
+        },
+        {
+          "name": "Pokémon Teraleak subpoena",
+          "aliases": [
+            "teraleak",
+            "pokemon teraleak",
+            "pokemon leak",
+            "nintendo subpoena",
+            "gamefreakout",
+            "freakleak",
+            "game freak leak"
+          ],
+          "tier": 4,
+          "fact": "In April 2025 Nintendo asked a US court to make Discord identify 'GameFreakOUT', who had posted the huge 2024 Pokémon leak in a server."
+        },
+        {
+          "name": "2020 Twitter hack",
+          "aliases": [
+            "twitter hack",
+            "twitter bitcoin scam",
+            "bitcoin scam",
+            "twitter account hijacking",
+            "ogusers"
+          ],
+          "tier": 4,
+          "fact": "The people behind the July 2020 celebrity Bitcoin scam made their deals in Discord chats, and charging papers name a Discord user, Kirk#5270."
+        },
+        {
+          "name": "Bored Ape Yacht Club hack",
+          "aliases": [
+            "bored ape",
+            "bayc",
+            "bored ape hack",
+            "bayc hack",
+            "bored apes",
+            "yuga labs"
+          ],
+          "tier": 4,
+          "fact": "On June 4, 2022 a hacked community manager account posted a fake giveaway in the project's server, and about 200 ETH of NFTs were stolen."
+        },
+        {
+          "name": "Philippines block",
+          "aliases": ["philippines", "ph", "philippines block", "philippines ban"],
+          "tier": 4,
+          "fact": "Blocked nationwide on September 23, 2026 over child safety. The ban was lifted the next day after talks with Discord."
+        },
+        {
+          "name": "Highland Park parade shooting",
+          "aliases": [
+            "highland park",
+            "highland park shooting",
+            "robert crimo",
+            "july 4 parade shooting"
+          ],
+          "tier": 5,
+          "fact": "The suspect in the July 4, 2022 attack had his own Discord server, which was disabled after the shooting."
+        },
+        {
+          "name": "Apalachee High School shooting",
+          "aliases": ["apalachee", "georgia school shooting", "colt gray", "georgia shooting"],
+          "tier": 5,
+          "fact": "Discord said an account tied to the September 2024 suspect was created in April 2023 and banned six weeks later for extremism."
+        },
+        {
+          "name": "Madagascar Gen Z protests",
+          "aliases": ["madagascar", "gen z madagascar", "gen z mada", "madagascar protests"],
+          "tier": 5,
+          "fact": "The 2025 protests that ended with President Rajoelina fleeing the country were coordinated through Discord servers."
+        },
+        {
+          "name": "Atlas Trading stock scheme",
+          "aliases": [
+            "atlas trading",
+            "sec influencers",
+            "pump and dump",
+            "stock manipulation",
+            "sec charges"
+          ],
+          "tier": 5,
+          "fact": "In December 2022 the SEC charged eight influencers over a $100 million stock scheme promoted on Twitter and in the Atlas Trading server."
+        },
+        {
+          "name": "Atomwaffen Division server bans",
+          "aliases": [
+            "atomwaffen",
+            "atomwaffen division",
+            "nordic resistance movement",
+            "iron march",
+            "neo-nazi server bans"
+          ],
+          "tier": 5,
+          "fact": "In February 2018 Discord shut down servers run by Atomwaffen Division, the Nordic Resistance Movement and Iron March."
+        },
+        {
+          "name": "Boogaloo server shutdown",
+          "aliases": ["boogaloo", "citizens of liberty", "boogaloo bois", "boogaloo server"],
+          "tier": 5,
+          "fact": "In June 2020, after a Vice report, Discord shut Citizens of Liberty, one of the largest Boogaloo servers, and removed its 2,258 members."
+        },
+        {
+          "name": "Deepfakes servers",
+          "aliases": ["deepfakes", "deepfake porn", "deepfake servers", "deepfake ban"],
+          "tier": 5,
+          "fact": "In early 2018 Discord began banning servers that shared AI face-swapped porn made without consent."
+        },
+        {
+          "name": "Nth Room arrests",
+          "aliases": ["nth room", "nth room case", "south korea", "korea arrests"],
+          "tier": 5,
+          "fact": "In April 2020, during the Nth Room scandal, South Korean police arrested ten people for running or selling from abuse-video channels on Discord."
+        },
+        {
+          "name": "Revenge porn servers",
+          "aliases": ["revenge porn"],
+          "tier": 5,
+          "fact": "In January 2018, the Daily Beast reported servers trading non-consensual intimate images, and Discord shut them down."
+        },
+        {
+          "name": "Genshin Impact leaker subpoena",
+          "aliases": [
+            "genshin leak",
+            "genshin subpoena",
+            "mihoyo subpoena",
+            "cognosphere subpoena",
+            "ubatcha"
+          ],
+          "tier": 5,
+          "fact": "In December 2022, Genshin Impact's publisher subpoenaed Discord to unmask the leaker 'Ubatcha'."
+        },
+        {
+          "name": "Egypt block",
+          "aliases": ["egypt", "egypt block", "egypt ban"],
+          "tier": 5,
+          "fact": "Major ISPs, including state-run WE and Vodafone, appeared to block Discord in January 2026, with no official statement."
+        },
+        {
+          "name": "UAE block",
+          "aliases": ["united arab emirates", "uae", "emirates", "dubai", "uae block", "uae ban"],
+          "tier": 5,
+          "fact": "Etisalat blocked Discord under the UAE's rules on unlicensed VoIP, prompting a #discordban backlash from gamers."
+        },
+        {
+          "name": "Identity Evropa leak",
+          "aliases": ["identity evropa"],
+          "tier": 6,
+          "fact": "In March 2019, Unicorn Riot published chats from the white nationalist group's server, identifying members of the US military."
+        },
+        {
+          "name": "Istanbul murders",
+          "aliases": ["istanbul"],
+          "tier": 6,
+          "fact": "Users reportedly praising an October 2024 murder in Istanbul preceded Turkey blocking Discord."
+        },
+        {
+          "name": "Disclose.tv groups",
+          "aliases": ["disclose tv", "disclosetv", "disclose.tv", "logically report"],
+          "tier": 6,
+          "fact": "In January 2022 Logically reported Holocaust denial and neo-Nazism in Discord and Telegram groups tied to Disclose.tv."
+        },
+        {
+          "name": "kristall.night subpoena",
+          "aliases": [
+            "kristall night",
+            "kristallnight",
+            "sines v kessler",
+            "charlottesville subpoena"
+          ],
+          "tier": 6,
+          "fact": "In August 2018 a judge ruled that Discord must reveal who 'kristall.night' was, in the lawsuit over the Charlottesville rally."
+        }
+      ]
+    },
+    {
+      "id": "outages-breaches",
+      "prompt": "Name a Discord outage, data breach, hack or malware scare",
+      "hint": "Days the app went down and why, stolen or scraped user data, account-stealing malware, security holes",
+      "answers": [
+        {
+          "name": "Third-party vendor ID breach",
+          "aliases": [
+            "id breach",
+            "5ca",
+            "5ca breach",
+            "zendesk breach",
+            "vendor breach",
+            "customer support breach",
+            "2025 breach",
+            "id photo leak",
+            "id leak",
+            "zendesk",
+            "70000 ids",
+            "age verification breach"
+          ],
+          "tier": 1,
+          "fact": "Disclosed in October 2025: about 70,000 government ID photos exposed through a support vendor. Hackers claimed far more."
+        },
+        {
+          "name": "Token grabbers",
+          "aliases": [
+            "token grabber",
+            "token logger",
+            "token loggers",
+            "token stealer",
+            "token stealers",
+            "token theft",
+            "stolen token",
+            "token logging"
+          ],
+          "tier": 1,
+          "fact": "Malware that steals the token Discord uses to keep you logged in, then sends it to the attacker, often through a webhook."
+        },
+        {
+          "name": "Cloudflare outages",
+          "aliases": [
+            "cloudflare",
+            "cloudflare outage",
+            "cloudflare down",
+            "pet your cats",
+            "route leak"
+          ],
+          "tier": 1,
+          "fact": "A route leak that hit Cloudflare knocked Discord offline around the world on June 24, 2019. The status page signed off with 'Pet your cats'."
+        },
+        {
+          "name": "QR code login hijack",
+          "aliases": [
+            "qr code scam",
+            "qr scam",
+            "qr code login",
+            "qr login",
+            "qr code",
+            "qr code phishing"
+          ],
+          "tier": 2,
+          "fact": "Scammers promise free Nitro for scanning a QR code. The scan approves their login, so they get in without a password or 2FA code."
+        },
+        {
+          "name": "Server raids",
+          "aliases": ["raids", "raid", "server raid", "raid bots"],
+          "tier": 2,
+          "fact": "Groups flood a server with offensive content. In 2017 Discord said it would make changes to end the problem."
+        },
+        {
+          "name": "Google Cloud outages",
+          "aliases": ["google cloud", "gcp", "gcp outage", "google cloud outage", "google outage"],
+          "tier": 2,
+          "fact": "When Google Cloud fails, Discord goes with it, as on June 12, 2025, when an outage took down large parts of the internet."
+        },
+        {
+          "name": "Spy.pet",
+          "aliases": ["spy pet", "spypet"],
+          "tier": 3,
+          "fact": "A site that sold billions of scraped messages from about 620M users. Discord banned its accounts in April 2024."
+        },
+        {
+          "name": "Double Counter breach",
+          "aliases": ["double counter", "doublecounter", "double counter hack"],
+          "tier": 3,
+          "fact": "In October 2026, hackers breached this third-party verification bot and copied data on about 28M Discord accounts."
+        },
+        {
+          "name": "CDN malware links",
+          "aliases": [
+            "cdn malware",
+            "expiring links",
+            "cdn links",
+            "temporary file links",
+            "malware on the cdn",
+            "cdn abuse"
+          ],
+          "tier": 3,
+          "fact": "Malware hosted on Discord's CDN led it to announce in late 2023 that file links shared outside the app would expire after 24 hours."
+        },
+        {
+          "name": "March 2026 voice outage",
+          "aliases": [
+            "voice outage",
+            "2026 voice outage",
+            "voice call outage",
+            "session server outage",
+            "3/25 outage"
+          ],
+          "tier": 3,
+          "fact": "On March 25, 2026 a configuration change took down about 17% of session servers, and voice calls failed for hours."
+        },
+        {
+          "name": "May 2026 API outage",
+          "aliases": ["may 2026 outage", "api outage", "increased api errors", "may 8 outage"],
+          "tier": 3,
+          "fact": "A major outage on May 8, 2026 hit logins and messaging. Discord reported all services back up at 10:08 PM ET."
+        },
+        {
+          "name": "Discord.io breach",
+          "aliases": ["discord.io", "discordio", "discord io"],
+          "tier": 4,
+          "fact": "The third-party custom invite service lost data on 760,000 members in August 2023 and shut down."
+        },
+        {
+          "name": "Invite link hijacking",
+          "aliases": [
+            "expired invites",
+            "expired invite links",
+            "invite hijacking",
+            "hijacked invites",
+            "vanity link hijack",
+            "invite link reuse"
+          ],
+          "tier": 4,
+          "fact": "Check Point showed in June 2025 that attackers re-register expired invite codes as vanity links to send people to malware servers."
+        },
+        {
+          "name": "Malicious npm packages",
+          "aliases": [
+            "npm packages",
+            "npm malware",
+            "npm token stealers",
+            "discord.js typosquats",
+            "typosquatting",
+            "malicious npm"
+          ],
+          "tier": 4,
+          "fact": "In December 2021 JFrog disclosed 17 npm packages, mostly discord.js lookalikes, that stole Discord tokens."
+        },
+        {
+          "name": "AnarchyGrabber",
+          "aliases": ["anarchy grabber", "anarchygrabber 2", "anarchygrabber3"],
+          "tier": 4,
+          "fact": "A 2020 version of this malware edited Discord's own client files so it could steal the token on every login."
+        },
+        {
+          "name": "Authentication outage",
+          "aliases": [
+            "login outage",
+            "auth outage",
+            "2023 login outage",
+            "november 2023 outage",
+            "logged out outage"
+          ],
+          "tier": 4,
+          "fact": "On November 6, 2023 an authentication failure locked many users out, and Discord later published a postmortem."
+        },
+        {
+          "name": "Pandemic traffic outage",
+          "aliases": [
+            "covid outage",
+            "coronavirus outage",
+            "march 2020 outage",
+            "lockdown outage",
+            "pandemic outage"
+          ],
+          "tier": 4,
+          "fact": "Discord went down worldwide for about two hours on March 16, 2020, and blamed a surge of people staying home."
+        },
+        {
+          "name": "Discord Unveiled dataset",
+          "aliases": [
+            "discord unveiled",
+            "2 billion messages",
+            "scraped dataset",
+            "researchers scrape"
+          ],
+          "tier": 5,
+          "fact": "In 2025 Brazilian researchers published over 2 billion messages scraped from 3,167 public servers. Discord said it was done without permission."
+        },
+        {
+          "name": "Top.gg supply-chain attack",
+          "aliases": ["top.gg", "topgg", "top gg hack", "fake colorama", "colorama"],
+          "tier": 5,
+          "fact": "In March 2024 attackers hijacked a Top.gg maintainer's GitHub account and slipped a poisoned copy of the Python package colorama into its code."
+        },
+        {
+          "name": "Desktop RCE bug",
+          "aliases": [
+            "rce",
+            "rce bug",
+            "remote code execution",
+            "masato kinugawa",
+            "kinugawa",
+            "electron bug"
+          ],
+          "tier": 5,
+          "fact": "In 2020 researcher Masato Kinugawa chained bugs into remote code execution in the desktop app and earned a $5,000 bounty."
+        },
+        {
+          "name": "Spidey Bot",
+          "aliases": ["spideybot", "spidey bot malware"],
+          "tier": 5,
+          "fact": "Windows malware found in 2019 that injected itself into the Discord client's code to steal tokens, emails and phone numbers."
+        },
+        {
+          "name": "NitroRansomware",
+          "aliases": ["nitro ransomware", "givemenitro", "nitro ransom"],
+          "tier": 5,
+          "fact": "Ransomware posing as a free Nitro generator. It encrypted files and demanded a Nitro gift code as payment."
+        },
+        {
+          "name": "TroubleGrabber",
+          "aliases": ["trouble grabber"],
+          "tier": 5,
+          "fact": "Malware reported by Netskope in November 2020. It posed as a Nitro generator and sent stolen tokens out through Discord webhooks."
+        },
+        {
+          "name": "Phished logins list",
+          "aliases": [
+            "phished logins",
+            "2019 login dump",
+            "credential dump",
+            "leaked logins",
+            "phishing list"
+          ],
+          "tier": 5,
+          "fact": "In July 2019 hackers published about 2,500 phished Discord logins, sorted into working and dead accounts."
+        },
+        {
+          "name": "2015 DDoS attacks",
+          "aliases": ["ddos", "ddos attack", "ddos attacks", "london voice ddos"],
+          "tier": 5,
+          "fact": "A large DDoS on Discord's data center provider took the app offline on December 27, 2015, and Discord promised to spread across several data centers."
+        },
+        {
+          "name": "Support agent account hack",
+          "aliases": ["support agent breach", "2023 support breach", "support agent hack"],
+          "tier": 5,
+          "fact": "In May 2023, a hacked third-party support agent account exposed ticket emails and attachments."
+        },
+        {
+          "name": "Direct message outage",
+          "aliases": ["dm outage", "dms down", "direct messages outage", "dms disabled"],
+          "tier": 5,
+          "fact": "On September 7, 2018 DMs broke several times in one day, and Discord switched them off for minutes to restart the system behind them."
+        },
+        {
+          "name": "Linode network outage",
+          "aliases": ["linode", "linode outage", "newark outage"],
+          "tier": 6,
+          "fact": "In October 2015 Discord had server trouble for over an hour when its host Linode had network problems in Newark."
+        },
+        {
+          "name": "Whoops database outage",
+          "aliases": ["whoops", "database index outage", "users table lock", "foreground index"],
+          "tier": 6,
+          "fact": "A short 2017 outage happened because Discord built a database index in foreground mode, locking the users table. The status page ends with 'Whoops.'"
+        },
+        {
+          "name": "Christmas disconnect exploit",
+          "aliases": ["christmas exploit", "disconnect exploit", "christmas day exploit"],
+          "tier": 6,
+          "fact": "On Christmas Day 2015 someone found an exploit that disconnected users from public servers. Discord patched it that evening."
+        },
+        {
+          "name": "DNS provider outage",
+          "aliases": ["dns outage", "dns provider", "2015 dns outage"],
+          "tier": 6,
+          "fact": "In October 2015 a DNS provider outage cut off users in London, São Paulo, Frankfurt and other cities, about 1.5% of all users."
+        }
+      ]
+    },
+    {
+      "id": "famous-servers",
+      "prompt": "Name a famous or giant Discord server",
+      "hint": "Largest public servers, official Discord servers, or servers that made the news",
+      "answers": [
+        {
+          "name": "Midjourney",
+          "tier": 1,
+          "fact": "The largest server on Discord, with about 18 million members in late 2026."
+        },
+        {
+          "name": "Minecraft",
+          "aliases": ["official minecraft"],
+          "tier": 1,
+          "fact": "The official MINECRAFT server had about 4.45 million members on Discord's directory."
+        },
+        {
+          "name": "Fortnite",
+          "aliases": ["official fortnite"],
+          "tier": 1,
+          "fact": "Official Fortnite server, with about 2.47 million members."
+        },
+        {
+          "name": "Valorant",
+          "tier": 2,
+          "fact": "Riot's VALORANT server, with about 3.1 million members."
+        },
+        {
+          "name": "Genshin Impact",
+          "aliases": ["genshin impact official", "genshin"],
+          "tier": 2,
+          "fact": "Genshin Impact Official, with about 2.75 million members."
+        },
+        {
+          "name": "Marvel Rivals",
+          "tier": 2,
+          "fact": "About 4.6 million members. Marvel Rivals was also the game in Discord's 2025 social commerce pilot."
+        },
+        {
+          "name": "Steal a Brainrot",
+          "tier": 2,
+          "fact": "A Roblox game server and the second largest on Discord, with about 7.5 million members."
+        },
+        {
+          "name": "Grow a Garden",
+          "tier": 2,
+          "fact": "A Roblox game server with about 4.7 million members, the third largest on Discord."
+        },
+        {
+          "name": "Blox Fruits",
+          "tier": 3,
+          "fact": "A Roblox game server with about 3.9 million members."
+        },
+        {
+          "name": "Geometry Dash",
+          "tier": 3,
+          "fact": "About 2.3 million members, which puts it in Discord's top dozen."
+        },
+        {
+          "name": "Viggle",
+          "aliases": ["viggle ai"],
+          "tier": 4,
+          "fact": "AI video and animation server with about 4 million members."
+        },
+        {
+          "name": "Fisch",
+          "tier": 4,
+          "fact": "A Roblox fishing game server with about 2.1 million members."
+        },
+        {
+          "name": "LimeWire",
+          "tier": 5,
+          "fact": "Yes, that name: the AI content server ranked about 8th by members in October 2026."
+        },
+        {
+          "name": "Discord Town Hall",
+          "aliases": ["discord townhall", "townhall", "town hall"],
+          "tier": 3,
+          "fact": "Discord's official server for fans of the app, where it posts product updates."
+        },
+        {
+          "name": "r/WallStreetBets",
+          "aliases": ["wallstreetbets", "wsb"],
+          "tier": 3,
+          "fact": "Banned on January 27, 2021, during the GameStop squeeze. Discord then helped its moderators."
+        },
+        {
+          "name": "Youth Against Corruption",
+          "aliases": ["hami nepal"],
+          "tier": 6,
+          "fact": "Nepali server whose September 2025 poll picked Sushila Karki as interim prime minister."
+        },
+        {
+          "name": "Thug Shaker Central",
+          "tier": 4,
+          "fact": "The small gaming server where classified Pentagon documents were first posted in 2023."
+        },
+        {
+          "name": "GenZ 212",
+          "aliases": ["gen z 212", "genz212"],
+          "tier": 5,
+          "fact": "Morocco's protest server, started on September 18, 2025. It passed 250,000 members within weeks."
+        },
+        {
+          "name": "Roblox (Unofficial)",
+          "aliases": ["roblox", "roblox unofficial"],
+          "tier": 2,
+          "fact": "A server with about 1.7 million members in Discord's server directory."
+        },
+        {
+          "name": "Honkai: Star Rail Official",
+          "aliases": ["honkai star rail", "star rail", "hsr", "honkai"],
+          "tier": 3,
+          "fact": "A server with about 1.85 million members in Discord's server directory."
+        },
+        {
+          "name": "Blue Lock: Rivals Unofficial Fans",
+          "aliases": ["blue lock rivals", "blue lock"],
+          "tier": 4,
+          "fact": "A fan server. A server with about 1.66 million members in Discord's server directory."
+        },
+        {
+          "name": "Whiteout Survival",
+          "tier": 4,
+          "fact": "A server with about 1.53 million members in Discord's server directory."
+        },
+        {
+          "name": "Forsaken",
+          "tier": 4,
+          "fact": "A server with about 1.53 million members in Discord's server directory."
+        },
+        {
+          "name": "The Forge",
+          "aliases": ["the forge official community"],
+          "tier": 5,
+          "fact": "A server with about 1.42 million members in Discord's server directory."
+        },
+        {
+          "name": "Blood Strike",
+          "aliases": ["blood strike x tokyo ghoul"],
+          "tier": 5,
+          "fact": "A server with about 1.39 million members in Discord's server directory."
+        },
+        {
+          "name": "Basketball: Zero",
+          "aliases": ["basketball zero"],
+          "tier": 5,
+          "fact": "A server with about 1.37 million members in Discord's server directory."
+        },
+        {
+          "name": "BlueStacks",
+          "aliases": ["bluestacks by now.gg", "now.gg"],
+          "tier": 4,
+          "fact": "A server with about 1.36 million members in Discord's server directory."
+        },
+        {
+          "name": "Socialize",
+          "aliases": ["socialize active vc server"],
+          "tier": 6,
+          "fact": "A hangout and voice chat server, not tied to any game. A server with about 1.5 million members in Discord's server directory."
+        },
+        {
+          "name": "HELLDIVERS",
+          "aliases": ["helldivers 2", "helldivers official"],
+          "tier": 3,
+          "fact": "The official HELLDIVERS server. A server with about 1.3 million members in Discord's server directory."
+        },
+        {
+          "name": "MONOPOLY GO!",
+          "aliases": ["monopoly go", "monopoly"],
+          "tier": 4,
+          "fact": "A server with about 1.3 million members in Discord's server directory."
+        },
+        {
+          "name": "Retrac",
+          "tier": 5,
+          "fact": "A server with about 1.27 million members in Discord's server directory."
+        },
+        {
+          "name": "Wuthering Waves Official",
+          "aliases": ["wuthering waves", "wuwa"],
+          "tier": 3,
+          "fact": "A server with about 1.25 million members in Discord's server directory."
+        },
+        {
+          "name": "No Hesi",
+          "aliases": ["nohesi"],
+          "tier": 6,
+          "fact": "A server with about 1.24 million members in Discord's server directory."
+        },
+        {
+          "name": "Attack on Titan Revolution",
+          "aliases": ["aotr", "attack on titan"],
+          "tier": 5,
+          "fact": "A server with about 1.24 million members in Discord's server directory."
+        },
+        {
+          "name": "Rockstar Games",
+          "aliases": ["rockstar", "gta", "grand theft auto"],
+          "tier": 2,
+          "fact": "A server with about 1.2 million members in Discord's server directory."
+        },
+        {
+          "name": "VALORANT LFG",
+          "aliases": ["valorant looking for group"],
+          "tier": 5,
+          "fact": "A server with about 1.2 million members in Discord's server directory."
+        },
+        {
+          "name": "Dadscord",
+          "tier": 6,
+          "fact": "A hangout and voice chat server. A server with about 1.19 million members in Discord's server directory."
+        },
+        {
+          "name": "Lunar Client",
+          "aliases": ["lunar"],
+          "tier": 4,
+          "fact": "A server with about 1.16 million members in Discord's server directory."
+        },
+        {
+          "name": "King Legacy",
+          "tier": 5,
+          "fact": "A server with about 1.13 million members in Discord's server directory."
+        },
+        {
+          "name": "ARC Raiders",
+          "aliases": ["arc raiders"],
+          "tier": 3,
+          "fact": "A server with about 1.13 million members in Discord's server directory."
+        },
+        {
+          "name": "Plants & Brainrots",
+          "aliases": ["plants vs brainrots", "plants and brainrots"],
+          "tier": 4,
+          "fact": "A server with about 1.12 million members in Discord's server directory."
+        },
+        {
+          "name": "PUBG MOBILE",
+          "aliases": ["pubg", "pubg mobile"],
+          "tier": 3,
+          "fact": "A server with about 1.11 million members in Discord's server directory."
+        },
+        {
+          "name": "Bee Swarm Simulator",
+          "aliases": ["bee swarm"],
+          "tier": 4,
+          "fact": "A server with about 1.09 million members in Discord's server directory."
+        },
+        {
+          "name": "Adopt Me Values",
+          "aliases": ["adopt me"],
+          "tier": 3,
+          "fact": "A server with about 1.08 million members in Discord's server directory."
+        },
+        {
+          "name": "Zenless Zone Zero Official",
+          "aliases": ["zenless zone zero", "zzz"],
+          "tier": 3,
+          "fact": "A server with about 1.08 million members in Discord's server directory."
+        },
+        {
+          "name": "Donut SMP",
+          "aliases": ["donutsmp"],
+          "tier": 4,
+          "fact": "A server with about 1.06 million members in Discord's server directory."
+        },
+        {
+          "name": "Tower Defense Simulator",
+          "aliases": ["tds"],
+          "tier": 4,
+          "fact": "A server with about 1.04 million members in Discord's server directory."
+        },
+        {
+          "name": "Brawl Stars",
+          "tier": 2,
+          "fact": "A server with about 1.04 million members in Discord's server directory."
+        },
+        {
+          "name": "Volleyball Legends",
+          "tier": 5,
+          "fact": "A server with about 2 million members in Discord's server directory."
+        },
+        {
+          "name": "Yielding Arts",
+          "tier": 6,
+          "fact": "A server with about 1.94 million members in Discord's server directory."
+        }
+      ]
+    },
+    {
+      "id": "rivals",
+      "prompt": "Name an app people use instead of Discord to chat or call",
+      "hint": "Past or present: gaming voice apps, phone chat apps, work chat, open-source options",
+      "answers": [
+        {
+          "name": "Skype",
+          "tier": 1,
+          "fact": "Discord's early pitch told gamers to ditch it. Microsoft shut Skype down on May 5, 2025."
+        },
+        {
+          "name": "TeamSpeak",
+          "aliases": ["ts", "ts3", "teamspeak 3"],
+          "tier": 1,
+          "fact": "The other target of 'It's time to ditch Skype and TeamSpeak', and still a low-latency favourite in 2026."
+        },
+        {
+          "name": "Slack",
+          "tier": 1,
+          "fact": "Workplace chat. Listed as a rival in analyst reports and in 2026 alternatives guides."
+        },
+        {
+          "name": "Ventrilo",
+          "aliases": ["vent"],
+          "tier": 3,
+          "fact": "Voice chat from the 2000s. Some longtime users never switched to Discord."
+        },
+        {
+          "name": "Mumble",
+          "tier": 3,
+          "fact": "Free, open-source, self-hosted voice chat that is popular for low latency."
+        },
+        {
+          "name": "Guilded",
+          "tier": 3,
+          "fact": "Roblox bought it for $90M in 2021 as a Discord rival and shut it down on December 19, 2025."
+        },
+        {
+          "name": "Telegram",
+          "tier": 2,
+          "fact": "One of the most-listed Discord alternatives on AlternativeTo."
+        },
+        {
+          "name": "Microsoft Teams",
+          "aliases": ["teams", "ms teams"],
+          "tier": 2,
+          "fact": "Took over from Skype in 2025 and appears in 2026 lists of Discord alternatives."
+        },
+        {
+          "name": "Steam Chat",
+          "aliases": ["steam", "steam friends"],
+          "tier": 2,
+          "fact": "Valve's built-in chat. Analysts list it among Discord's gaming competitors."
+        },
+        {
+          "name": "WhatsApp",
+          "tier": 1,
+          "fact": "Listed in 2026 as an alternative with free group voice calls, though not built for big communities."
+        },
+        {
+          "name": "Stoat",
+          "aliases": ["revolt", "revolt chat", "stoat chat"],
+          "tier": 3,
+          "fact": "Open-source Discord look-alike formerly called Revolt. It renamed in October 2025 and later struggled with an influx of Discord users."
+        },
+        {
+          "name": "Element",
+          "aliases": ["matrix", "element matrix"],
+          "tier": 3,
+          "fact": "Federated, end-to-end encrypted chat built on the Matrix protocol, and self-hostable."
+        },
+        {
+          "name": "Signal",
+          "tier": 3,
+          "fact": "Encrypted messenger that appears in 2026 lists of privacy-focused alternatives."
+        },
+        {
+          "name": "Curse Voice",
+          "aliases": ["curse", "curse app"],
+          "tier": 5,
+          "fact": "Gaming voice app with about 1.1 million monthly users in May 2015, the month Discord launched."
+        },
+        {
+          "name": "RaidCall",
+          "aliases": ["raid call"],
+          "tier": 5,
+          "fact": "Free hosted voice chat from 2010. Most of its users later moved to Discord."
+        },
+        {
+          "name": "Xfire",
+          "tier": 4,
+          "fact": "Gaming messenger with in-game voice chat that paved the way for Discord. Its messaging shut down in 2015."
+        },
+        {
+          "name": "Discourse",
+          "tier": 5,
+          "fact": "Open-source forum software suggested as a threaded alternative to chat."
+        },
+        {
+          "name": "Zulip",
+          "tier": 5,
+          "fact": "Open-source chat organized by topic threads, listed as a Discord alternative."
+        },
+        {
+          "name": "Zoom",
+          "aliases": ["zoom meetings"],
+          "tier": 2,
+          "fact": "Videoconferencing platform from Zoom Communications, based in San Jose."
+        },
+        {
+          "name": "Messenger",
+          "aliases": ["facebook messenger", "fb messenger"],
+          "tier": 2,
+          "fact": "Meta's messaging service, which began as Facebook Chat in 2008."
+        },
+        {
+          "name": "Snapchat",
+          "aliases": ["snap"],
+          "tier": 2,
+          "fact": "Multimedia messaging app from Snap Inc., known for messages that disappear."
+        },
+        {
+          "name": "iMessage",
+          "tier": 2,
+          "fact": "Apple's instant messaging service, launched on October 12, 2011."
+        },
+        {
+          "name": "FaceTime",
+          "aliases": ["facetime"],
+          "tier": 3,
+          "fact": "Apple's video calling product, with an audio-only version."
+        },
+        {
+          "name": "Google Meet",
+          "aliases": ["meet"],
+          "tier": 3,
+          "fact": "Google's video calling service, one of two apps that replaced Hangouts."
+        },
+        {
+          "name": "Google Chat",
+          "tier": 4,
+          "fact": "Google's team chat app, listed among Discord alternatives on AlternativeTo."
+        },
+        {
+          "name": "Google Hangouts",
+          "aliases": ["hangouts"],
+          "tier": 3,
+          "fact": "Google messaging app, discontinued on November 1, 2022, with users moved to Google Chat."
+        },
+        {
+          "name": "ICQ",
+          "tier": 4,
+          "fact": "Instant messenger founded in 1996. The name comes from \"I seek you\"."
+        },
+        {
+          "name": "AIM",
+          "aliases": ["aol instant messenger"],
+          "tier": 4,
+          "fact": "AOL Instant Messenger, which ran from 1997 to 2017."
+        },
+        {
+          "name": "MSN Messenger",
+          "aliases": ["windows live messenger", "msn"],
+          "tier": 4,
+          "fact": "Microsoft's messenger, later Windows Live Messenger. It was retired in 2013 in favour of Skype."
+        },
+        {
+          "name": "Yahoo Messenger",
+          "aliases": ["yahoo! messenger"],
+          "tier": 4,
+          "fact": "Yahoo's free instant messenger, used with a Yahoo ID."
+        },
+        {
+          "name": "IRC",
+          "aliases": ["internet relay chat"],
+          "tier": 3,
+          "fact": "Internet Relay Chat, a text chat system built around channels."
+        },
+        {
+          "name": "Kik",
+          "aliases": ["kik messenger"],
+          "tier": 4,
+          "fact": "Free mobile messaging app, now from MediaLab AI."
+        },
+        {
+          "name": "LINE",
+          "aliases": ["line app"],
+          "tier": 4,
+          "fact": "Japanese messaging app, launched in June 2011 by NHN Japan."
+        },
+        {
+          "name": "WeChat",
+          "tier": 3,
+          "fact": "Tencent's messaging and payments super-app, first released in 2011."
+        },
+        {
+          "name": "Viber",
+          "tier": 4,
+          "fact": "Calling and messaging app launched in Israel in 2010, now owned by Rakuten."
+        },
+        {
+          "name": "KakaoTalk",
+          "aliases": ["kakao"],
+          "tier": 4,
+          "fact": "South Korean messenger from Kakao, launched in 2010."
+        },
+        {
+          "name": "Mattermost",
+          "tier": 5,
+          "fact": "Open-source, self-hostable chat that markets itself as an alternative to Slack and Teams."
+        },
+        {
+          "name": "Rocket.Chat",
+          "aliases": ["rocketchat", "rocket chat"],
+          "tier": 5,
+          "fact": "Open-source, self-hostable team chat."
+        },
+        {
+          "name": "Session",
+          "aliases": ["session messenger"],
+          "tier": 5,
+          "fact": "End-to-end encrypted messenger built for anonymity, run by a non-profit foundation."
+        },
+        {
+          "name": "Threema",
+          "tier": 5,
+          "fact": "Paid encrypted messenger from Switzerland that needs no phone number or email."
+        },
+        {
+          "name": "Jitsi Meet",
+          "aliases": ["jitsi"],
+          "tier": 4,
+          "fact": "Open-source video meetings, listed as a Discord alternative on AlternativeTo."
+        },
+        {
+          "name": "Jami",
+          "tier": 6,
+          "fact": "Free, open-source peer-to-peer calls and video chat under the GNU GPL."
+        },
+        {
+          "name": "Fluxer",
+          "tier": 6,
+          "fact": "A newer chat app listed among Discord alternatives on AlternativeTo."
+        },
+        {
+          "name": "Armada",
+          "tier": 6,
+          "fact": "A chat app listed among Discord alternatives on AlternativeTo."
+        }
+      ]
+    },
+    {
+      "id": "business-companies",
+      "prompt": "Name a company or game in Discord's business story",
+      "hint": "Investors, would-be buyers, acquisitions, partners and the founders' earlier ventures",
+      "answers": [
+        {
+          "name": "Tencent",
+          "tier": 2,
+          "fact": "First invested in 2015, when the company was still Hammer & Chisel, and joined later rounds in 2016 and 2018."
+        },
+        {
+          "name": "Sony",
+          "aliases": ["sony interactive entertainment", "sie"],
+          "tier": 2,
+          "fact": "Took a minority stake in 2021 and planned to integrate Discord into the PlayStation Network."
+        },
+        {
+          "name": "Benchmark",
+          "aliases": ["benchmark capital"],
+          "tier": 4,
+          "fact": "Backed the $8.2M Series A and the 2015 and 2016 rounds."
+        },
+        {
+          "name": "Greylock",
+          "aliases": ["greylock partners"],
+          "tier": 4,
+          "fact": "Led Discord's $20M round in 2016."
+        },
+        {
+          "name": "Index Ventures",
+          "aliases": ["index"],
+          "tier": 4,
+          "fact": "Led the $50M round in 2017 and the $100M round in June 2020."
+        },
+        {
+          "name": "Greenoaks Capital",
+          "aliases": ["greenoaks"],
+          "tier": 5,
+          "fact": "Led the $150M round in late 2018 that valued Discord at about $2B, and the Series H in late 2020."
+        },
+        {
+          "name": "Dragoneer",
+          "aliases": ["dragoneer investment group"],
+          "tier": 5,
+          "fact": "Led Discord's $500M Series I in September 2021, at a valuation of about $15B."
+        },
+        {
+          "name": "WarnerMedia",
+          "aliases": ["warner media", "time warner", "timewarner"],
+          "tier": 4,
+          "fact": "Invested through Time Warner's venture arm in the early rounds. AT&T later shut that investment arm down."
+        },
+        {
+          "name": "Accel",
+          "aliases": ["accel partners"],
+          "tier": 5,
+          "fact": "Part of the $8.2M Series A, alongside Benchmark and WarnerMedia."
+        },
+        {
+          "name": "General Catalyst",
+          "tier": 5,
+          "fact": "Part of the $8.2M Series A."
+        },
+        {
+          "name": "IDG Capital",
+          "aliases": ["idg"],
+          "tier": 5,
+          "fact": "Part of the $8.2M Series A."
+        },
+        {
+          "name": "IVP",
+          "aliases": ["institutional venture partners"],
+          "tier": 5,
+          "fact": "Joined the 2017 round and the $150M round in 2018."
+        },
+        {
+          "name": "FirstMark Capital",
+          "aliases": ["firstmark"],
+          "tier": 5,
+          "fact": "Part of the $150M round led by Greenoaks in 2018."
+        },
+        {
+          "name": "Spark Capital",
+          "aliases": ["spark"],
+          "tier": 5,
+          "fact": "Part of the 2017 round led by Index Ventures."
+        },
+        {
+          "name": "Fidelity",
+          "tier": 5,
+          "fact": "Joined the $500M round in September 2021."
+        },
+        {
+          "name": "Baillie Gifford",
+          "tier": 5,
+          "fact": "Joined the $500M round in September 2021."
+        },
+        {
+          "name": "Coatue",
+          "aliases": ["coatue management"],
+          "tier": 5,
+          "fact": "Joined the $500M round in September 2021."
+        },
+        {
+          "name": "Franklin Templeton",
+          "tier": 5,
+          "fact": "Joined the $500M round in September 2021."
+        },
+        {
+          "name": "Technology Opportunity Partners",
+          "aliases": ["top"],
+          "tier": 6,
+          "fact": "A lesser-known participant in Discord's $150M round in 2018."
+        },
+        {
+          "name": "YouWeb",
+          "aliases": ["youweb 9+", "9+", "studio 9+", "9+ incubator"],
+          "tier": 6,
+          "fact": "Discord's early incubator. Its 9+ program backed the company in 2015."
+        },
+        {
+          "name": "Microsoft",
+          "aliases": ["msft"],
+          "tier": 1,
+          "fact": "Held talks to buy Discord for more than $10B in March 2021. Discord ended them in April 2021."
+        },
+        {
+          "name": "Amazon",
+          "tier": 3,
+          "fact": "Named alongside Epic in the March 2021 reports as a company Discord had talked with. Amazon declined to comment."
+        },
+        {
+          "name": "Ubiquity6",
+          "aliases": ["ubiquity 6"],
+          "tier": 5,
+          "fact": "Augmented reality startup that Discord acquired in June 2021. Its Backyard app was shut down."
+        },
+        {
+          "name": "Sentropy",
+          "aliases": ["sentropy technologies"],
+          "tier": 4,
+          "fact": "AI anti-harassment startup that Discord bought in July 2021."
+        },
+        {
+          "name": "Gas",
+          "aliases": ["gas app"],
+          "tier": 4,
+          "fact": "Teen compliments app acquired in January 2023 and shut down on November 7, 2023."
+        },
+        {
+          "name": "Byte",
+          "tier": 6,
+          "fact": "Startup for content creators whose team Discord hired in early 2021."
+        },
+        {
+          "name": "Zyper",
+          "tier": 6,
+          "fact": "Brand-community startup whose team Discord hired in early 2021, alongside Byte."
+        },
+        {
+          "name": "Hammer & Chisel",
+          "aliases": ["hammer and chisel"],
+          "tier": 3,
+          "fact": "The studio's name when Discord launched. It released Fates Forever in 2014."
+        },
+        {
+          "name": "Fates Forever",
+          "tier": 4,
+          "fact": "A mobile MOBA released in 2014. It sold poorly, but its built-in chat laid the groundwork for Discord."
+        },
+        {
+          "name": "OpenFeint",
+          "aliases": ["open feint"],
+          "tier": 4,
+          "fact": "Jason Citron's mobile social gaming network, sold to GREE in April 2011 for $104M."
+        },
+        {
+          "name": "Phoenix Guild",
+          "tier": 5,
+          "fact": "The name Citron gave his studio in 2012, before it was renamed Hammer & Chisel."
+        },
+        {
+          "name": "Aurora Feint",
+          "tier": 5,
+          "fact": "The 2008 iPhone game studio that became OpenFeint. 'Aurora Feint: The Beginning' launched with the App Store."
+        },
+        {
+          "name": "Guildwork",
+          "aliases": ["guildwork.com"],
+          "tier": 6,
+          "fact": "Gaming guild social network that Stan Vishnevskiy founded around 2009, before he joined Citron."
+        },
+        {
+          "name": "GREE",
+          "aliases": ["gree international"],
+          "tier": 5,
+          "fact": "Japanese mobile games company that bought OpenFeint in 2011, before Citron left to start his next company."
+        },
+        {
+          "name": "Xbox",
+          "aliases": ["xbox game pass", "game pass"],
+          "tier": 1,
+          "fact": "Discord voice came to Xbox in 2022. Since May 2026, Nitro includes a Game Pass 'Starter Edition'."
+        },
+        {
+          "name": "PlayStation",
+          "aliases": ["ps5", "playstation 5"],
+          "tier": 1,
+          "fact": "Account linking in 2021 and voice chat on PS5 from March 8, 2023."
+        },
+        {
+          "name": "Spotify",
+          "tier": 1,
+          "fact": "Integration announced on February 1, 2018, including Listen Along for Premium users."
+        },
+        {
+          "name": "Twitch",
+          "tier": 2,
+          "fact": "The Twitch integration syncs subscribers into tiered Discord roles for sub-only channels."
+        },
+        {
+          "name": "YouTube",
+          "aliases": ["google"],
+          "tier": 2,
+          "fact": "Tested the 'Watch Together' activity in 2021, weeks after Google shut down the music bots."
+        },
+        {
+          "name": "Epic Games",
+          "aliases": ["epic", "fortnite", "epic games store"],
+          "tier": 2,
+          "fact": "Fortnite was the first 'Play Instantly on Discord' demo in 2025, and the Epic store has given away Nitro."
+        },
+        {
+          "name": "NVIDIA",
+          "aliases": ["geforce now", "geforce"],
+          "tier": 3,
+          "fact": "GeForce NOW streams the instant-play games, shown at Gamescom in August 2025."
+        },
+        {
+          "name": "Logitech",
+          "tier": 4,
+          "fact": "Launch partner of Nitro Rewards in May 2026."
+        },
+        {
+          "name": "SteelSeries",
+          "aliases": ["steel series"],
+          "tier": 4,
+          "fact": "Launch partner of Nitro Rewards in May 2026."
+        },
+        {
+          "name": "KontrolFreek",
+          "aliases": ["kontrol freek"],
+          "tier": 5,
+          "fact": "Thumbstick-grip maker and Nitro Rewards launch partner in May 2026."
+        },
+        {
+          "name": "Pax Dei",
+          "tier": 5,
+          "fact": "One of the first games, in 2024, to run its in-game text and voice chat on Discord."
+        },
+        {
+          "name": "Omega Strikers",
+          "tier": 5,
+          "fact": "Also had its in-game chat powered by Discord from winter 2024."
+        }
+      ]
+    },
+    {
+      "id": "meta-communities",
+      "prompt": "Name a fan project, program or community built around Discord itself",
+      "hint": "Official servers and programs, fan servers, subreddits, modding projects, server lists, code libraries",
+      "answers": [
+        {
+          "name": "Discord Town Hall",
+          "aliases": ["discord townhall", "townhall", "town hall"],
+          "tier": 2,
+          "fact": "Discord's official server for fans of the app, where it posts product updates."
+        },
+        {
+          "name": "Discord Testers",
+          "aliases": ["testers", "bug hunters"],
+          "tier": 2,
+          "fact": "Official server for reporting bugs. Verified bug hunters can earn the Bug Hunter badge there."
+        },
+        {
+          "name": "BetterDiscord",
+          "aliases": ["bd", "better discord"],
+          "tier": 1,
+          "fact": "A long-running client mod for themes and plugins. Discord's terms of service forbid modifying the client."
+        },
+        {
+          "name": "Discord Developers",
+          "aliases": ["ddevs", "discord api", "discord developers server"],
+          "tier": 2,
+          "fact": "Official server where bot and app developers help each other."
+        },
+        {
+          "name": "Discord Feedback",
+          "aliases": ["feedback forum", "support community", "discord support community"],
+          "tier": 3,
+          "fact": "Discord's feedback forum. A 2023 post against the username change drew about 13k upvotes."
+        },
+        {
+          "name": "r/discordapp",
+          "aliases": ["discordapp subreddit", "discord subreddit", "rdiscordapp"],
+          "tier": 2,
+          "fact": "The main Discord subreddit, named after the app's original discordapp.com domain."
+        },
+        {
+          "name": "Vencord",
+          "tier": 1,
+          "fact": "Popular open-source client mod. Its own README warns that using it breaks Discord's terms."
+        },
+        {
+          "name": "Discord Datamining",
+          "aliases": ["discord-datamining"],
+          "tier": 4,
+          "fact": "GitHub project that compares Canary client builds to spot unreleased features. It has around 90,000 commits."
+        },
+        {
+          "name": "Discord Admin Community",
+          "aliases": ["discord admins server", "dac", "admin community"],
+          "tier": 4,
+          "fact": "A staff-run server for server owners and admins, joined from a button in Community server settings."
+        },
+        {
+          "name": "Discord Moderator Academy",
+          "aliases": ["moderator academy", "dma"],
+          "tier": 4,
+          "fact": "Discord's moderator training course. Passing its exam opened the Discord Moderator Discord server."
+        },
+        {
+          "name": "Discord Moderator Discord",
+          "aliases": ["dmd", "moderator discord"],
+          "tier": 5,
+          "fact": "Server for experienced moderators. Active members could earn the Certified Discord Moderator badge."
+        },
+        {
+          "name": "Wumpus Central",
+          "tier": 5,
+          "fact": "Fan server covering Discord news, leaks, datamines and beta feature previews."
+        },
+        {
+          "name": "Discord Update Squad",
+          "tier": 5,
+          "fact": "Fan hub for Discord's experimental features and datamining."
+        },
+        {
+          "name": "HypeSquad",
+          "aliases": ["hype squad", "hypesquad houses", "hypesquad events"],
+          "tier": 1,
+          "fact": "Discord's ambassador program. A quiz sorted people into Bravery, Brilliance or Balance for a house badge, but it is no longer available."
+        },
+        {
+          "name": "Discord Partner Program",
+          "aliases": ["partner program", "partners", "discord partners"],
+          "tier": 2,
+          "fact": "Program for large, active servers, now closed to new applications. Partnered owners got a badge and Nitro."
+        },
+        {
+          "name": "Aliucord",
+          "tier": 3,
+          "fact": "A long-running Android mod for Discord, built on an old version of the app."
+        },
+        {
+          "name": "Equicord",
+          "tier": 3,
+          "fact": "A fork of Vencord with extra plugins."
+        },
+        {
+          "name": "Powercord",
+          "tier": 3,
+          "fact": "A desktop client mod made by aetheryx, declared end of life in 2022."
+        },
+        {
+          "name": "Replugged",
+          "tier": 4,
+          "fact": "The maintained fork of Powercord."
+        },
+        {
+          "name": "Vesktop",
+          "tier": 3,
+          "fact": "A custom Discord app from the Vencord team, aiming for better performance and Linux support."
+        },
+        {
+          "name": "Legcord",
+          "aliases": ["armcord"],
+          "tier": 4,
+          "fact": "A lightweight custom Discord client."
+        },
+        {
+          "name": "GooseMod",
+          "aliases": ["goose mod"],
+          "tier": 4,
+          "fact": "A client mod by Ducko with a built-in plugin store, discontinued in September 2022."
+        },
+        {
+          "name": "Enmity",
+          "tier": 4,
+          "fact": "A client mod for Discord on iOS."
+        },
+        {
+          "name": "Vendetta",
+          "tier": 4,
+          "fact": "A mod for the mobile app on Android and iOS. Development ended in February 2024."
+        },
+        {
+          "name": "Shelter",
+          "tier": 5,
+          "fact": "A client mod from uwu.network built to survive Discord updates."
+        },
+        {
+          "name": "OpenAsar",
+          "aliases": ["open asar"],
+          "tier": 4,
+          "fact": "A client mod by Ducko that replaces the desktop app's app.asar for faster startup."
+        },
+        {
+          "name": "Cumcord",
+          "tier": 5,
+          "fact": "A client mod covered on the Discord Client Modding wiki."
+        },
+        {
+          "name": "EndPwn",
+          "tier": 6,
+          "fact": "An early client mod covered on the Discord Client Modding wiki."
+        },
+        {
+          "name": "DiscordInjections",
+          "aliases": ["injections"],
+          "tier": 6,
+          "fact": "An early client mod covered on the Discord Client Modding wiki."
+        },
+        {
+          "name": "Yelm",
+          "tier": 6,
+          "fact": "A 2017 web-based client mod whose code was released publicly in 2020."
+        },
+        {
+          "name": "Discord Client Modding wiki",
+          "aliases": ["vencord wiki", "wiki.vencord.dev", "client modding wiki"],
+          "tier": 5,
+          "fact": "Wiki of client mods, custom clients, lore and modding drama."
+        },
+        {
+          "name": "discord.js",
+          "aliases": ["djs", "discordjs"],
+          "tier": 2,
+          "fact": "The most-starred Discord library on GitHub, a community project in JavaScript started in August 2015."
+        },
+        {
+          "name": "discord.py",
+          "aliases": ["dpy", "discordpy"],
+          "tier": 2,
+          "fact": "The Python library started by Rapptz (Danny) in 2015. He stepped down in 2021, and the project was revived in 2022."
+        },
+        {
+          "name": "Disboard",
+          "aliases": ["disboard.org"],
+          "tier": 2,
+          "fact": "A server listing site: /bump your server to the top of disboard.org every 2 hours."
+        },
+        {
+          "name": "Top.gg",
+          "aliases": ["topgg", "top gg"],
+          "tier": 2,
+          "fact": "The largest Discord bot listing site, with a community of over 170,000 members."
+        },
+        {
+          "name": "Ripcord",
+          "tier": 4,
+          "fact": "A shareware native desktop client for Slack and Discord. Its last release came out in June 2021."
+        },
+        {
+          "name": "Kettu",
+          "tier": 5,
+          "fact": "A mobile mod started in 2025 that continues Bunny's mission, hosted mainly on Codeberg."
+        },
+        {
+          "name": "Dorion",
+          "tier": 5,
+          "fact": "SpikeHD's tiny alternative client written in Rust with Tauri, with themes and plugins."
+        },
+        {
+          "name": "Dissent",
+          "aliases": ["gtkcord4"],
+          "tier": 5,
+          "fact": "diamondburned's tiny native GTK4 client written in Go, formerly called gtkcord4."
+        },
+        {
+          "name": "Lightcord",
+          "tier": 5,
+          "fact": "A standalone client that bundled BandagedBD and Glasstron. It was discontinued on 12 September 2021."
+        },
+        {
+          "name": "Equibop",
+          "tier": 5,
+          "fact": "Equicord's counterpart to Vesktop: a custom Discord app aimed at performance and Linux support."
+        },
+        {
+          "name": "Vendroid",
+          "tier": 5,
+          "fact": "An Android app that loads Discord's mobile site and injects Vencord."
+        }
+      ]
+    }
+  ]
+}
