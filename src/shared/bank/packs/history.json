@@ -3356,6 +3356,12 @@
           "name": "Revenge Manager",
           "tier": 3,
           "fact": "The Android app for installing Revenge."
+        },
+        {
+          "name": "Killed by Discord",
+          "aliases": ["killedbydiscord", "killedbydiscord.com"],
+          "tier": 5,
+          "fact": "A fan-made graveyard of Discord features and programs that were removed, discontinued or abandoned, modelled on Killed by Google."
         }
       ]
     }

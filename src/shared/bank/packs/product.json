@@ -3612,6 +3612,12 @@
           "aliases": ["sound pack", "soundpack", "event sounds"],
           "tier": 5,
           "fact": "Notifications settings have an Event Sound Pack dropdown for seasonal sounds like Winter or Halloween."
+        },
+        {
+          "name": "Phoenix",
+          "aliases": ["discord phoenix", "phoenix client", "rust client"],
+          "tier": 5,
+          "fact": "The option to try Discord Phoenix, the app rebuilt in Rust, which Nitro members get through Nitro Early Access."
         }
       ]
     },
