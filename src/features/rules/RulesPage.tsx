@@ -27,6 +27,7 @@ function ruleTexts(packs: readonly Pack[]): string[] {
     `## Spelling\nCase, spaces and punctuation don't matter. A typo or two is forgiven on longer names when only one answer is that close. Words like "the", "Discord" and "plugin" are optional, and old names and abbreviations count.`,
     `## Where rarity comes from\nNo player counts sit behind the roles. Each was set by hand from how well known the answer is, and every reveal tells you why the answer counts.`,
     `## Packs\nPlay one topic on its own from the **Packs** category:\n${packList}`,
+    `## Help out\nScrollback is open source. Spot a wrong fact or a missing answer? Pull requests are welcome on [GitHub](https://github.com/NurMarvin/scrollback).`,
     `-# Unofficial fan game. Not made by, endorsed by or affiliated with Discord Inc.`,
   ];
 }
