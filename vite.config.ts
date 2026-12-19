@@ -67,5 +67,7 @@ function preloadStartupFiles(): Plugin {
 export default defineConfig({
   plugins: [react(), emojiSpriteUrls(), preloadStartupFiles()],
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
+  // Ship every image as a file: discord-mana puts image URLs in an unquoted CSS url().
+  build: { assetsInlineLimit: 0 },
   test: { include: ["src/**/*.test.{ts,tsx}"] },
 });
