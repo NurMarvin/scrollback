@@ -152,7 +152,7 @@ export function Composer({
     return (
       <p className={styles.archived}>
         {isLocked
-          ? "This post is archived. Only today's daily can be played."
+          ? "This post is archived. Start a new post to play again."
           : "This post is archived. Flake posts a new daily at midnight, and #unlimited is open any time."}
       </p>
     );

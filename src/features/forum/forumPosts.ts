@@ -28,9 +28,8 @@ export function forumChannelOf(name: string): APIForumChannel {
 
 function previewOf(post: RunPost): string {
   if (post.lines.length === 0) {
-    return post.mode === "daily"
-      ? "Seven prompts about Discord, the same for everyone today."
-      : "Seven random prompts. Nothing answered yet.";
+    if (post.mode !== "daily") return "Seven random prompts. Nothing answered yet.";
+    return "Seven prompts about Discord, the same for everyone that day.";
   }
   const squares = post.lines.map((line) => tierInfo(line.tier).square).join("");
   if (post.phase !== "finished") return `${squares} · ${post.lines.length} of ${post.promptCount}`;

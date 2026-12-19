@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import type { Bank } from "@/shared/bank/bankTypes";
+import { dayKey } from "@/shared/localDate";
 import { newRun } from "@/shared/run/newRun";
 import { readRun, saveRun } from "@/shared/run/runArchive";
 import {
@@ -39,7 +40,8 @@ export function useRun(target: RunTarget, bank: Bank) {
     saveRun(next, bank, at);
     if (next.phase === "finished" && run?.phase !== "finished") {
       const tiers = next.results.map((result) => result.tier);
-      recordRun(tiers, totalPoints(next), next.mode === "daily" ? next.day : null);
+      const isTodaysDaily = next.mode === "daily" && next.day === dayKey(new Date(at));
+      recordRun(tiers, totalPoints(next), isTodaysDaily ? next.day : null);
     }
   };
 

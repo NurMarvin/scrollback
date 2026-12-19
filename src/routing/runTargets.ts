@@ -10,16 +10,14 @@ export function isDailyDay(day: string): boolean {
   return DAY_PATTERN.test(day) && dailyNumber(day) >= 1 && day <= dayKey(new Date());
 }
 
-// Only today's daily is playable; past days open read-only.
 export function dailyTarget(day: string): RunTarget {
-  const isToday = day === dayKey(new Date());
   return {
     id: dailyRunId(day),
     mode: "daily",
     packId: null,
     day,
     title: threadTitleOf("daily", undefined, day),
-    isLocked: !isToday,
+    isLocked: false,
   };
 }
 

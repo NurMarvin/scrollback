@@ -1,15 +1,16 @@
 import type { Pack } from "@/shared/bank/bankTypes";
-import { dailyNumber, dayKey, monthYear } from "@/shared/localDate";
+import { dailyNumber, dateOfKey, dayKey, monthYear } from "@/shared/localDate";
 import { type Run, type RunMode, SECONDS_PER_PROMPT } from "@/shared/run/runState";
 import { dateAtDepth, depthOf } from "@/shared/run/scrollDepth";
 import { type Tier, tierInfo } from "@/shared/tiers";
 
 export function introText(mode: RunMode, pack: Pack | undefined, day: string): string {
-  if (mode === "daily" && day !== dayKey(new Date())) {
-    return `## Daily #${dailyNumber(day)}\nYou didn't play this one, and only today's daily can be played. The prompts stay hidden so nobody can practise them.`;
-  }
   if (mode === "daily") {
-    return `## Daily #${dailyNumber(day)}\nSeven prompts about Discord, the same for everyone today. You have ${SECONDS_PER_PROMPT} seconds each and wrong guesses only cost time.\nRarer answers score more, and every point scrolls Discord's history further back toward May 2015.\n-# Press Enter or Start when you're ready.`;
+    const when =
+      day === dayKey(new Date())
+        ? "today"
+        : `on ${dateOfKey(day).toLocaleDateString("en-US", { month: "long", day: "numeric" })}`;
+    return `## Daily #${dailyNumber(day)}\nSeven prompts about Discord, the same for everyone ${when}. You have ${SECONDS_PER_PROMPT} seconds each and wrong guesses only cost time.\nRarer answers score more, and every point scrolls Discord's history further back toward May 2015.\n-# Press Enter or Start when you're ready.`;
   }
   const scope = pack ? `the **${pack.name}** pack` : "every pack";
   return `## ${pack ? pack.name : "Unlimited"}\nSeven random prompts from ${scope}. Same rules: ${SECONDS_PER_PROMPT} seconds each, rarer answers dig deeper.\n-# Press Enter or Start when you're ready.`;
